@@ -505,4 +505,27 @@ const totalAccessoriesCount = PRODUCTS.filter(p => p.category === 'accessories')
       gap: 32px !important;
     }
   }
+
+  @media (max-width: 768px) {
+    .special-discount-ribbon {
+      padding: 10px 0 !important;
+    }
+    .special-discount-ribbon > .container {
+      gap: 8px !important;
+    }
+    .special-discount-ribbon > .container > div {
+      gap: 6px !important;
+      font-size: 0.80rem !important;
+    }
+    .special-discount-ribbon > .container > div > div {
+      font-size: 0.80rem !important;
+      line-height: 1.35 !important;
+    }
+    .special-discount-ribbon > .container > a {
+      width: 100%;
+      justify-content: center;
+      padding: 6px 12px !important;
+      font-size: 0.78rem !important;
+    }
+  }
 </style>

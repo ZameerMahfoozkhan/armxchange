@@ -20,7 +20,16 @@ const isActive = (path: string) => {
 <header class="site-header" id="siteHeader">
   <div class="container header-container">
     <div class="site-header-inner">
-      <!-- ArmsXchange Brand Logo -->
+      <!-- Mobile Menu Toggle Button (Left on Mobile) -->
+      <button id="mobileMenuBtn" class="mobile-toggle-btn" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="hamburger-box">
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </span>
+      </button>
+
+      <!-- ArmsXchange Brand Logo (Centered on Mobile) -->
       <a href="/" class="site-brand-link" aria-label="ArmsXchange - Shooting Sports Marketplace Homepage">
         <Logo variant="dark" size="md" />
       </a>
@@ -274,6 +283,22 @@ const isActive = (path: string) => {
 
       <!-- Header Actions -->
       <div class="site-header-actions">
+        <!-- Navbar Search Trigger (Right on Mobile & Next to CTA on Desktop) -->
+        <button
+          id="navSearchBtn"
+          type="button"
+          class="nav-search-btn"
+          aria-label="Search Equipment"
+          aria-expanded="false"
+          aria-controls="armxSearchModal"
+          title="Search air rifles, pistols, accessories & pellets"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
         <!-- Desktop WhatsApp Concierge Button -->
         <a 
           href={`https://wa.me/${CONTACT_INFO.phoneRaw}?text=${encodeURIComponent('Hi Pranatpal, I would like to enquire about competition shooting sports equipment on ArmsXchange.')}`}
@@ -291,27 +316,6 @@ const isActive = (path: string) => {
             <span class="nav-cta-text-short">WhatsApp</span>
           </span>
         </a>
-
-        <!-- Mobile Quick WhatsApp Tap Button -->
-        <a 
-          href={`https://wa.me/${CONTACT_INFO.phoneRaw}?text=${encodeURIComponent('Hi Pranatpal, I would like to enquire about shooting sports equipment on ArmsXchange.')}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="mobile-quick-whatsapp"
-          aria-label="Direct WhatsApp Consultation"
-        >
-          <WhatsAppIcon size={18} />
-          <span class="mobile-wa-status-dot" aria-hidden="true"></span>
-        </a>
-
-        <!-- Mobile Menu Toggle Button -->
-        <button id="mobileMenuBtn" class="mobile-toggle-btn" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobileDrawer">
-          <span class="hamburger-box">
-            <span class="hamburger-line line-1"></span>
-            <span class="hamburger-line line-2"></span>
-            <span class="hamburger-line line-3"></span>
-          </span>
-        </button>
       </div>
     </div>
   </div>
@@ -472,6 +476,63 @@ const isActive = (path: string) => {
     </div>
   </div>
 </aside>
+
+<!-- Global Equipment Instant Search Modal -->
+<div id="armxSearchBackdrop" class="armx-search-backdrop" aria-hidden="true"></div>
+<section
+  id="armxSearchModal"
+  class="armx-search-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Search ArmsXchange Catalogue"
+  aria-hidden="true"
+>
+  <div class="armx-search-box">
+    <div class="armx-search-input-row">
+      <svg class="armx-search-leading-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input
+        id="armxSearchInput"
+        type="search"
+        inputmode="search"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        placeholder="Search LG500, FWB 900, Morini, Steyr, MEC..."
+        aria-label="Search shooting equipment"
+      />
+      <button id="armxSearchClearBtn" type="button" class="armx-search-clear" aria-label="Clear search query" hidden>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <button id="armxSearchCloseBtn" type="button" class="armx-search-cancel">
+        Cancel
+      </button>
+    </div>
+
+    <div class="armx-search-body">
+      <div id="armxSearchSuggestions" class="armx-search-suggestions">
+        <div class="armx-search-section-label">POPULAR SEARCHES</div>
+        <div class="armx-search-chips">
+          <button type="button" class="armx-search-chip" data-query="LG500">Walther LG500</button>
+          <button type="button" class="armx-search-chip" data-query="Feinwerkbau 900">FWB 900</button>
+          <button type="button" class="armx-search-chip" data-query="Morini">Morini 162 EI</button>
+          <button type="button" class="armx-search-chip" data-query="Steyr evo 10">Steyr evo 10</button>
+          <button type="button" class="armx-search-chip" data-query="LG400">Walther LG400</button>
+          <button type="button" class="armx-search-chip" data-query="MEC">MEC Sights</button>
+          <button type="button" class="armx-search-chip" data-query="R10">RWS R10 Pellets</button>
+        </div>
+      </div>
+
+      <div id="armxSearchMeta" class="armx-search-meta" hidden></div>
+      <div id="armxSearchResults" class="armx-search-results" role="listbox" aria-label="Search results"></div>
+    </div>
+  </div>
+</section>
 
 <style>
   /* Base Layout & Brand */
@@ -798,6 +859,32 @@ const isActive = (path: string) => {
     flex-shrink: 0;
   }
 
+  /* Navbar Search Trigger Button */
+  .nav-search-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 9999px;
+    background: rgba(11, 15, 23, 0.04);
+    border: 1px solid var(--color-border);
+    color: var(--color-ink);
+    cursor: pointer;
+    padding: 0;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.16s var(--ease-spring);
+  }
+
+  .nav-search-btn:hover {
+    background: rgba(11, 15, 23, 0.08);
+    border-color: rgba(15, 23, 42, 0.22);
+  }
+
+  .nav-search-btn:active {
+    transform: scale(0.92);
+  }
+
   /* Desktop WhatsApp CTA Button */
   .nav-cta-whatsapp {
     display: inline-flex;
@@ -856,39 +943,6 @@ const isActive = (path: string) => {
 
   .nav-cta-text-short {
     display: none;
-  }
-
-  /* Mobile Quick WhatsApp Button */
-  .mobile-quick-whatsapp {
-    display: none;
-    align-items: center;
-    justify-content: center;
-    width: 38px;
-    height: 38px;
-    border-radius: 9999px;
-    background: linear-gradient(180deg, #161E2E 0%, #0B0F17 100%);
-    color: #25D366;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    text-decoration: none;
-    position: relative;
-    box-shadow: 0 2px 8px rgba(11, 15, 23, 0.15);
-    transition: transform 0.16s var(--ease-spring), background-color 0.18s ease;
-  }
-
-  .mobile-wa-status-dot {
-    position: absolute;
-    top: 3px;
-    right: 3px;
-    width: 6px;
-    height: 6px;
-    border-radius: 9999px;
-    background: #10B981;
-    border: 1.5px solid #0B0F17;
-    box-shadow: 0 0 5px rgba(16, 185, 129, 0.8);
-  }
-
-  .mobile-quick-whatsapp:active {
-    transform: scale(0.92);
   }
 
   /* Mobile Hamburger Toggle Button */
@@ -1182,6 +1236,298 @@ const isActive = (path: string) => {
     line-height: 1.4;
   }
 
+  /* Global Instant Search Overlay */
+  .armx-search-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(11, 15, 23, 0.56);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: 1190;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+  }
+
+  .armx-search-backdrop.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .armx-search-modal {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-10px) scale(0.98);
+    width: calc(100% - 24px);
+    max-width: 660px;
+    z-index: 1200;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.22s var(--ease-out), visibility 0.2s ease;
+  }
+
+  .armx-search-modal.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(-50%) translateY(0) scale(1);
+  }
+
+  .armx-search-box {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    box-shadow: 0 24px 60px rgba(11, 15, 23, 0.28);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .armx-search-input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border-bottom: 1px solid #E2E8F0;
+    background: #FFFFFF;
+  }
+
+  .armx-search-leading-icon {
+    color: #64748B;
+    flex-shrink: 0;
+  }
+
+  #armxSearchInput {
+    flex: 1 1 auto;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 500;
+    color: #0B0F17;
+    padding: 4px 0;
+  }
+
+  #armxSearchInput::placeholder {
+    color: #94A3B8;
+    font-weight: 400;
+  }
+
+  #armxSearchInput::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .armx-search-clear {
+    width: 28px;
+    height: 28px;
+    border-radius: 9999px;
+    border: none;
+    background: #F1F5F9;
+    color: #475569;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .armx-search-clear[hidden] {
+    display: none;
+  }
+
+  .armx-search-cancel {
+    border: 1px solid #E2E8F0;
+    background: #F8FAFC;
+    color: #334155;
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .armx-search-cancel:hover {
+    background: #E2E8F0;
+    color: #0B0F17;
+  }
+
+  .armx-search-body {
+    max-height: min(65dvh, 480px);
+    overflow-y: auto;
+    background: #FFFFFF;
+  }
+
+  .armx-search-suggestions {
+    padding: 14px 16px 18px;
+  }
+
+  .armx-search-suggestions[hidden] {
+    display: none;
+  }
+
+  .armx-search-section-label {
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #94A3B8;
+    margin-bottom: 10px;
+  }
+
+  .armx-search-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .armx-search-chip {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 9999px;
+    padding: 6px 12px;
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #334155;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .armx-search-chip:hover {
+    background: #0B0F17;
+    border-color: #0B0F17;
+    color: #FFFFFF;
+  }
+
+  .armx-search-meta {
+    padding: 8px 16px;
+    font-family: var(--font-sans);
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #64748B;
+    background: #F8FAFC;
+    border-bottom: 1px solid #F1F5F9;
+  }
+
+  .armx-search-meta[hidden] {
+    display: none;
+  }
+
+  .armx-search-results {
+    display: flex;
+    flex-direction: column;
+    padding: 6px;
+    gap: 4px;
+  }
+
+  :global(.armx-search-item) {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #0B0F17;
+    transition: background-color 0.15s ease;
+  }
+
+  :global(.armx-search-item:hover),
+  :global(.armx-search-item:focus-visible) {
+    background: #F1F5F9;
+    outline: none;
+  }
+
+  :global(.armx-search-thumb) {
+    width: 56px;
+    height: 44px;
+    border-radius: 8px;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    object-fit: contain;
+    flex-shrink: 0;
+    padding: 2px;
+  }
+
+  :global(.armx-search-item-info) {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  :global(.armx-search-item-title) {
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #0B0F17;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  :global(.armx-search-item-sub) {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 3px;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    color: #64748B;
+    flex-wrap: wrap;
+  }
+
+  :global(.armx-search-pill-pre) {
+    font-size: 0.62rem;
+    font-weight: 700;
+    color: #047857;
+    background: #ECFDF5;
+    border: 1px solid #A7F3D0;
+    padding: 1px 5px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+
+  :global(.armx-search-pill-new) {
+    font-size: 0.62rem;
+    font-weight: 700;
+    color: #1D4ED8;
+    background: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    padding: 1px 5px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+
+  :global(.armx-search-item-price) {
+    font-family: var(--font-sans);
+    font-size: 0.80rem;
+    font-weight: 700;
+    color: #0B0F17;
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  :global(.armx-search-item-price.is-offer) {
+    color: #059669;
+  }
+
+  :global(.armx-search-empty) {
+    padding: 28px 16px;
+    text-align: center;
+    font-family: var(--font-sans);
+    font-size: 0.86rem;
+    color: #64748B;
+  }
+
   /* Responsive Calibration */
   /* Laptop & Mid-screen View (921px - 1180px) */
   @media (max-width: 1180px) and (min-width: 921px) {
@@ -1211,26 +1557,57 @@ const isActive = (path: string) => {
 
   /* Mobile & Tablet View (<= 920px) */
   @media (max-width: 920px) {
+    .site-header-inner {
+      display: grid;
+      grid-template-columns: 38px 1fr 38px;
+      align-items: center;
+      gap: 10px;
+    }
+    .mobile-toggle-btn {
+      display: inline-flex !important;
+      grid-column: 1;
+      grid-row: 1;
+      justify-self: start;
+    }
+    .site-brand-link {
+      grid-column: 2;
+      grid-row: 1;
+      justify-self: center;
+    }
     .site-nav {
       display: none !important;
     }
     .nav-cta-whatsapp {
       display: none !important;
     }
-    .mobile-quick-whatsapp {
-      display: inline-flex !important;
-    }
-    .mobile-toggle-btn {
-      display: inline-flex !important;
-    }
     .site-header-actions {
-      gap: 8px;
+      grid-column: 3;
+      grid-row: 1;
+      justify-self: end;
+      gap: 0;
     }
   }
 </style>
 
 <script>
   // Ensure header interactions run reliably across page loads and Astro view transitions
+  let cachedSearchIndex: any[] | null = null;
+  let searchIndexPromise: Promise<any[]> | null = null;
+
+  function loadSearchIndex(): Promise<any[]> {
+    if (cachedSearchIndex) return Promise.resolve(cachedSearchIndex);
+    if (!searchIndexPromise) {
+      searchIndexPromise = fetch('/search-index.json')
+        .then((res) => (res.ok ? res.json() : []))
+        .then((data) => {
+          cachedSearchIndex = Array.isArray(data) ? data : [];
+          return cachedSearchIndex;
+        })
+        .catch(() => []);
+    }
+    return searchIndexPromise;
+  }
+
   function initHeader() {
     const header = document.getElementById('siteHeader');
     if (!header || header.hasAttribute('data-header-initialized')) return;
@@ -1242,6 +1619,17 @@ const isActive = (path: string) => {
     const drawer = document.getElementById('mobileDrawer');
     const drawerLinks = drawer?.querySelectorAll('a');
 
+    const searchBtn = document.getElementById('navSearchBtn');
+    const searchModal = document.getElementById('armxSearchModal');
+    const searchBackdrop = document.getElementById('armxSearchBackdrop');
+    const searchInput = document.getElementById('armxSearchInput') as HTMLInputElement | null;
+    const searchClearBtn = document.getElementById('armxSearchClearBtn');
+    const searchCloseBtn = document.getElementById('armxSearchCloseBtn');
+    const searchSuggestions = document.getElementById('armxSearchSuggestions');
+    const searchMeta = document.getElementById('armxSearchMeta');
+    const searchResults = document.getElementById('armxSearchResults');
+    const suggestionChips = document.querySelectorAll('.armx-search-chip');
+
     // Dynamic scroll elevation listener
     const handleScroll = () => {
       if (window.scrollY > 15) {
@@ -1252,10 +1640,11 @@ const isActive = (path: string) => {
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll(); // Initial check
+    handleScroll();
 
     // Mobile drawer toggling
     function openMenu() {
+      closeSearch();
       drawer?.classList.add('open');
       backdrop?.classList.add('open');
       menuBtn?.setAttribute('aria-expanded', 'true');
@@ -1266,22 +1655,173 @@ const isActive = (path: string) => {
       drawer?.classList.remove('open');
       backdrop?.classList.remove('open');
       menuBtn?.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
+      if (!searchModal?.classList.contains('open')) {
+        document.body.style.overflow = '';
+      }
     }
 
     menuBtn?.addEventListener('click', openMenu);
     closeBtn?.addEventListener('click', closeMenu);
     backdrop?.addEventListener('click', closeMenu);
 
-    // Close menu when any drawer link is clicked
     drawerLinks?.forEach(link => {
       link.addEventListener('click', closeMenu);
     });
 
-    // Close on ESC key
+    // Global instant search modal toggling & filtering
+    function renderSearchResults(query: string, items: any[]) {
+      if (!searchResults || !searchMeta || !searchSuggestions) return;
+      const trimmed = query.trim();
+
+      if (searchClearBtn) {
+        searchClearBtn.toggleAttribute('hidden', trimmed.length === 0);
+      }
+
+      if (!trimmed) {
+        searchSuggestions.removeAttribute('hidden');
+        searchMeta.setAttribute('hidden', '');
+        searchResults.replaceChildren();
+        return;
+      }
+
+      searchSuggestions.setAttribute('hidden', '');
+      const terms = trimmed.toLowerCase().split(/\s+/).filter(Boolean);
+      const matches = items.filter((item) =>
+        terms.every((term) => item.keywords.includes(term))
+      );
+
+      searchMeta.removeAttribute('hidden');
+      searchMeta.textContent =
+        matches.length === 1
+          ? '1 matching listing found'
+          : `${matches.length} matching listings found`;
+
+      if (matches.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'armx-search-empty';
+        empty.textContent = `No weapons or accessories matched "${trimmed}". Try Walther, FWB 900, Morini, Steyr, or MEC.`;
+        searchResults.replaceChildren(empty);
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      matches.slice(0, 18).forEach((item) => {
+        const link = document.createElement('a');
+        link.href = `/listing/${item.slug}/`;
+        link.className = 'armx-search-item';
+        link.setAttribute('role', 'option');
+        link.addEventListener('click', closeSearch);
+
+        const img = document.createElement('img');
+        img.src = item.image;
+        img.alt = item.title;
+        img.className = 'armx-search-thumb';
+        img.width = 56;
+        img.height = 44;
+        img.loading = 'lazy';
+
+        const info = document.createElement('div');
+        info.className = 'armx-search-item-info';
+
+        const title = document.createElement('div');
+        title.className = 'armx-search-item-title';
+        title.textContent = item.title;
+
+        const sub = document.createElement('div');
+        sub.className = 'armx-search-item-sub';
+
+        const pill = document.createElement('span');
+        pill.className = item.isPreOwned ? 'armx-search-pill-pre' : 'armx-search-pill-new';
+        pill.textContent = item.isPreOwned ? 'Pre-Owned' : 'New';
+
+        const subText = document.createElement('span');
+        subText.textContent = `${item.brand} · ${item.subcategoryLabel}`;
+
+        sub.append(pill, subText);
+        info.append(title, sub);
+
+        const price = document.createElement('div');
+        price.className = 'armx-search-item-price' + (item.originalPriceDisplay ? ' is-offer' : '');
+        price.textContent = item.priceDisplay.toLowerCase().includes('enquire')
+          ? 'Enquire'
+          : item.priceDisplay;
+
+        link.append(img, info, price);
+        frag.appendChild(link);
+      });
+
+      searchResults.replaceChildren(frag);
+    }
+
+    async function handleSearchInput() {
+      const items = await loadSearchIndex();
+      renderSearchResults(searchInput?.value || '', items);
+    }
+
+    function openSearch() {
+      closeMenu();
+      searchModal?.classList.add('open');
+      searchBackdrop?.classList.add('open');
+      searchModal?.setAttribute('aria-hidden', 'false');
+      searchBtn?.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+      loadSearchIndex().then(() => {
+        if (searchInput?.value) {
+          handleSearchInput();
+        }
+      });
+      requestAnimationFrame(() => searchInput?.focus());
+    }
+
+    function closeSearch() {
+      searchModal?.classList.remove('open');
+      searchBackdrop?.classList.remove('open');
+      searchModal?.setAttribute('aria-hidden', 'true');
+      searchBtn?.setAttribute('aria-expanded', 'false');
+      if (!drawer?.classList.contains('open')) {
+        document.body.style.overflow = '';
+      }
+    }
+
+    searchBtn?.addEventListener('click', openSearch);
+    searchBtn?.addEventListener('pointerenter', () => {
+      loadSearchIndex();
+    }, { once: true });
+    searchCloseBtn?.addEventListener('click', closeSearch);
+    searchBackdrop?.addEventListener('click', closeSearch);
+    searchInput?.addEventListener('input', handleSearchInput);
+
+    searchClearBtn?.addEventListener('click', () => {
+      if (searchInput) {
+        searchInput.value = '';
+        searchInput.focus();
+      }
+      renderSearchResults('', cachedSearchIndex || []);
+    });
+
+    suggestionChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const q = chip.getAttribute('data-query') || '';
+        if (searchInput) {
+          searchInput.value = q;
+          searchInput.focus();
+        }
+        handleSearchInput();
+      });
+    });
+
+    // Global keyboard shortcuts (Escape & Cmd/Ctrl+K)
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && drawer?.classList.contains('open')) {
-        closeMenu();
+      if (e.key === 'Escape') {
+        if (searchModal?.classList.contains('open')) closeSearch();
+        if (drawer?.classList.contains('open')) closeMenu();
+      } else if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (searchModal?.classList.contains('open')) {
+          closeSearch();
+        } else {
+          openSearch();
+        }
       }
     });
   }
