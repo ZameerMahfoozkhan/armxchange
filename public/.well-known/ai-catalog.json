@@ -19,7 +19,7 @@
       "type": "marketplace",
       "disciplines": ["10m Air Rifle", "10m Air Pistol"],
       "condition": "Pre-Owned / Verified",
-      "totalListings": 24,
+      "totalListings": 31,
       "brands": ["Walther", "Feinwerkbau", "Morini", "Steyr"]
     },
     {
@@ -28,9 +28,13 @@
       "type": "marketplace",
       "discipline": "10m Air Rifle",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 12,
+      "totalListings": 16,
       "brands": ["Walther", "Feinwerkbau", "Steyr"],
       "featuredModels": [
+        "Walther LG400 Anatomic (2025 - SN KBC4604)",
+        "Walther LG500 itec M (2024 - Cylinder to 04/34, SN 090641)",
+        "Walther LG400 Anatomic (2021 - Blue Laminate & MEC Contact III)",
+        "Walther LG400 Alutec Silver (2021 - SN KBB7127)",
         "Walther LG500 itec E Electronic (2023 - Valid to 11/33)",
         "Feinwerkbau 900 Alu (2024 - Centra Sights)",
         "Feinwerkbau 900 Alu (2026 Cylinder Valid to 2036)",
@@ -51,9 +55,12 @@
       "type": "marketplace",
       "discipline": "10m Air Pistol",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 12,
+      "totalListings": 15,
       "brands": ["Morini", "Walther", "Steyr"],
       "featuredModels": [
+        "Steyr evo 10 Mechanical (2025 - Silver Frame, Dual Cylinders, SN 916543)",
+        "Steyr evo 10 E Electronic (2024 - Silver Edition, Dual 01/34 Cylinders, SN 606941)",
+        "Morini CM 162 EI Electronic (2018 - Dual 2024 Red Cylinders, SN 30648)",
         "Morini CM 162 EI Electronic (2024 - Dual Cylinders to 2034, 41st NZ Verified)",
         "Morini CM 162 EI Electronic (2019 - Silver Edition SN 2014429, NZ & Mavlankar Verified)",
         "Morini CM 162 EI Titanium Edition (2023 - Custom Grip, ₹1,90,000)",

@@ -613,7 +613,8 @@ export const PRODUCTS: Product[] = [
       "/images/products/rifles/feinwerkbau-900-alu-2026-cylinder-1.webp",
       "/images/products/rifles/feinwerkbau-900-alu-2026-cylinder-2.webp",
       "/images/products/rifles/feinwerkbau-900-alu-2026-cylinder-3.webp",
-      "/images/products/rifles/feinwerkbau-900-alu-2026-cylinder-4.webp"
+      "/images/products/rifles/feinwerkbau-900-alu-2026-cylinder-4.webp",
+      "/images/products/rifles/feinwerkbau-900-alu-2026-cylinder-5.webp"
     ],
     shortDescription: "Verified pre-owned Feinwerkbau 900 Alu 10m match air rifle. Complete with Feinwerkbau hard protective case, operator manual, factory wooden forend raiser, and match cylinder valid to 2036 (stamped 2026/01).",
     fullDescription: "A turnkey championship package: verified pre-owned Feinwerkbau 900 Alu 10m match air rifle in black anodized finish (Made in Germany). This rifle includes a brand-new 2026-stamped factory Feinwerkbau compressed air cylinder (stamped 2026/01), granting a full 10-year ISSF competition validity window up to 2036. Features an ergonomic walnut match forend raiser, multi-element Feinwerkbau match buttplate with balance weights, and factory precision diopter sight. Supplied complete with original Feinwerkbau molded foam hard transit case, factory operator manual, and fill adapter.",
@@ -645,6 +646,208 @@ export const PRODUCTS: Product[] = [
     badge: "Cylinder to 2036 / Case Included",
     inStock: true,
     featured: true
+  },
+  {
+    id: "walther-lg400-anatomic-2025-01",
+    slug: "2025-walther-lg400-anatomic-air-rifle",
+    title: "2025 Walther LG400 Anatomic Match Air Rifle (Mechanical Trigger — SN KBC4604)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Mint / Like-New 2025 Spec",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/walther-lg400-anatomic-2025-1.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2025-2.webp"
+    ],
+    shortDescription: "Verified pre-owned 2025 Walther LG400 Anatomic 10m match air rifle (SN KBC4604). Features blue-grey multi-laminate anatomic stock, mechanical match trigger with dry-fire mode, hard flight case, and dedicated Walther toolkit.",
+    fullDescription: "A virtually new-generation pre-owned find: 2025 Walther LG400 Anatomic 10m competition air rifle manufactured in Germany (Serial No. KBC4604). Built with Walther's precision two-stage mechanical match trigger and integrated F/T dry-fire selector, carbon-woven barrel sleeve with matching Walther muzzle tube, signature blue-grey laminated wood anatomic stock, 3D sculpted anatomic grip, and multi-adjustable match buttplate and cheekpiece. Complete with factory Walther hard protective flight case, Walther accessory kit box, sight elevation risers, match diopter rear sight, front tunnel, and RWS pellet tin.",
+    specifications: {
+      "Model": "Walther LG400 Anatomic (Mechanical)",
+      "Manufacturing Year": "2025 (Serial No. KBC4604, Made in Germany)",
+      "Cylinder Validity": "Original Walther Match Air Cylinder (Valid to 2035 ISSF)",
+      "Calibre": ".177 (4.5 mm)",
+      "Operating System": "300 bar / 200 bar Compressed Air Technology",
+      "Trigger System": "Mechanical Two-Stage Match Trigger with Dry-Fire Selector (F/T)",
+      "Stock Material": "Blue-Grey Multi-Laminate Anatomic Wood Stock",
+      "Grip & Buttplate": "3D Sculpted Anatomic Grip with Adjustable Match Buttplate",
+      "Sighting System": "Precision Match Diopter & Front Sight Tunnel with Risers",
+      "Velocity / Energy": "Approx. 170-175 m/s (< 7.5 Joules Competition Spec)"
+    },
+    conditionDisclosure: [
+      "Authentic German manufacture proofmarks with verified serial number KBC4604.",
+      "Crisp two-stage mechanical match trigger and dry-fire training toggle verified 100% operational.",
+      "Immaculate blue-grey laminated wood stock and clean silver Absorber receiver housing.",
+      "Complete with original Walther hard flight case, accessory tool box, and match sights."
+    ],
+    includedItems: [
+      "2025 Walther LG400 Anatomic 10m Match Air Rifle (SN KBC4604)",
+      "Original Walther Compressed Air Cylinder",
+      "Precision Match Diopter Rear Sight & Front Sight Tunnel with Elevation Risers",
+      "Original Walther Hard Protective Flight Case",
+      "Walther Dedicated Accessory Box with Hex Tool Set & Filling Adapter"
+    ],
+    badge: "2025 Model / Mint Condition",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "walther-lg500-itec-manual-2024-02",
+    slug: "2024-walther-lg500-itec-m-air-rifle-sn090641",
+    title: "2024 Walther LG500 itec M Match Air Rifle (Mechanical Trigger — Cylinder to 04/34)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Mint / Complete Flagship Kit",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/walther-lg500-itec-manual-2024-sn090641-1.webp",
+      "/images/products/rifles/walther-lg500-itec-manual-2024-sn090641-2.webp",
+      "/images/products/rifles/walther-lg500-itec-manual-2024-sn090641-3.webp"
+    ],
+    shortDescription: "Verified pre-owned 2024 Walther LG500 itec M (Mechanical) 10m match air rifle (Cylinder SN 090641, valid until April 2034). Equipped with silver barrel balance weights, blue muzzle sleeve, 10.9 receiver decal, hard case & padded rifle bag.",
+    fullDescription: "A premier current-generation pre-owned Olympic rifle: 2024 Walther LG500 itec M (Mechanical Match Trigger) in immaculate Matte Black & Blue Anodized accent finish. Built around Walther's itec adaptive chassis absorption system, this rifle adds tuned stainless barrel balance rings ahead of the carbon shroud and blue anodized Walther muzzle adapter. Includes factory-original Walther compressed air cylinder stamped SN 090641 and 'useable until: 04/34' (ISSF certified through April 2034). Supplied with original Walther deluxe hard flight case, Walther padded soft rifle slip, match rear diopter in presentation box, brass filling adapter, tools, and safety cord.",
+    specifications: {
+      "Model": "Walther LG500 itec M (Mechanical Match Trigger)",
+      "Manufacturing Year": "2024 (German Manufacture)",
+      "Cylinder Validity": "Valid to April 2034 (04/34 Factory Stamped — SN 090641)",
+      "Calibre": ".177 (4.5 mm)",
+      "Operating System": "300 bar / 200 bar Compressed Air with itec Vibration Absorption",
+      "Trigger System": "Mechanical Two-Stage Match Trigger (Micro-Adjustable)",
+      "Stock & Chassis": "Matte Black itec Alloy Skeleton with Blue Cheekpiece & Silver Forend Riser",
+      "Barrel Setup": "Carbon Tension Shroud with Tuneable Silver Barrel Balance Weights & Blue Muzzle",
+      "Sighting System": "Precision Match Diopter (In Storage Box) & Front Sight with Elevation Block",
+      "Velocity / Energy": "Approx. 170-175 m/s (< 7.5 Joules Olympic Competition Spec)"
+    },
+    conditionDisclosure: [
+      "Original Walther air cylinder stamped SN 090641, certified usable until 04/2034 under ISSF 10-year rules.",
+      "Mechanical match trigger, bolt action, and dry-fire training mode inspected 100% functional.",
+      "Includes tuned silver barrel balance rings and blue anodized muzzle weight tube.",
+      "Complete with Walther hard flight case, padded Walther soft case, accessory box, and fill adapter."
+    ],
+    includedItems: [
+      "2024 Walther LG500 itec M 10m Match Air Rifle",
+      "Factory Original Walther Air Cylinder (Valid to 04/2034 — SN 090641)",
+      "Tuned Silver Barrel Weights & Blue Walther Muzzle Adapter",
+      "Match Diopter Rear Sight & Front Sight Tunnel",
+      "Walther Hard Flight Case + Walther Padded Travel Soft Slip",
+      "Walther Tool Box, Brass Filling Adapter & Safety Line"
+    ],
+    badge: "04/34 Cylinder / LG500 itec M",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "walther-lg400-anatomic-2021-01",
+    slug: "2021-walther-lg400-anatomic-air-rifle",
+    title: "2021 Walther LG400 Anatomic Match Air Rifle (Blue Laminate Stock & MEC Contact III)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Excellent / MEC Buttplate Upgrade",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/walther-lg400-anatomic-2021-1.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2021-2.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2021-3.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2021-4.webp"
+    ],
+    shortDescription: "Verified pre-owned 2021 Walther LG400 Anatomic 10m match air rifle in blue laminated wood stock. Upgraded with MEC Contact III buttplate, championship equipment control sticker, complete Walther case, weights & target group card.",
+    fullDescription: "A richly equipped, competition-tested 2021 Walther LG400 Anatomic 10m match air rifle in classic blue laminated wood finish (Made in Germany). Featuring Walther's Absorber recoil dampening system and crisp mechanical two-stage match trigger, this rifle has been upgraded with an authentic MEC Contact III adjustable match buttplate for superior shoulder pocket stability. Features woven carbon barrel jacket with Walther LG400 silver muzzle extension, match diopter rear sight, laminated anatomic grip, adjustable cheekpiece, and championship equipment control sticker (#3247). Delivered as a complete kit inside its original Walther flight case with factory test target group card, spare blue forend weight/rest module, sight risers, brass filling adapter, tools, and RWS R10 Match pellets.",
+    specifications: {
+      "Model": "Walther LG400 Anatomic (Mechanical / MEC Upgrade)",
+      "Manufacturing Year": "2021 (Made in Germany)",
+      "Cylinder Validity": "Original Black Walther 300 bar Cylinder (Valid to 2031 ISSF)",
+      "Calibre": ".177 (4.5 mm)",
+      "Operating System": "300 bar / 200 bar Compressed Air with Absorber",
+      "Trigger System": "Mechanical Match Two-Stage Trigger with Dry-Fire Mode",
+      "Stock Material": "Signature Blue Laminated Anatomic Wood Stock",
+      "Buttplate Upgrade": "MEC Contact III Multi-Axis Match Buttplate",
+      "Sighting System": "Walther Precision Match Diopter, Front Tunnel & Barrel Balance Rings",
+      "Velocity / Energy": "Approx. 170-175 m/s (< 7.5 Joules Competition Spec)"
+    },
+    conditionDisclosure: [
+      "Competition-verified stock bearing official equipment control inspection sticker (#3247).",
+      "Upgraded with premium MEC Contact III adjustable match buttplate.",
+      "Mechanical trigger, bolt lever, and air regulator tested for steady match velocity.",
+      "Includes factory test target card, spare blue riser module, accessory box, and Walther hard case."
+    ],
+    includedItems: [
+      "2021 Walther LG400 Anatomic 10m Match Air Rifle",
+      "Original Walther Compressed Air Cylinder (Valid to 2031)",
+      "Installed MEC Contact III Match Buttplate",
+      "Walther Precision Match Diopter & Front Sight Assembly with Barrel Weights",
+      "Original Walther Hard Protective Flight Case",
+      "Factory Test Target Card, Tool Box, Filling Adapter & Safety Flag"
+    ],
+    badge: "MEC Contact III / Complete Kit",
+    inStock: true,
+    featured: false
+  },
+  {
+    id: "walther-lg400-alutec-silver-2021-01",
+    slug: "2021-walther-lg400-alutec-silver-air-rifle",
+    title: "2021 Walther LG400 Alutec Match Air Rifle (Silver Anodized Stock — SN KBB7127)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Very Good / Range Proven (SN KBB7127)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/walther-lg400-alutec-silver-2021-1.webp",
+      "/images/products/rifles/walther-lg400-alutec-silver-2021-2.webp",
+      "/images/products/rifles/walther-lg400-alutec-silver-2021-3.webp",
+      "/images/products/rifles/walther-lg400-alutec-silver-2021-4.webp"
+    ],
+    shortDescription: "Verified pre-owned 2021 Walther LG400 Alutec 10m match air rifle in classic silver aluminium finish (Receiver DE 2021, SN KBB7127). Includes match diopter on risers, multi-axis buttplate, Walther tool kit & accessory box.",
+    fullDescription: "A precision-built 2021 Walther LG400 Alutec 10m match air rifle in crisp silver anodized aluminium chassis (Receiver clearly stamped 'Made in Germany DE 2021 cal. 4,5 KBB7127'). Features Walther's balanced mechanical match trigger, woven silver-carbon barrel jacket with Walther extension tube, Walther match diopter rear sight & front sight tunnel on elevation risers, articulated match hook buttplate, and multi-post adjustable cheekpiece. Includes Walther blue folding hex multi-tool and dedicated black accessory storage box with weights and adapters.",
+    specifications: {
+      "Model": "Walther LG400 Alutec Competition (Silver)",
+      "Manufacturing Year": "2021 (Receiver DE 2021 / SN KBB7127)",
+      "Cylinder Validity": "Original Walther 300 bar Cylinder (Valid to 2031 ISSF)",
+      "Calibre": ".177 (4.5 mm)",
+      "Operating System": "300 bar / 200 bar Compressed Air Technology",
+      "Trigger System": "Mechanical Two-Stage Match Trigger",
+      "Stock & Chassis": "Silver Anodized Alutec Aluminium Skeleton Stock",
+      "Sighting System": "Walther Precision Match Diopter & Front Tunnel on Risers",
+      "Velocity / Energy": "Approx. 170-175 m/s (< 7.5 Joules Competition Spec)"
+    },
+    conditionDisclosure: [
+      "Verified 2021 German receiver proofmark 'DE 2021' with serial number KBB7127.",
+      "Clean matte silver Alutec stock with custom wood contour insert on anatomical grip.",
+      "Mechanical trigger break and regulator output thoroughly checked on range firing bench.",
+      "Includes Walther folding blue multi-tool and black Walther accessory box with weights/adapters."
+    ],
+    includedItems: [
+      "2021 Walther LG400 Alutec Silver 10m Match Air Rifle (SN KBB7127)",
+      "Original Walther Compressed Air Cylinder (Valid to 2031)",
+      "Walther Precision Match Diopter & Front Sight Assembly on Risers",
+      "Walther Accessory Box with Counterweights & Filling Adapter",
+      "Walther Blue Folding Multi-Tool Hex Set"
+    ],
+    badge: "2021 Build / SN KBB7127",
+    inStock: true,
+    featured: false
   },
   {
     id: "morini-cm-162ei-2022-01",
@@ -1272,6 +1475,151 @@ export const PRODUCTS: Product[] = [
       "Brass Air Cylinder Charging / Filling Adapter"
     ],
     badge: "Valid to 2033 / Titanium",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "steyr-evo-10-silver-2025-01",
+    slug: "2025-steyr-evo-10-mechanical-air-pistol-silver",
+    title: "2025 Steyr evo 10 Mechanical 10m Match Air Pistol (Silver Frame — Dual Cylinders)",
+    brand: "Steyr",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Mint / Like-New 2025 Build",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned competition air weapon transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/steyr-evo-10-silver-2025-1.webp"
+    ],
+    shortDescription: "Verified pre-owned 2025 Steyr evo 10 mechanical 10m match air pistol in silver anodized frame (SN 916543). Features ball-bearing mechanical trigger, dual black Steyr 200 bar cylinders, Steyr walnut grip, and original green-lined hard case.",
+    fullDescription: "A near-new Austrian match classic: verified 2025 Steyr evo 10 mechanical 10m competition air pistol in silver anodized finish (Serial No. 916543, Made in Austria). Built with Steyr's patented stabilizer, fluted stainless barrel with 8-duct STEYR compensator, and ultra-crisp ball-bearing mechanical two-stage match trigger. Fitted with a stippled Steyr anatomical walnut match grip with adjustable palm shelf. Outstanding value package featuring TWO black Steyr 200 bar compressed air cylinders (2035 ISSF window), original Steyr Sport green-velvet hard case, brass charging adapter, and factory accessory tray.",
+    specifications: {
+      "Model": "Steyr evo 10 Mechanical (Silver Frame)",
+      "Manufacturing Year": "2025 (Serial No. 916543, Made in Austria)",
+      "Cylinder Validity": "Dual Black Steyr 200 bar Match Cylinders (Valid to 2035 ISSF)",
+      "Calibre": ".177 (4.5 mm) Match Pellets",
+      "Trigger System": "Precision Ball-Bearing Mechanical Two-Stage Match Trigger",
+      "Trigger Pull Weight": "Calibrated to ISSF 500g Standard",
+      "Frame & Barrel": "Silver Anodized Frame with Fluted Barrel & 8-Duct Compensator",
+      "Grip": "Stippled Steyr Anatomic Walnut Match Grip with Adjustable Palm Shelf",
+      "Sighting System": "Fully Micro-Adjustable Match Rear Sight & Front Sight Blade",
+      "Velocity / Energy": "Approx. 150-155 m/s (< 7.5 Joules ISSF Competition Standard)"
+    },
+    conditionDisclosure: [
+      "Authentic Austrian proofmarks with serial number 916543.",
+      "Like-new 2025 cosmetic condition across silver frame, compensator, and grip.",
+      "Mechanical match trigger, stabilizer, and dry-fire mechanism verified 100% operational.",
+      "Includes TWO black Steyr compressed air cylinders, brass fill adapter, and Steyr green velvet flight case."
+    ],
+    includedItems: [
+      "2025 Steyr evo 10 Mechanical 10m Match Air Pistol (SN 916543)",
+      "2x Original Black Steyr 200 bar Match Cylinders (Valid to 2035)",
+      "Steyr Stippled Anatomical Walnut Match Grip",
+      "Original Steyr Sport Green-Lined Hard Flight Case",
+      "Brass Air Cylinder Charging Adapter & Tool Case"
+    ],
+    badge: "2025 Build / Dual Cylinders",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "steyr-evo-10e-silver-2024-01",
+    slug: "2024-steyr-evo-10e-electronic-air-pistol-silver",
+    title: "2024 Steyr evo 10 E Electronic 10m Match Air Pistol (Silver Edition — Valid to 2034)",
+    brand: "Steyr",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Excellent / Dual 01/34 Cylinders",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned competition air weapon transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/steyr-evo-10e-silver-2024-1.webp",
+      "/images/products/pistols/steyr-evo-10e-silver-2024-2.webp",
+      "/images/products/pistols/steyr-evo-10e-silver-2024-3.webp"
+    ],
+    shortDescription: "Verified pre-owned 2024 Steyr evo 10 E electronic 10m match air pistol in silver finish (SN 606941). Features electronic trigger, dual silver Steyr cylinders stamped 2024/01 (valid to Jan 2034 ISSF), walnut grip, and Steyr hard case.",
+    fullDescription: "An elite Olympic electronic pistol setup: verified 2024 Steyr evo 10 E (Electronic Trigger) 10m match air pistol in brushed silver anodized finish (Serial No. 606941, Made in Austria). Marked 'evo 10 E — STEYR SPORT AUSTRIA' on the frame, delivering drag-free electronic trigger release powered by an internal rechargeable battery, coupled with Steyr's patented stabilizer and vented barrel shroud. Includes TWO matching silver Steyr 200 bar match compressed air cylinders clearly stamped '2024/01 34' (valid until January 2034 under ISSF 10-year rules). Complete with anatomical walnut match grip with adjustable palm rest, brass charging adapter, and original Steyr green-velvet flight case.",
+    specifications: {
+      "Model": "Steyr evo 10 E Electronic (Silver Edition)",
+      "Manufacturing Year": "2024 (Serial No. 606941, Steyr Sport Austria)",
+      "Cylinder Validity": "Dual Silver Steyr 200 bar Cylinders Stamped 2024/01 (Valid to Jan 2034 ISSF)",
+      "Calibre": ".177 (4.5 mm) Match Pellets",
+      "Trigger System": "Electronic Match Trigger with Rechargeable Battery",
+      "Trigger Pull Weight": "Calibrated to ISSF 500g Standard",
+      "Frame & Barrel": "Silver Anodized Frame with Vented Shroud & Patented Stabilizer",
+      "Grip": "Steyr Anatomical Walnut Match Grip with Adjustable Palm Rest",
+      "Sighting System": "Fully Micro-Adjustable Match Rear Sight & Front Sight Blade",
+      "Velocity / Energy": "Approx. 150-155 m/s (< 7.5 Joules ISSF Competition Standard)"
+    },
+    conditionDisclosure: [
+      "Verified Austrian receiver stamp 'evo 10 E' and serial number 606941.",
+      "Cylinder closeup verifies factory stamp '2024/01 34' — certified valid until January 2034 under ISSF rules.",
+      "Electronic trigger circuit, switch response, and battery retention verified 100% operational.",
+      "Supplied with TWO matching silver cylinders, Steyr green-velvet hard flight case, and brass fill adapter."
+    ],
+    includedItems: [
+      "2024 Steyr evo 10 E Electronic 10m Match Air Pistol (SN 606941)",
+      "2x Factory Silver Steyr 200 bar Cylinders (Stamped 2024/01 — Valid to Jan 2034)",
+      "Steyr Anatomical Walnut Match Grip",
+      "Original Steyr Green-Lined Protective Flight Case",
+      "Brass Air Cylinder Charging / Filling Adapter"
+    ],
+    badge: "Dual 01/34 Cylinders / E-Trigger",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "morini-cm-162ei-2018-dual-2024-01",
+    slug: "2018-morini-cm-162ei-electronic-air-pistol-2024-cylinders",
+    title: "2018 Morini CM 162 EI Electronic 10m Match Air Pistol (Dual 2024 Red Cylinders)",
+    brand: "Morini",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Very Good / Upgraded Dual 2024 Cylinders",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned competition air weapon transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/morini-cm-162ei-2018-dual-2024-1.webp"
+    ],
+    shortDescription: "Verified pre-owned 2018 Morini CM 162 EI electronic 10m match air pistol (SN 30648, Made in Switzerland). Upgraded with TWO 2024-stamped Red Morini cylinders (2024/W — valid to 2034 ISSF), walnut match grip & Morini red velvet flight case.",
+    fullDescription: "Exceptional competition longevity: authentic 2018 Morini CM 162 EI electronic 10m match air pistol in matte black finish (Serial No. 30648, Made in Switzerland). Powered by Morini's renowned electronic micro-switch trigger with gold trigger blade for instantaneous, zero-creep shot release. Major highlight: both cylinders are upgraded factory-new 2024 Red Morini Competition 200 bar cylinders clearly stamped '2024/W', granting full ISSF tournament certification through 2034. Complete with Cesare Morini anatomical walnut match grip with adjustable palm rest, brass charging adapter, and original black Morini flight case with red velvet pad.",
+    specifications: {
+      "Model": "Morini CM 162 EI Electronic (Black Frame / Red Cylinders)",
+      "Manufacturing Year": "2018 (Serial No. 30648, Made in Switzerland)",
+      "Cylinder Validity": "Dual Upgraded 2024 Red Morini Cylinders (Stamped 2024/W, Valid to 2034 ISSF)",
+      "Calibre": ".177 (4.5 mm) Match Pellets",
+      "Trigger System": "Friction-Free Electronic Match Trigger with Gold Blade",
+      "Trigger Pull Weight": "Calibrated to ISSF 500g Standard",
+      "Grip": "Cesare Morini Anatomical Walnut Match Grip with Adjustable Palm Rest",
+      "Sighting System": "Fully Adjustable Match Rear Sight & Front Blade",
+      "Velocity / Energy": "Approx. 150-155 m/s (< 7.5 Joules ISSF Competition Standard)"
+    },
+    conditionDisclosure: [
+      "Authentic Swiss serial number 30648 on matte black frame.",
+      "Upgraded with TWO brand-new 2024 Red Morini cylinders (stamped 2024/W — valid to 2034 under ISSF rules).",
+      "Electronic trigger circuitry, battery compartment, and dry-fire training mode verified 100% operational.",
+      "Complete with Morini hard case with red velvet pad, brass fill adapter, and accessory box."
+    ],
+    includedItems: [
+      "2018 Morini CM 162 EI Electronic Air Pistol (SN 30648)",
+      "2x Upgraded 2024 Red Morini 200 bar Match Cylinders (Stamped 2024/W — Valid to 2034)",
+      "Cesare Morini Anatomical Walnut Match Grip",
+      "Original Morini Hard Flight Case with Red Velvet Pad",
+      "Brass Air Cylinder Charging / Filling Adapter & Tool Box"
+    ],
+    badge: "Dual 2034 Cylinders",
     inStock: true,
     featured: true
   },
@@ -2072,7 +2420,7 @@ export const CATEGORIES = [
     slug: "second-hand-weapons",
     title: "Second-Hand Weapons",
     subtitle: "Verified pre-owned 10m air rifles & pistols with transparent inspection history",
-    count: 18,
+    count: PRODUCTS.filter(p => p.category === 'second-hand-weapons').length,
     tag: "Priority Focus",
     image: "/images/products/rifles/feinwerkbau-800-alu-2018-cylinder-2024.webp",
     description: "Every pre-owned listing on ArmsXchange goes through strict manual review: cylinder manufacturing dates, pressure integrity, and cosmetic condition disclosures."
@@ -2081,7 +2429,7 @@ export const CATEGORIES = [
     slug: "new-weapons",
     title: "New Weapons",
     subtitle: "Brand-new Olympic air rifles & pistols from Walther, Feinwerkbau, Steyr & Morini",
-    count: 10,
+    count: PRODUCTS.filter(p => p.category === 'new-weapons').length,
     tag: "Olympic Brands",
     image: "/images/products/rifles/walther-lg500-itec-anatomic-e-electronic-trigger.webp",
     description: "Direct access to world-leading competition rifles and match pistols with full manufacturer warranty and clear GST disclosures."
@@ -2090,7 +2438,7 @@ export const CATEGORIES = [
     slug: "accessories",
     title: "Shooting Accessories",
     subtitle: "MEC precision sights, buttplates, Sauer & AHG boots, Corami footwear",
-    count: 10,
+    count: PRODUCTS.filter(p => p.category === 'accessories').length,
     tag: "Competition Gear",
     image: "/images/products/accessories/sauer-rifle-shoes-perfect-top.webp",
     description: "Fine-tune your setup with competition sights, anatomical buttplates, and ISSF-approved match footwear for rifle and pistol disciplines."
@@ -2099,7 +2447,7 @@ export const CATEGORIES = [
     slug: "pellets",
     title: "Match Pellets",
     subtitle: "RWS R10 batch-selected match rifle and pistol .177 flat head wadcutters",
-    count: 3,
+    count: PRODUCTS.filter(p => p.category === 'pellets').length,
     tag: "Precision Ammunition",
     image: "/images/products/pellets/rws-r10-match-rifle-pellets-449mm.webp",
     description: "Competition-tested pellets in calibrated 4.49mm and 4.50mm head sizes for pinpoint 10-ring grouping."
