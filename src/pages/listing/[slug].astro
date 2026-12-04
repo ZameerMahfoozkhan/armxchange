@@ -44,11 +44,14 @@ function getCylinderBadge(specs: Record<string, string>, isPreOwned: boolean): s
 }
 
 function getTriggerBadge(specs: Record<string, string>, title: string): string {
-  const combined = `${specs["Trigger System"] || ""} ${specs["Trigger"] || ""} ${title}`.toLowerCase();
-  if (combined.includes("electronic") || combined.includes("e-trigger") || combined.includes("e trigger") || combined.includes(" e ")) {
+  const combined = `${specs["Trigger System"] || ""} ${specs["Trigger"] || ""} ${title}`;
+  if (/\bmechanical\b/i.test(combined)) {
+    return "Match Mechanical";
+  }
+  if (/\b(electronic|e[-\s]+trigger|162\s*ei|cm\s*200\s*ei|evo\s*10\s*e|challenge\s*e|itec\s*e|anatomic\s*e)\b|\(\s*e\s*\)/i.test(combined)) {
     return "Electronic E-Trigger";
   }
-  if (combined.includes("mechanical") || combined.includes("two-stage") || combined.includes("2-stage")) {
+  if (/\b(two-stage|2-stage|match trigger)\b/i.test(combined)) {
     return "Match Mechanical";
   }
   const raw = specs["Trigger System"] || specs["Trigger"] || "";
