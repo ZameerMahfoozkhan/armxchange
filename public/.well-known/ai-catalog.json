@@ -19,7 +19,7 @@
       "type": "marketplace",
       "disciplines": ["10m Air Rifle", "10m Air Pistol"],
       "condition": "Pre-Owned / Verified",
-      "totalListings": 31,
+      "totalListings": 32,
       "brands": ["Walther", "Feinwerkbau", "Morini", "Steyr"]
     },
     {
@@ -28,11 +28,12 @@
       "type": "marketplace",
       "discipline": "10m Air Rifle",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 16,
+      "totalListings": 17,
       "brands": ["Walther", "Feinwerkbau", "Steyr"],
       "featuredModels": [
         "Walther LG400 Anatomic (2025 - SN KBC4604)",
         "Walther LG500 itec M (2024 - Cylinder to 04/34, SN 090641)",
+        "Walther LG400 Anatomic (2017 - SN KBA4161, Full Loaded Accessories)",
         "Walther LG400 Anatomic (2021 - Blue Laminate & MEC Contact III)",
         "Walther LG400 Alutec Silver (2021 - SN KBB7127)",
         "Walther LG500 itec E Electronic (2023 - Valid to 11/33)",

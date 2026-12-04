@@ -850,6 +850,68 @@ export const PRODUCTS: Product[] = [
     featured: false
   },
   {
+    id: "walther-lg400-anatomic-2017-kba4161",
+    slug: "2017-walther-lg400-anatomic-air-rifle-kba4161",
+    title: "2017 Walther LG400 Anatomic Match Air Rifle (Full Loaded Accessory Kit — SN KBA4161)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Very Good / Range Proven (SN KBA4161)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-1.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-2.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-3.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-4.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-5.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-6.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-7.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-8.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-9.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-10.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-11.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-12.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-13.webp",
+      "/images/products/rifles/walther-lg400-anatomic-2017-kba4161-14.webp"
+    ],
+    shortDescription: "Pre-owned 2017 Walther LG400 Anatomic 10m match air rifle (SN KBA4161) in blue-grey laminated stock with full factory accessory kit and air cylinder valid to August 2027.",
+    fullDescription: "Verified pre-owned 2017 Walther LG400 Anatomic 10m competition air rifle bearing serial number KBA4161 ('Made in Germany cal. 4.5 F'). Built on Walther's blue-grey multi-laminate Anatomic wood stock with a mechanical match trigger and integrated dry-fire selector lever ('T'). Comes with the complete range-ready accessory bundle including Walther precision match diopter sight, silver muzzle extension with front sight tunnel on elevation risers, adjustable match buttplate with hook, Walther 300-bar silver compressed air cylinder stamped 'USEABLE TILL: 08/027' (manometer in the green zone), original Walther blue folding hex multi-tool, brass cylinder filling adapter, blue Walther accessory storage case with mounting screws and cleaning cord, circular eye blinder, pellet storage box, safety breech cord, and original black Walther hard flight case. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, under 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Model": "Walther LG400 Anatomic (Mechanical)",
+      "Manufacture Year / SN": "2017 (SN KBA4161 — Made in Germany)",
+      "Cylinder Validity": "Valid to August 2027 (Factory Stamped 08/027 — 300 bar)",
+      "Trigger": "Mechanical Match Two-Stage Trigger with Dry-Fire Lever (T)",
+      "Stock": "Blue-Grey Multi-Laminate Anatomic Wood Stock",
+      "Sighting System": "Walther Precision Match Rear Diopter (bei H T) & Front Sight Tunnel on Elevation Risers",
+      "Included Kit": "Full Loaded Bundle: Multi-Tool, Brass Adapter, Blue Case, Blinder, Pellet Box & Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Verified German proofmark ('Made in Germany cal. 4.5 F') with engraved serial number KBA4161.",
+      "Silver 300-bar Walther compressed air cylinder stamped 'USEABLE TILL: 08/027' with gauge holding green pressure.",
+      "Blue-grey multi-laminate Anatomic stock showing crisp 'WALTHER' and 'ANATOMIC' branding with range inspection decals.",
+      "Supplied as a complete match kit with factory tools, brass charging adapter, eye blinder, spare hardware, and flight case."
+    ],
+    includedItems: [
+      "2017 Walther LG400 Anatomic 10m Match Air Rifle (SN KBA4161)",
+      "Walther Silver 300-Bar Compressed Air Cylinder (Valid to 08/2027)",
+      "Walther Precision Match Rear Diopter & Front Sight Tunnel on Risers",
+      "Original Walther Silver Muzzle Extension & Adjustable Match Buttplate with Hook",
+      "Walther Blue Folding Hex Multi-Tool & Brass Cylinder Filling Adapter",
+      "Walther Blue Accessory Box with Mounting Screws & Barrel Cleaning Cord",
+      "Circular Black Eye Blinder, Safety Breech Cord, Pellet Storage Box & Walther Hard Flight Case"
+    ],
+    badge: "Full Kit / Valid to 2027",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "morini-cm-162ei-2022-01",
     slug: "2022-morini-cm-162ei-electronic-air-pistol",
     title: "2022 Morini CM 162EI Electronic 10m Match Air Pistol (Size S Grip)",
