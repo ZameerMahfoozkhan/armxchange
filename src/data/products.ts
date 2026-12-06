@@ -912,6 +912,108 @@ export const PRODUCTS: Product[] = [
     featured: true
   },
   {
+    id: "fwb-900-alu-2026-sn16906231",
+    slug: "2026-feinwerkbau-900-alu-air-rifle-sn16906231",
+    title: "2026 Feinwerkbau 900 Alu Match Air Rifle (Mechanical Trigger — SN 16906231)",
+    brand: "Feinwerkbau",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2026 Model (SN 16906231)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned competition air weapon transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/feinwerkbau-900-alu-2026-1.webp",
+      "/images/products/rifles/feinwerkbau-900-alu-2026-2.webp",
+      "/images/products/rifles/feinwerkbau-900-alu-2026-3.webp",
+      "/images/products/rifles/feinwerkbau-900-alu-2026-4.webp"
+    ],
+    shortDescription: "Verified pre-owned 2026 Feinwerkbau 900 Alu 10m match air rifle (SN 16906231). Features mechanical match trigger, silver sight elevation risers, FWB precision diopter, and factory 1/26 air cylinder valid to January 2036.",
+    fullDescription: "A rare current-year pre-owned listing: the 2026 Feinwerkbau 900 Alu 10m competition air rifle manufactured in Germany (Serial No. 16906231). Built on Feinwerkbau's milled black anodized aluminium chassis with silver receiver housing, integrated recoil absorber, and precision two-stage mechanical match trigger. Paired with a factory-original silver Feinwerkbau compressed air cylinder stamped 'D-Feinwerkbau TARA 0,321 kg 1/26 NETTO 0,048 kg', providing full 10-year ISSF competition validity until January 2036 (manometer verified in the green zone). Equipped with skeletonized silver sight elevation risers beneath the Feinwerkbau match rear diopter and front sight tunnel, adjustable Feinwerkbau cheekpiece, sculpted black anatomical grip, black-and-silver adjustable forend palm rest, and multi-element calibrated Feinwerkbau match buttplate.",
+    specifications: {
+      "Model": "Feinwerkbau 900 Alu (Mechanical)",
+      "Manufacture Year / SN": "2026 (SN 16906231 — Made in Germany)",
+      "Cylinder Validity": "Valid to January 2036 (Factory Stamped 1/26 — 200 bar)",
+      "Calibre": ".177 (4.5 mm) — ISSF 10m Competition Standard",
+      "Trigger System": "Mechanical Match Two-Stage Trigger (Precision Adjustable)",
+      "Stock & Chassis": "Black Anodized Aluminium 900 Alu Chassis with Silver Receiver",
+      "Sighting System": "Feinwerkbau Match Rear Diopter & Front Sight Tunnel on Silver Elevation Risers",
+      "Buttplate & Forend": "Feinwerkbau Calibrated Multi-Element Match Buttplate & Adjustable Alloy Palm Rest",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Verified German manufacture ('Feinwerkbau Made in Germany') with engraved serial number 16906231.",
+      "Factory silver Feinwerkbau cylinder stamped '1/26' ('TARA 0,321 kg', 'NETTO 0,048 kg') valid to January 2036 under ISSF 10-year rules, holding steady pressure in the green zone.",
+      "Black anodized chassis, silver barrel sleeve, mechanical trigger, and loading lever in mint condition.",
+      "Equipped with skeletonized silver sight risers, Feinwerkbau match diopter, adjustable cheekpiece, and calibrated buttplate."
+    ],
+    includedItems: [
+      "2026 Feinwerkbau 900 Alu 10m Match Air Rifle (SN 16906231)",
+      "Factory Original Silver Feinwerkbau Air Cylinder (Stamped 1/26 — Valid to 01/2036)",
+      "Feinwerkbau Precision Match Rear Diopter & Front Sight Tunnel on Silver Risers",
+      "Feinwerkbau Adjustable Forend Palm Rest & Calibrated Multi-Element Buttplate"
+    ],
+    badge: "2026 Model / 01/36 Cylinder",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "steyr-challenge-purple-2024-01",
+    slug: "2024-steyr-challenge-purple-mechanical-air-rifle",
+    title: "2024 Steyr Challenge Match Air Rifle — Purple Edition (Mechanical Trigger)",
+    brand: "Steyr",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Mint / Competition Ready",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned competition air weapon transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/steyr-challenge-purple-2024-1.webp",
+      "/images/products/rifles/steyr-challenge-purple-2024-2.webp",
+      "/images/products/rifles/steyr-challenge-purple-2024-3.webp",
+      "/images/products/rifles/steyr-challenge-purple-2024-4.webp"
+    ],
+    shortDescription: "Verified pre-owned 2024 Steyr Challenge 10m match air rifle in signature purple anodized chassis. Features mechanical match trigger, Steyr Stabilizer, MEC Contact III buttplate, diopter with blinder, Capapie glove & flight case.",
+    fullDescription: "A standout pre-owned competition rifle: the 2024 Steyr Challenge 10m match air rifle finished in Steyr's distinctive purple anodized aluminium chassis. Engineered with Steyr's patented integrated stabilizer system ('STABILIZER' barrel shroud) and crisp mechanical two-stage match trigger for vibration-free shot release. Upgraded with a precision MEC Contact III multi-adjustable silver match buttplate, paired with a Steyr Sport adjustable cheekpiece, stippled black anatomical match grip, adjustable forend handrest, and original silver Steyr compressed air cylinder. Delivered as a complete range-ready package with rear match diopter sight and circular eye blinder, front sight tunnel on elevation riser, Capapie ('CAM FIT') black-and-gold shooting glove, Steyr transparent tool case with T-handle hex key & charging adapter, RWS R10 Match pellets, and egg-foam padded hard flight case.",
+    specifications: {
+      "Model": "Steyr Challenge — Purple Edition (Mechanical)",
+      "Manufacturing Year": "2024 (Made in Austria)",
+      "Cylinder Validity": "Original Silver Steyr 200 bar Compressed Air Cylinder (Inspected)",
+      "Calibre": ".177 (4.5 mm) — ISSF 10m Competition Standard",
+      "Trigger System": "Steyr Mechanical Match Two-Stage Trigger",
+      "Stock & Chassis": "Purple Anodized Monolithic Aluminium Chassis with Patented Steyr Stabilizer",
+      "Buttplate & Cheekpiece": "MEC Contact III Multi-Adjustable Buttplate & Steyr Sport Adjustable Cheekpiece",
+      "Sighting System": "Precision Match Rear Diopter with Eye Blinder & Front Sight Tunnel on Risers",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "2024 model Steyr Challenge in vibrant purple anodized chassis with crisp 'STEYR' and 'CHALLENGE' engravings.",
+      "Official competition equipment control inspection sticker intact on the purple receiver housing.",
+      "Mechanical match trigger, Steyr Stabilizer action, and original silver Steyr air cylinder inspected operational.",
+      "Upgraded with MEC Contact III competition buttplate and Steyr Sport adjustable cheekpiece.",
+      "Supplied with match diopter and eye blinder, Capapie shooting glove, Steyr tool box, RWS R10 Match pellets, and hard flight case."
+    ],
+    includedItems: [
+      "2024 Steyr Challenge 10m Match Air Rifle (Purple Anodized Chassis)",
+      "Original Silver Steyr 200 bar Compressed Air Cylinder",
+      "MEC Contact III Multi-Adjustable Silver Match Buttplate",
+      "Match Rear Diopter Sight with Circular Eye Blinder & Front Sight Tunnel",
+      "Capapie ('CAM FIT') Black & Gold Shooting Glove",
+      "Steyr Transparent Tool Box with T-Handle Hex Key & Filling Adapter",
+      "RWS R10 Match .177 Pellet Tin & Egg-Foam Hard Flight Case"
+    ],
+    badge: "Purple Edition / MEC Contact III",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "morini-cm-162ei-2022-01",
     slug: "2022-morini-cm-162ei-electronic-air-pistol",
     title: "2022 Morini CM 162EI Electronic 10m Match Air Pistol (Size S Grip)",

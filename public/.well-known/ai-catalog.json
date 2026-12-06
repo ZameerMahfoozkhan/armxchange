@@ -19,7 +19,7 @@
       "type": "marketplace",
       "disciplines": ["10m Air Rifle", "10m Air Pistol"],
       "condition": "Pre-Owned / Verified",
-      "totalListings": 32,
+      "totalListings": 34,
       "brands": ["Walther", "Feinwerkbau", "Morini", "Steyr"]
     },
     {
@@ -28,9 +28,11 @@
       "type": "marketplace",
       "discipline": "10m Air Rifle",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 17,
+      "totalListings": 19,
       "brands": ["Walther", "Feinwerkbau", "Steyr"],
       "featuredModels": [
+        "Feinwerkbau 900 Alu (2026 - 1/26 Cylinder to 01/36, SN 16906231)",
+        "Steyr Challenge Purple Edition (2024 - Mechanical, MEC Contact III)",
         "Walther LG400 Anatomic (2025 - SN KBC4604)",
         "Walther LG500 itec M (2024 - Cylinder to 04/34, SN 090641)",
         "Walther LG400 Anatomic (2017 - SN KBA4161, Full Loaded Accessories)",
