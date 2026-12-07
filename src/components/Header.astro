@@ -1,5 +1,19 @@
 ---
-import { CONTACT_INFO } from '../data/products';
+import { CONTACT_INFO, PRODUCTS } from '../data/products';
+
+const preOwnedTotal = PRODUCTS.filter(p => p.isPreOwned).length;
+const preOwnedRifles = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-rifles').length;
+const preOwnedPistols = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-pistols').length;
+
+const newRifles = PRODUCTS.filter(p => p.category === 'new-weapons' && p.subcategory === 'air-rifles').length;
+const newPistols = PRODUCTS.filter(p => p.category === 'new-weapons' && p.subcategory === 'air-pistols').length;
+const newTotal = newRifles + newPistols;
+
+const bootsCount = PRODUCTS.filter(p => p.category === 'accessories' && p.subcategory === 'footwear').length;
+const sightsCount = PRODUCTS.filter(p => p.category === 'accessories' && p.subcategory === 'sights').length;
+const hardwareCount = PRODUCTS.filter(p => p.category === 'accessories' && p.subcategory === 'accessories').length;
+const accTotal = PRODUCTS.filter(p => p.category === 'accessories').length;
+const pelletsCount = PRODUCTS.filter(p => p.category === 'pellets').length;
 import Logo from './Logo.astro';
 import WhatsAppIcon from './WhatsAppIcon.astro';
 
@@ -73,7 +87,7 @@ const isActive = (path: string) => {
                   <div class="dropdown-item-text">
                     <div class="dropdown-item-title-row">
                       <span class="dropdown-item-title">10m Air Rifles</span>
-                      <span class="dropdown-item-pill">Inspected</span>
+                      <span class="dropdown-item-pill">{preOwnedRifles} Listed</span>
                     </div>
                     <p class="dropdown-item-desc">Certified match air rifles with valid cylinder checks</p>
                   </div>
@@ -90,16 +104,16 @@ const isActive = (path: string) => {
                   <div class="dropdown-item-text">
                     <div class="dropdown-item-title-row">
                       <span class="dropdown-item-title">10m Air Pistols</span>
-                      <span class="dropdown-item-pill">Concierge</span>
+                      <span class="dropdown-item-pill">{preOwnedPistols} Listed</span>
                     </div>
-                    <p class="dropdown-item-desc">Olympic precision match pistols & athlete requests</p>
+                    <p class="dropdown-item-desc">{preOwnedPistols} inspected match pistols from Morini, Steyr, Walther &amp; Pardini</p>
                   </div>
                 </a>
               </div>
 
               <div class="dropdown-footer">
                 <a href="/second-hand-weapons/" class="dropdown-footer-link">
-                  <span>Browse All Pre-Owned Weapons</span>
+                  <span>Browse All Pre-Owned Weapons ({preOwnedTotal})</span>
                   <span class="dropdown-footer-arrow">→</span>
                 </a>
               </div>
@@ -135,7 +149,7 @@ const isActive = (path: string) => {
                   <div class="dropdown-item-text">
                     <div class="dropdown-item-title-row">
                       <span class="dropdown-item-title">10m Match Air Rifles</span>
-                      <span class="dropdown-item-pill new">New</span>
+                      <span class="dropdown-item-pill new">{newRifles} Rifles</span>
                     </div>
                     <p class="dropdown-item-desc">Walther LG500, Feinwerkbau 900 & Steyr Challenge</p>
                   </div>
@@ -152,7 +166,7 @@ const isActive = (path: string) => {
                   <div class="dropdown-item-text">
                     <div class="dropdown-item-title-row">
                       <span class="dropdown-item-title">10m Match Air Pistols</span>
-                      <span class="dropdown-item-pill new">New</span>
+                      <span class="dropdown-item-pill new">{newPistols} Pistols</span>
                     </div>
                     <p class="dropdown-item-desc">Morini CM200EI / 162 & Steyr Evo 10 E</p>
                   </div>
@@ -161,7 +175,7 @@ const isActive = (path: string) => {
 
               <div class="dropdown-footer">
                 <a href="/new-weapons/" class="dropdown-footer-link">
-                  <span>Explore All New Match Weapons</span>
+                  <span>Explore All New Match Weapons ({newTotal})</span>
                   <span class="dropdown-footer-arrow">→</span>
                 </a>
               </div>
@@ -194,7 +208,7 @@ const isActive = (path: string) => {
                   <div class="dropdown-item-text">
                     <div class="dropdown-item-title-row">
                       <span class="dropdown-item-title">Shooting Boots</span>
-                      <span class="dropdown-item-pill">Boots</span>
+                      <span class="dropdown-item-pill">{bootsCount} Items</span>
                     </div>
                     <p class="dropdown-item-desc">ISSF stability match footwear: Sauer, AHG & Corami</p>
                   </div>
@@ -214,7 +228,7 @@ const isActive = (path: string) => {
                   <div class="dropdown-item-text">
                     <div class="dropdown-item-title-row">
                       <span class="dropdown-item-title">Match Sights & Scopes</span>
-                      <span class="dropdown-item-pill">Scope</span>
+                      <span class="dropdown-item-pill">{sightsCount} Sights</span>
                     </div>
                     <p class="dropdown-item-desc">Precision MEC Spy diopters, variable irises & optics</p>
                   </div>
@@ -231,7 +245,7 @@ const isActive = (path: string) => {
                   <div class="dropdown-item-text">
                     <div class="dropdown-item-title-row">
                       <span class="dropdown-item-title">Stock Hardware & Buttplates</span>
-                      <span class="dropdown-item-pill">Stock</span>
+                      <span class="dropdown-item-pill">{hardwareCount} Parts</span>
                     </div>
                     <p class="dropdown-item-desc">MEC Contact 4 buttplates, cheekpieces & balance weights</p>
                   </div>
@@ -240,7 +254,7 @@ const isActive = (path: string) => {
 
               <div class="dropdown-footer">
                 <a href="/accessories/" class="dropdown-footer-link">
-                  <span>Explore All Match Accessories</span>
+                  <span>Explore All Match Accessories ({accTotal})</span>
                   <span class="dropdown-footer-arrow">→</span>
                 </a>
               </div>
@@ -359,59 +373,59 @@ const isActive = (path: string) => {
                 <svg width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #059669; flex-shrink: 0;">
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
-                <span>Verified</span>
+                <span>Verified · {preOwnedTotal}</span>
               </span>
             </a>
             <div class="drawer-sublinks">
               <a href="/second-hand-air-rifles/" class="drawer-sublink">
                 <span class="drawer-sublink-bullet"></span>
-                <span>10m Air Rifles</span>
+                <span>10m Air Rifles ({preOwnedRifles})</span>
               </a>
               <a href="/second-hand-air-pistols/" class="drawer-sublink">
                 <span class="drawer-sublink-bullet"></span>
-                <span>10m Air Pistols</span>
+                <span>10m Air Pistols ({preOwnedPistols})</span>
               </a>
             </div>
           </li>
           <li>
             <a href="/new-weapons/" class="drawer-link">
-              <span>New Competition Weapons</span>
+              <span>New Competition Weapons ({newTotal})</span>
               <span class="drawer-arrow" aria-hidden="true">→</span>
             </a>
             <div class="drawer-sublinks">
               <a href="/10m-air-rifles/" class="drawer-sublink">
                 <span class="drawer-sublink-bullet"></span>
-                <span>10m Match Air Rifles</span>
+                <span>10m Match Air Rifles ({newRifles})</span>
               </a>
               <a href="/10m-air-pistols/" class="drawer-sublink">
                 <span class="drawer-sublink-bullet"></span>
-                <span>10m Match Air Pistols</span>
+                <span>10m Match Air Pistols ({newPistols})</span>
               </a>
             </div>
           </li>
           <li>
             <a href="/accessories/" class="drawer-link">
-              <span>Shooting Accessories</span>
+              <span>Shooting Accessories ({accTotal})</span>
               <span class="drawer-arrow" aria-hidden="true">→</span>
             </a>
             <div class="drawer-sublinks">
               <a href="/shooting-boots/" class="drawer-sublink">
                 <span class="drawer-sublink-bullet"></span>
-                <span>Shooting Boots</span>
+                <span>Shooting Boots ({bootsCount})</span>
               </a>
               <a href="/accessories/" class="drawer-sublink">
                 <span class="drawer-sublink-bullet"></span>
-                <span>Match Sights & Scopes</span>
+                <span>Match Sights & Scopes ({sightsCount})</span>
               </a>
               <a href="/accessories/" class="drawer-sublink">
                 <span class="drawer-sublink-bullet"></span>
-                <span>Stock Hardware & Buttplates</span>
+                <span>Stock Hardware & Buttplates ({hardwareCount})</span>
               </a>
             </div>
           </li>
           <li>
             <a href="/pellets/" class="drawer-link">
-              <span>RWS Match Pellets</span>
+              <span>RWS Match Pellets ({pelletsCount})</span>
               <span class="drawer-arrow" aria-hidden="true">→</span>
             </a>
           </li>

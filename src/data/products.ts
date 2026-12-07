@@ -29,6 +29,55 @@ export interface Product {
 // Ordered newest-added first for pre-owned inventory so latest uploads appear at the top.
 export const PRODUCTS: Product[] = [
   {
+    id: "pardini-k12-absorber-2023-01",
+    slug: "2023-pardini-k12-absorber-mechanical-air-pistol",
+    title: "2023 Pardini K12 Absorber Mechanical 10m Match Air Pistol (Dual Cylinders — 69th NSCC Verified)",
+    brand: "Pardini",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Very Good / 69th NSCC Bhopal Verified",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/pardini-k12-2023-1.webp",
+      "/images/products/pistols/pardini-k12-2023-2.webp"
+    ],
+    shortDescription: "Verified pre-owned 2023 Pardini K12 Absorber mechanical 10m match air pistol (Made in Italy). Passed 69th NSCC Bhopal Equipment Control (#4098) with two black 250-bar cylinders, barrel shroud weights, charging adapter & hard case.",
+    fullDescription: "A competition-proven Italian Olympic air pistol: authentic 2023 Pardini K12 Absorber 10m match air pistol manufactured in Italy ('PARDINI — MADE IN ITALY — cal. 4.5 F'). Built with Pardini's vibration-damping Absorber recoil reduction system, precision two-stage mechanical match trigger with integrated 'P / F' dry-fire practice selector, and adjustable perforated barrel shroud equipped with two sliding silver barrel balance weights. Features an ergonomic sculpted anatomical walnut grip bearing the official Equipment Control seal (#4098) from the 69th National Shooting Championship Competition (NSCC Pistol Events, M.P. State Shooting Academy, Bhopal). Supplied as a complete range-ready kit inside the original black molded Pardini flight case with TWO black Pardini 250-bar compressed air cylinders with built-in pressure gauges, Pardini air cylinder charging adapter, and Allen hex key set. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Pardini K12 Absorber (Mechanical)",
+      "Manufacture Year": "2023 (Made in Italy — Engraved cal. 4.5 F)",
+      "Cylinder Validity": "Two Black Pardini 250 bar Air Cylinders with Manometers (Inspected)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Mechanical Match Two-Stage Trigger with Dry-Fire Practice Selector (P/F)",
+      "Recoil System": "Integrated Pardini Absorber Recoil-Free System",
+      "Barrel & Weights": "Precision Shroud with Two Adjustable Sliding Silver Barrel Weights",
+      "Grip": "Sculpted Anatomical Walnut Match Grip (Size S/M — 69th NSCC Bhopal Control #4098)",
+      "Included Kit": "2x Black Pardini Cylinders, Charging Adapter, Hex Key Set & Original Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Authentic Italian Pardini manufacture ('PARDINI K12 Absorber — MADE IN ITALY cal. 4.5 F').",
+      "Passed official Equipment Control (#4098) at the 69th National Shooting Championship Competition (NSCC Pistol Events, Bhopal).",
+      "Mechanical two-stage trigger, 'P/F' dry-fire lever, Absorber unit, and sliding shroud weights clean and functional.",
+      "Includes two original black Pardini 250-bar air cylinders with manometers, charging adapter, hex keys, and original hard flight case."
+    ],
+    includedItems: [
+      "2023 Pardini K12 Absorber 10m Match Air Pistol",
+      "2x Factory Black Pardini 250-Bar Compressed Air Cylinders with Manometers",
+      "Two Installed Silver Sliding Barrel Shroud Balance Weights",
+      "Original Pardini Cylinder Charging / Filling Adapter & Hex Key Set",
+      "Original Black Molded Pardini Protective Hard Flight Case"
+    ],
+    badge: "Dual Cylinders / 69th NSCC",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "fwb-900-alu-2026-sn16906231",
     slug: "2026-feinwerkbau-900-alu-air-rifle-sn16906231",
     title: "2026 Feinwerkbau 900 Alu Match Air Rifle (Mechanical Trigger — SN 16906231)",

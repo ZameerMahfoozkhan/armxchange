@@ -16,6 +16,8 @@ const featuredPreOwnedWeapons = featuredPreOwnedIds
   .map(id => PRODUCTS.find(p => p.id === id))
   .filter(Boolean) as typeof PRODUCTS;
 const totalPreOwnedCount = PRODUCTS.filter(p => p.isPreOwned).length;
+const preOwnedRiflesCount = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-rifles').length;
+const preOwnedPistolsCount = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-pistols').length;
 
 // 2. Olympic & Match Catalogue (Balanced selection of rifles & pistols: Walther, Feinwerkbau, Morini, Steyr)
 const featuredNewRifles = PRODUCTS.filter(p => !p.isPreOwned && p.category === 'new-weapons' && p.subcategory === 'air-rifles');
@@ -27,6 +29,8 @@ const featuredOlympicWeapons = [
   featuredNewPistols.find(p => p.id === 'steyr-evo-10e') || featuredNewPistols[1]
 ].filter(Boolean) as typeof PRODUCTS;
 const totalNewWeaponsCount = PRODUCTS.filter(p => p.category === 'new-weapons').length;
+const newRiflesCount = PRODUCTS.filter(p => p.category === 'new-weapons' && p.subcategory === 'air-rifles').length;
+const newPistolsCount = PRODUCTS.filter(p => p.category === 'new-weapons' && p.subcategory === 'air-pistols').length;
 
 // 3. Precision Shooting Accessories (Sights, Buttplates, Match Footwear)
 const featuredAccessories = [
@@ -114,7 +118,7 @@ const totalAccessoriesCount = PRODUCTS.filter(p => p.category === 'accessories')
       <div class="reveal-on-scroll" style="display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 32px; flex-wrap: wrap; gap: 16px;">
         <div>
           <div style="font-family: var(--font-sans); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #475569; margin-bottom: 6px;">
-            VERIFIED HARDWARE &middot; 10M COMPETITION READY
+            VERIFIED HARDWARE &middot; {preOwnedRiflesCount} AIR RIFLES &middot; {preOwnedPistolsCount} AIR PISTOLS
           </div>
           <h2 style="margin-bottom: 6px;">Verified Pre-Owned Weapons</h2>
           <p style="color: var(--color-text-muted);">Directly inspected 10m target air rifles & match pistols with certified cylinders and transparent condition disclosures.</p>
@@ -161,7 +165,7 @@ const totalAccessoriesCount = PRODUCTS.filter(p => p.category === 'accessories')
       <div class="reveal-on-scroll" style="display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 32px; flex-wrap: wrap; gap: 16px;">
         <div>
           <div style="font-family: var(--font-sans); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #475569; margin-bottom: 6px;">
-            FACTORY SEALED &middot; OLYMPIC & NATIONAL SPEC
+            FACTORY SEALED &middot; {newRiflesCount} AIR RIFLES &middot; {newPistolsCount} AIR PISTOLS
           </div>
           <h2 style="margin-bottom: 6px;">Olympic & Match Catalogue</h2>
           <p style="color: var(--color-text-muted);">Brand-new 10m competition rifles & precision match pistols from Walther, Feinwerkbau, Steyr, and Morini.</p>
@@ -197,7 +201,7 @@ const totalAccessoriesCount = PRODUCTS.filter(p => p.category === 'accessories')
       <div class="reveal-on-scroll" style="display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 32px; flex-wrap: wrap; gap: 16px;">
         <div>
           <div style="font-family: var(--font-sans); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #475569; margin-bottom: 6px;">
-            COMPETITION GEAR &middot; TUNING & APPAREL
+            COMPETITION GEAR &middot; {totalAccessoriesCount} MATCH ITEMS &middot; TUNING &amp; APPAREL
           </div>
           <h2 style="margin-bottom: 6px;">Precision Shooting Accessories</h2>
           <p style="color: var(--color-text-muted);">ISSF-approved match diopter sights, anatomical buttplates, and competition footwear for peak stability.</p>

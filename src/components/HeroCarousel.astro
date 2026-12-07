@@ -1,6 +1,19 @@
 ---
 import '../styles/hero-carousel.css';
 import { HERO_SLIDES, HERO_CATEGORY_CARDS } from '../data/heroSlides';
+import { PRODUCTS } from '../data/products';
+
+const preOwnedCount = PRODUCTS.filter(p => p.isPreOwned).length;
+const newWeaponsCount = PRODUCTS.filter(p => p.category === 'new-weapons').length;
+const accessoriesCount = PRODUCTS.filter(p => p.category === 'accessories').length;
+const pelletsCount = PRODUCTS.filter(p => p.category === 'pellets').length;
+
+const heroCategorySubtitles: Record<string, string> = {
+  'pre-owned-weapons': `${preOwnedCount} Verified Rifles & Pistols`,
+  'new-weapons': `${newWeaponsCount} Factory-New Models`,
+  'shooting-accessories': `${accessoriesCount} Precision Gear Items`,
+  'pellets': `${pelletsCount} Match Pellet Batches`,
+};
 ---
 
 <!-- Master Hero Section: Cinematic Full-Width Hero Carousel -->
@@ -205,7 +218,7 @@ import { HERO_SLIDES, HERO_CATEGORY_CARDS } from '../data/heroSlides';
                   <span class="armx-cat-title">{cat.title}</span>
                   <span class="armx-cat-arrow" aria-hidden="true">→</span>
                 </div>
-                <p class="armx-cat-desc">{cat.subtitle}</p>
+                <p class="armx-cat-desc">{heroCategorySubtitles[cat.id] ?? cat.subtitle}</p>
               </div>
             </a>
           ))}
@@ -231,7 +244,7 @@ import { HERO_SLIDES, HERO_CATEGORY_CARDS } from '../data/heroSlides';
                   <span class="armx-cat-title">{cat.title}</span>
                   <span class="armx-cat-arrow" aria-hidden="true">→</span>
                 </div>
-                <p class="armx-cat-desc">{cat.subtitle}</p>
+                <p class="armx-cat-desc">{heroCategorySubtitles[cat.id] ?? cat.subtitle}</p>
               </div>
             </a>
           ))}

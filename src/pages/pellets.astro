@@ -70,6 +70,16 @@ const breadcrumbSchema = {
       </p>
     </div>
 
+    <!-- Section Count Bar -->
+    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); flex-wrap: wrap; gap: 12px;">
+      <h2 style="font-size: 1.25rem; font-family: var(--font-display); font-weight: 700; margin: 0;">
+        Available Match Pellets ({pellets.length})
+      </h2>
+      <a href="/accessories/" style="font-size: 0.85rem; font-weight: 600; color: var(--brand-red); text-decoration: none;">
+        Switch to Accessories →
+      </a>
+    </div>
+
     <!-- Product Grid -->
     <div class="product-grid" style="margin-bottom: 64px;">
       {pellets.map((product, idx) => (

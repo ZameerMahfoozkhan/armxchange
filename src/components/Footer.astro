@@ -1,8 +1,17 @@
 ---
-import { CONTACT_INFO } from '../data/products';
+import { CONTACT_INFO, PRODUCTS } from '../data/products';
 import Logo from './Logo.astro';
 import WhatsAppIcon from './WhatsAppIcon.astro';
 const currentYear = new Date().getFullYear();
+
+const preOwnedTotal = PRODUCTS.filter(p => p.isPreOwned).length;
+const preOwnedRifles = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-rifles').length;
+const preOwnedPistols = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-pistols').length;
+const newRifles = PRODUCTS.filter(p => p.category === 'new-weapons' && p.subcategory === 'air-rifles').length;
+const newPistols = PRODUCTS.filter(p => p.category === 'new-weapons' && p.subcategory === 'air-pistols').length;
+const bootsCount = PRODUCTS.filter(p => p.category === 'accessories' && p.subcategory === 'footwear').length;
+const accessoriesTotal = PRODUCTS.filter(p => p.category === 'accessories').length;
+const pelletsTotal = PRODUCTS.filter(p => p.category === 'pellets').length;
 ---
 
 <footer>
@@ -27,14 +36,14 @@ const currentYear = new Date().getFullYear();
       <div>
         <h3 class="footer-heading">Equipment</h3>
         <ul class="footer-links">
-          <li class="footer-link"><a href="/second-hand-weapons/">Second-Hand Weapons</a></li>
-          <li class="footer-link"><a href="/second-hand-air-rifles/">Pre-Owned 10m Rifles</a></li>
-          <li class="footer-link"><a href="/second-hand-air-pistols/">Pre-Owned 10m Pistols</a></li>
-          <li class="footer-link"><a href="/10m-air-rifles/">New 10m Match Rifles</a></li>
-          <li class="footer-link"><a href="/10m-air-pistols/">New 10m Match Pistols</a></li>
-          <li class="footer-link"><a href="/shooting-boots/">Match Boots & Shoes</a></li>
-          <li class="footer-link"><a href="/accessories/">Shooting Accessories</a></li>
-          <li class="footer-link"><a href="/pellets/">RWS Match Pellets</a></li>
+          <li class="footer-link"><a href="/second-hand-weapons/">Second-Hand Weapons ({preOwnedTotal})</a></li>
+          <li class="footer-link"><a href="/second-hand-air-rifles/">Pre-Owned 10m Rifles ({preOwnedRifles})</a></li>
+          <li class="footer-link"><a href="/second-hand-air-pistols/">Pre-Owned 10m Pistols ({preOwnedPistols})</a></li>
+          <li class="footer-link"><a href="/10m-air-rifles/">New 10m Match Rifles ({newRifles})</a></li>
+          <li class="footer-link"><a href="/10m-air-pistols/">New 10m Match Pistols ({newPistols})</a></li>
+          <li class="footer-link"><a href="/shooting-boots/">Match Boots & Shoes ({bootsCount})</a></li>
+          <li class="footer-link"><a href="/accessories/">Shooting Accessories ({accessoriesTotal})</a></li>
+          <li class="footer-link"><a href="/pellets/">RWS Match Pellets ({pelletsTotal})</a></li>
         </ul>
       </div>
 

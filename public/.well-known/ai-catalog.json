@@ -19,8 +19,8 @@
       "type": "marketplace",
       "disciplines": ["10m Air Rifle", "10m Air Pistol"],
       "condition": "Pre-Owned / Verified",
-      "totalListings": 34,
-      "brands": ["Walther", "Feinwerkbau", "Morini", "Steyr"]
+      "totalListings": 35,
+      "brands": ["Walther", "Feinwerkbau", "Morini", "Steyr", "Pardini"]
     },
     {
       "name": "Second-Hand 10m Air Rifles",
@@ -58,9 +58,10 @@
       "type": "marketplace",
       "discipline": "10m Air Pistol",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 15,
-      "brands": ["Morini", "Walther", "Steyr"],
+      "totalListings": 16,
+      "brands": ["Morini", "Walther", "Steyr", "Pardini"],
       "featuredModels": [
+        "Pardini K12 Absorber Mechanical (2023 - Dual Cylinders, 69th NSCC Bhopal Verified)",
         "Steyr evo 10 Mechanical (2025 - Silver Frame, Dual Cylinders, SN 916543)",
         "Steyr evo 10 E Electronic (2024 - Silver Edition, Dual 01/34 Cylinders, SN 606941)",
         "Morini CM 162 EI Electronic (2018 - Dual 2024 Red Cylinders, SN 30648)",
@@ -83,6 +84,7 @@
       "url": "https://armsxchange.in/10m-air-rifles/",
       "type": "catalog",
       "discipline": "10m Air Rifle",
+      "totalListings": 7,
       "brands": ["Walther", "Feinwerkbau", "Steyr"],
       "featuredDeal": "Feinwerkbau 900 Alu Silver Edition (Special Offer ₹3,50,000 / Earlier ₹3,58,000)"
     },
@@ -91,24 +93,28 @@
       "url": "https://armsxchange.in/10m-air-pistols/",
       "type": "catalog",
       "discipline": "10m Air Pistol",
+      "totalListings": 4,
       "brands": ["Morini", "Steyr"]
     },
     {
       "name": "Shooting Accessories & Sights",
       "url": "https://armsxchange.in/accessories/",
       "type": "catalog",
+      "totalListings": 10,
       "brands": ["MEC", "Centra", "Sauer", "AHG", "Corami"]
     },
     {
       "name": "Shooting Boots & Footwear",
       "url": "https://armsxchange.in/shooting-boots/",
       "type": "catalog",
+      "totalListings": 5,
       "brands": ["Sauer", "AHG", "Corami"]
     },
     {
       "name": "Match Pellets (.177 Calibre)",
       "url": "https://armsxchange.in/pellets/",
       "type": "catalog",
+      "totalListings": 3,
       "brands": ["RWS R10"]
     },
     {
