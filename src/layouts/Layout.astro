@@ -76,11 +76,24 @@ const ogImageUrl = resolvedImage.startsWith('http')
           "url": siteUrl,
           "logo": new URL("/images/brand/armsxchange-logo.webp", siteUrl).toString(),
           "description": "India's dedicated platform for approved competition shooting sports equipment, pre-owned 10m match air rifles, match air pistols, accessories, and match pellets.",
-          "founder": {
-            "@type": "Person",
-            "name": "Pranatpal Singh",
-            "jobTitle": "National-Level 10m Air Rifle Shooter & Coach"
-          },
+          "founder": [
+            {
+              "@type": "Person",
+              "name": "Pranatpal Singh",
+              "jobTitle": "Founder, National-Level 10m Air Rifle Shooter & Coach"
+            },
+            {
+              "@type": "Person",
+              "name": "Zameer Mahfooz Khan",
+              "jobTitle": "Co-Founder & Tech Partner",
+              "url": "https://zameerkhan.online",
+              "worksFor": {
+                "@type": "Organization",
+                "name": "Zamify",
+                "url": "https://zamify.online"
+              }
+            }
+          ],
           "contactPoint": [
             {
               "@type": "ContactPoint",
@@ -105,6 +118,11 @@ const ogImageUrl = resolvedImage.startsWith('http')
           "name": "ArmsXchange",
           "publisher": {
             "@id": `${siteUrl}/#organization`
+          },
+          "creator": {
+            "@type": "Organization",
+            "name": "Zamify",
+            "url": "https://zamify.online"
           }
         }
       ]

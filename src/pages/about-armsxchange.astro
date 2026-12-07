@@ -6,22 +6,41 @@ import { CONTACT_INFO } from '../data/products';
 const aboutSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "name": "About ArmsXchange & Founder Pranatpal Singh",
+  "name": "About ArmsXchange, Founder Pranatpal Singh & Co-Founder Zameer Mahfooz Khan",
   "url": "https://armsxchange.in/about-armsxchange/",
-  "description": "Learn how national-level shooter Pranatpal Singh founded ArmsXchange to solve equipment discovery, cylinder safety, and resale challenges for Indian athletes.",
+  "description": "Learn how national-level shooter Pranatpal Singh and Co-Founder & Tech Partner Zameer Mahfooz Khan (Zamify) built ArmsXchange for verified equipment discovery, cylinder safety, and resale across India.",
   "mainEntity": {
-    "@type": "Person",
-    "name": "Pranatpal Singh",
-    "jobTitle": "Founder, National Shooter & Coach",
-    "description": "National-level 10m target shooter and shooting sports coach.",
-    "image": "https://armsxchange.in/images/founder/pranatpal-singh-profile.webp"
+    "@type": "Organization",
+    "name": "ArmsXchange",
+    "url": "https://armsxchange.in",
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Pranatpal Singh",
+        "jobTitle": "Founder, National Shooter & Coach",
+        "description": "National-level 10m target shooter and shooting sports coach.",
+        "image": "https://armsxchange.in/images/founder/pranatpal-singh-profile.webp"
+      },
+      {
+        "@type": "Person",
+        "name": "Zameer Mahfooz Khan",
+        "jobTitle": "Co-Founder & Tech Partner",
+        "description": "Co-Founder and Tech Partner leading product architecture and platform engineering for ArmsXchange.",
+        "url": "https://zameerkhan.online",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Zamify",
+          "url": "https://zamify.online"
+        }
+      }
+    ]
   }
 };
 ---
 
 <Layout
-  title="Our Story & Mission | Pranatpal Singh | ArmsXchange"
-  description="Learn how national-level shooter Pranatpal Singh founded ArmsXchange to solve equipment discovery, cylinder safety, and resale challenges for Indian athletes."
+  title="Our Story & Leadership | Pranatpal Singh & Zameer Mahfooz Khan | ArmsXchange"
+  description="Learn how national-level shooter Pranatpal Singh and Co-Founder & Tech Partner Zameer Mahfooz Khan (Zamify) built ArmsXchange to solve equipment discovery, cylinder safety, and resale challenges for Indian athletes."
 >
   <script type="application/ld+json" set:html={JSON.stringify(aboutSchema)} />
 
@@ -30,7 +49,7 @@ const aboutSchema = {
     <nav aria-label="Breadcrumb" style="font-size: 0.82rem; color: var(--color-text-muted); margin-bottom: 24px; display: flex; align-items: center; gap: 8px;">
       <a href="/" style="color: var(--color-ink); font-weight: 500;">Home</a> 
       <span style="color: #CBD5E1; font-size: 0.75rem;">/</span>
-      <span style="color: var(--color-text-muted);">Founder & Mission</span>
+      <span style="color: var(--color-text-muted);">Leadership & Mission</span>
     </nav>
 
     <!-- Header -->
@@ -45,7 +64,7 @@ const aboutSchema = {
         Built From The Firing Line: Every Athlete Deserves Honest Hardware.
       </h1>
       <p style="font-size: 1.1rem; line-height: 1.7; color: var(--color-text-body);">
-        ArmsXchange was not created in a corporate boardroom. It was founded on the 10-meter firing line by national-level shooter <strong>Pranatpal Singh</strong> (who recently began his coaching journey over the past year), inspired by the persistent equipment discovery and safety hurdles faced by competitive shooters across India.
+        ArmsXchange was not created in a corporate boardroom. It was founded on the 10-meter firing line by national-level shooter <strong>Pranatpal Singh</strong> (who recently began his coaching journey over the past year) alongside Co-Founder &amp; Tech Partner <strong>Zameer Mahfooz Khan</strong> (<a href={CONTACT_INFO.techPartnerUrl} target="_blank" rel="noopener noreferrer" class="inline-tech-link"><strong>{CONTACT_INFO.techPartner}</strong></a>), uniting competitive shooting experience with dedicated digital platform engineering for athletes across India.
       </p>
     </div>
 
@@ -105,6 +124,107 @@ const aboutSchema = {
         </div>
       </div>
     </div>
+
+    <!-- Co-Founder & Technology Partner Section -->
+    <section class="leadership-section-wrap" aria-labelledby="leadership-heading">
+      <div style="text-align: center; margin-bottom: 28px;">
+        <span class="tech-badge" style="margin-bottom: 8px;">LEADERSHIP &amp; TECHNOLOGY PARTNER</span>
+        <h2 id="leadership-heading" style="font-size: 1.85rem; color: var(--color-ink); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px;">
+          Engineering &amp; Platform Architecture
+        </h2>
+        <p style="color: var(--color-text-muted); max-width: 680px; margin: 0 auto; font-size: 0.95rem; line-height: 1.6;">
+          Transparent equipment verification works only when range-level domain knowledge is matched by reliable software, clear inspection presentation, and responsive nationwide access.
+        </p>
+      </div>
+
+      <div class="leadership-grid">
+        <!-- Co-Founder & Tech Partner Card -->
+        <div class="co-founder-card">
+          <div>
+            <div class="co-founder-head">
+              <div class="co-founder-monogram" aria-hidden="true">
+                <span>ZMK</span>
+                <span class="monogram-accent"></span>
+              </div>
+              <div>
+                <div class="founder-label" style="margin-bottom: 6px;">CO-FOUNDER &amp; TECH PARTNER</div>
+                <h3 class="co-founder-name">{CONTACT_INFO.coFounder}</h3>
+                <div class="co-founder-role">{CONTACT_INFO.coFounderTitle} &middot; <a href={CONTACT_INFO.techPartnerUrl} target="_blank" rel="noopener noreferrer" class="co-founder-partner-link">{CONTACT_INFO.techPartner} ↗</a></div>
+              </div>
+            </div>
+
+            <p class="co-founder-bio">
+              Leads product strategy, platform engineering, and digital systems at ArmsXchange. Focused on turning fragmented weapon specifications, ISSF cylinder expiry windows, and macro condition audits into a fast, transparent discovery workflow trusted by athletes, coaches, and parents across India.
+            </p>
+
+            <div class="co-founder-tags" aria-label="Areas of responsibility">
+              <span class="co-founder-tag">Product Architecture</span>
+              <span class="co-founder-tag">Catalog &amp; Verification UX</span>
+              <span class="co-founder-tag">Search &amp; AI Indexing</span>
+            </div>
+          </div>
+
+          <div class="co-founder-footer">
+            <a
+              href={CONTACT_INFO.coFounderUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary co-founder-link-btn"
+            >
+              <span>zameerkhan.online</span>
+              <span class="btn-trailing-icon">↗</span>
+            </a>
+            <span class="co-founder-meta">Digital Strategy &amp; Full-Stack Build</span>
+          </div>
+        </div>
+
+        <!-- Technology Partner Card -->
+        <div class="tech-partner-card">
+          <div>
+            <div class="tech-partner-eyebrow">
+              <span class="tech-partner-dot" aria-hidden="true"></span>
+              <span>TECHNOLOGY PARTNER</span>
+            </div>
+            <h3 class="tech-partner-title">
+              <a href={CONTACT_INFO.techPartnerUrl} target="_blank" rel="noopener noreferrer" class="tech-partner-title-link">
+                <span>{CONTACT_INFO.techPartner}</span>
+                <span class="tech-partner-title-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="tech-partner-desc">
+              Powers the technical foundation, responsive storefront performance, structured equipment metadata, and WhatsApp concierge workflows behind ArmsXchange.
+            </p>
+
+            <ul class="tech-partner-pillars">
+              <li>
+                <span class="pillar-index">01</span>
+                <span>Static edge delivery engineered for instant browsing on mobile range networks</span>
+              </li>
+              <li>
+                <span class="pillar-index">02</span>
+                <span>Standardized inventory schemas for rifles, pistols, footwear &amp; match gear</span>
+              </li>
+              <li>
+                <span class="pillar-index">03</span>
+                <span>Pre-filled direct athlete enquiry workflows with zero friction</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tech-partner-footer">
+            <a
+              href={CONTACT_INFO.techPartnerUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="tech-partner-cta"
+            >
+              <span>Visit zamify.online</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- Athletic Journey & Range Heritage Gallery -->
     <div class="gallery-section-wrap">
@@ -428,6 +548,275 @@ const aboutSchema = {
     margin-bottom: 64px;
   }
 
+  /* Leadership & Tech Partner Section */
+  .leadership-section-wrap {
+    margin-bottom: 64px;
+  }
+
+  .leadership-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .co-founder-card {
+    background: #FFFFFF;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 32px;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .co-founder-head {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+  }
+
+  .co-founder-monogram {
+    position: relative;
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
+    background: #0B0F17;
+    color: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.16);
+    box-shadow: 0 8px 20px rgba(11, 15, 23, 0.14);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    flex-shrink: 0;
+    overflow: hidden;
+  }
+
+  .monogram-accent {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--color-signal-red);
+  }
+
+  .co-founder-name {
+    font-size: 1.4rem;
+    color: var(--color-ink);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .co-founder-role {
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    color: var(--color-text-muted);
+    font-weight: 600;
+    margin-top: 4px;
+  }
+
+  .inline-tech-link,
+  .co-founder-partner-link {
+    color: var(--color-ink);
+    text-decoration: underline;
+    text-decoration-color: rgba(11, 15, 23, 0.32);
+    text-underline-offset: 3px;
+    transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
+  }
+
+  .inline-tech-link:hover,
+  .co-founder-partner-link:hover {
+    color: var(--color-signal-red);
+    text-decoration-color: var(--color-signal-red);
+  }
+
+  .co-founder-bio {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--color-text-body);
+    margin: 0 0 20px 0;
+  }
+
+  .co-founder-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .co-founder-tag {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--color-ink);
+    background: var(--color-canvas-subtle);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    padding: 5px 12px;
+  }
+
+  .co-founder-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 18px;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .co-founder-link-btn {
+    padding: 9px 16px;
+    font-size: 0.84rem;
+    gap: 8px;
+  }
+
+  .co-founder-meta {
+    font-family: var(--font-sans);
+    font-size: 0.76rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+  }
+
+  .tech-partner-card {
+    background: #0B0F17;
+    color: #FFFFFF;
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-radius: var(--radius-card);
+    padding: 32px;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .tech-partner-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--font-sans);
+    font-size: 0.70rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #CBD5E1;
+    margin-bottom: 10px;
+  }
+
+  .tech-partner-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #10B981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+  }
+
+  .tech-partner-title {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    letter-spacing: -0.02em;
+    margin: 0 0 10px 0;
+  }
+
+  .tech-partner-title-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: opacity var(--transition-fast);
+  }
+
+  .tech-partner-title-link:hover {
+    opacity: 0.88;
+  }
+
+  .tech-partner-title-arrow {
+    font-size: 1.05rem;
+    color: #94A3B8;
+    transition: transform var(--transition-fast), color var(--transition-fast);
+  }
+
+  .tech-partner-title-link:hover .tech-partner-title-arrow {
+    transform: translate(2px, -2px);
+    color: #FFFFFF;
+  }
+
+  .tech-partner-desc {
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: #CBD5E1;
+    margin: 0 0 20px 0;
+  }
+
+  .tech-partner-pillars {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .tech-partner-pillars li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: #E2E8F0;
+  }
+
+  .pillar-index {
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #94A3B8;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 5px;
+    padding: 2px 6px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .tech-partner-footer {
+    padding-top: 18px;
+    border-top: 1px solid rgba(148, 163, 184, 0.18);
+  }
+
+  .tech-partner-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    font-size: 0.84rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background var(--transition-fast), border-color var(--transition-fast);
+  }
+
+  .tech-partner-cta:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+
   .mobile-swipe-hint {
     display: none;
   }
@@ -546,6 +935,34 @@ const aboutSchema = {
 
     .founder-author-title {
       font-size: 0.74rem;
+    }
+
+    /* Leadership & Tech Partner Mobile Layout */
+    .leadership-section-wrap {
+      margin-bottom: 44px;
+    }
+
+    .leadership-grid {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .co-founder-card,
+    .tech-partner-card {
+      padding: 20px 18px;
+      border-radius: 12px;
+      gap: 18px;
+    }
+
+    .co-founder-monogram {
+      width: 52px;
+      height: 52px;
+      font-size: 0.92rem;
+      border-radius: 12px;
+    }
+
+    .co-founder-name {
+      font-size: 1.2rem;
     }
 
     /* Mobile Horizontal Gallery Carousel */

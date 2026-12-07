@@ -29,6 +29,55 @@ export interface Product {
 // Ordered newest-added first for pre-owned inventory so latest uploads appear at the top.
 export const PRODUCTS: Product[] = [
   {
+    id: "pardini-k12-absorber-2025-01",
+    slug: "2025-pardini-k12-absorber-mechanical-air-pistol-violet-cylinder",
+    title: "2025 Pardini K12 Absorber Mechanical 10m Match Air Pistol (Violet 2035 & Black Dual Cylinders — 69th NSCC Verified)",
+    brand: "Pardini",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Near Mint / 2025 Model (Cylinder Valid to 2035)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/pardini-k12-2025-1.webp",
+      "/images/products/pistols/pardini-k12-2025-2.webp",
+      "/images/products/pistols/pardini-k12-2025-3.webp"
+    ],
+    shortDescription: "Verified pre-owned 2025 Pardini K12 Absorber mechanical 10m match air pistol (Made in Italy). Fitted 2025 violet 250-bar cylinder valid to 2035 plus spare black cylinder, 69th NSCC Bhopal Equipment Control (#3966), charging adapters & hard case.",
+    fullDescription: "A late-model competition-proven Italian Olympic air pistol: authentic 2025 Pardini K12 Absorber 10m match air pistol manufactured in Italy ('PARDINI — MADE IN ITALY — cal. 4.5 F'). Equipped with Pardini's vibration-damping Absorber recoil reduction system, precision two-stage mechanical match trigger with silver trigger shoe and 'P / F' dry-fire practice selector, and lightweight ventilated 'AIR PISTOL' barrel shroud. Paired with TWO factory Pardini 250-bar compressed air cylinders: a fitted 2025 violet anodized cylinder ('MAX 250 bar — MADE IN ITALY — 2025', valid until 2035 under ISSF 10-year rules) plus a spare black Pardini cylinder with manometer. Features a sculpted anatomical walnut match grip with adjustable palm shelf bearing the official Equipment Control seal (#3966) from the 69th National Shooting Championship Competition (NSCC Pistol Events, M.P. State Shooting Academy, Bhopal). Supplied inside the original black molded Pardini protective flight case with cylinder charging adapter and secondary fitting. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Pardini K12 Absorber (Mechanical)",
+      "Manufacture Year": "2025 (Made in Italy — Engraved cal. 4.5 F)",
+      "Cylinder Validity": "Valid to 2035 (2025 Violet 250 bar Cylinder) + Spare Black Cylinder",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Mechanical Match Two-Stage Trigger with Dry-Fire Practice Selector (P/F)",
+      "Recoil System": "Integrated Pardini Absorber Recoil-Free System",
+      "Grip": "Sculpted Anatomical Walnut Match Grip with Adjustable Palm Shelf (69th NSCC Bhopal #3966)",
+      "Included Kit": "Violet (2025) & Spare Black Pardini Cylinders, Charging Adapters & Original Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Authentic Italian Pardini manufacture ('PARDINI K12 Absorber — MADE IN ITALY cal. 4.5 F').",
+      "2025 factory violet anodized 250-bar air cylinder stamped 'MADE IN ITALY 2025' — ISSF competition valid through 2035.",
+      "Passed official Equipment Control (#3966) at the 69th National Shooting Championship Competition (NSCC Pistol Events, Bhopal).",
+      "Grip includes custom contoured thumb/saddle shaping and stippled walnut palm shelf; supplied with spare black Pardini cylinder, charging adapters, and original hard case."
+    ],
+    includedItems: [
+      "2025 Pardini K12 Absorber 10m Match Air Pistol",
+      "1x 2025 Violet Anodized Pardini 250-Bar Compressed Air Cylinder (Valid to 2035)",
+      "1x Spare Black Factory Pardini 250-Bar Compressed Air Cylinder",
+      "Original Pardini Cylinder Charging / Filling Adapter & Spare Fitting",
+      "Original Black Molded Pardini Protective Hard Flight Case"
+    ],
+    badge: "2025 Violet Cylinder / 2035",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "pardini-k12-absorber-2023-01",
     slug: "2023-pardini-k12-absorber-mechanical-air-pistol",
     title: "2023 Pardini K12 Absorber Mechanical 10m Match Air Pistol (Dual Cylinders — 69th NSCC Verified)",
@@ -2688,6 +2737,11 @@ export const CONTACT_INFO = {
 
   founder: "Pranatpal Singh",
   founderTitle: "Founder, National-Level Shooter & Coach (1 Year)",
+  coFounder: "Zameer Mahfooz Khan",
+  coFounderTitle: "Co-Founder & Tech Partner",
+  coFounderUrl: "https://zameerkhan.online",
+  techPartner: "Zamify",
+  techPartnerUrl: "https://zamify.online",
   brandMotto: "Every Shooter Deserves a Fair Start.",
   location: "India",
   armsActDisclaimer: "ArmsXchange operates in strict compliance with the Indian Arms Act & Arms Rules 2016 for 0.177 calibre (4.5mm) air weapons with muzzle energy under 20 Joules. All enquiries undergo manual verification. 18% GST applicable for non-renowned shooters on new weapons as per Indian tax norms."

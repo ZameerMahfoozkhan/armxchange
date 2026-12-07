@@ -6,6 +6,21 @@
   "provider": {
     "name": "ArmsXchange",
     "url": "https://armsxchange.in",
+    "founders": [
+      {
+        "name": "Pranatpal Singh",
+        "role": "Founder, National Shooter & Coach"
+      },
+      {
+        "name": "Zameer Mahfooz Khan",
+        "role": "Co-Founder & Tech Partner",
+        "url": "https://zameerkhan.online"
+      }
+    ],
+    "technologyPartner": {
+      "name": "Zamify",
+      "url": "https://zamify.online"
+    },
     "contact": "+91-8922012598 (WhatsApp Orders), +91-6392421574 (Direct Support)"
   },
   "sitemaps": [
@@ -19,7 +34,7 @@
       "type": "marketplace",
       "disciplines": ["10m Air Rifle", "10m Air Pistol"],
       "condition": "Pre-Owned / Verified",
-      "totalListings": 35,
+      "totalListings": 36,
       "brands": ["Walther", "Feinwerkbau", "Morini", "Steyr", "Pardini"]
     },
     {
@@ -58,9 +73,10 @@
       "type": "marketplace",
       "discipline": "10m Air Pistol",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 16,
+      "totalListings": 17,
       "brands": ["Morini", "Walther", "Steyr", "Pardini"],
       "featuredModels": [
+        "Pardini K12 Absorber Mechanical (2025 - Violet 2035 & Black Cylinders, 69th NSCC Verified)",
         "Pardini K12 Absorber Mechanical (2023 - Dual Cylinders, 69th NSCC Bhopal Verified)",
         "Steyr evo 10 Mechanical (2025 - Silver Frame, Dual Cylinders, SN 916543)",
         "Steyr evo 10 E Electronic (2024 - Silver Edition, Dual 01/34 Cylinders, SN 606941)",
