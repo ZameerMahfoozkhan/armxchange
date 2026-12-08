@@ -29,6 +29,109 @@ export interface Product {
 // Ordered newest-added first for pre-owned inventory so latest uploads appear at the top.
 export const PRODUCTS: Product[] = [
   {
+    id: "walther-lg400-e-monotec-2024-01",
+    slug: "2024-walther-lg400-e-monotec-electronic-air-rifle-kbc4121",
+    title: "2024 Walther LG400-E Monotec Electronic 10m Match Air Rifle (Cylinder to 11/33 — SN KBC4121)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2024 Model (SN KBC4121)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/walther-lg400-e-monotec-2024-1.webp",
+      "/images/products/rifles/walther-lg400-e-monotec-2024-2.webp",
+      "/images/products/rifles/walther-lg400-e-monotec-2024-3.webp",
+      "/images/products/rifles/walther-lg400-e-monotec-2024-4.webp",
+      "/images/products/rifles/walther-lg400-e-monotec-2024-5.webp",
+      "/images/products/rifles/walther-lg400-e-monotec-2024-6.webp",
+      "/images/products/rifles/walther-lg400-e-monotec-2024-7.webp",
+      "/images/products/rifles/walther-lg400-e-monotec-2024-8.webp"
+    ],
+    shortDescription: "Verified 2024 Walther LG400-E Monotec electronic 10m match air rifle (SN KBC4121). Features Monotec decoupled barrel-suspension bridge, electronic trigger with F/T selector, cylinder usable until 11/33, original factory Schussbild test card (4.50mm), spare 3.7V battery & cleaning kit.",
+    fullDescription: "An elite German competition flagship: authentic 2024 Walther LG400-E Monotec electronic 10m match air rifle manufactured in Germany (Serial No. KBC4121, engraved 'Made in Germany DE cal. 4.5 F'). Built on Walther's stress-free Monotec suspension bridge chassis engineered to isolate barrel harmonics from stock tension, paired with a carbon-woven barrel jacket and silver Walther muzzle sleeve. Equipped with Walther's electronic match trigger featuring a tactile red selector lever and 'F / T' fire-training switch, silver sight elevation risers mounting Walther match rear diopter and front sight tunnel, dual-pillar adjustable alloy cheekpiece, adjustable forend palm rest, and multi-element articulated match buttplate. Supplied with the original black Walther compressed air cylinder stamped 'Verwendbar bis / usable until 11/33' (ISSF valid until November 2033), original factory Walther 'Schussbild' 5-shot 10m test target card for SN KBC4121 (tested with 4.50mm match pellets), spare sealed KP 3.7V 350mAh Li-ion trigger battery, Walther LG400 E manuals, multi-hex toolkit, and sealed Walther cleaning kit. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Walther LG400-E Monotec (Electronic)",
+      "Manufacture Year / SN": "2024 (SN KBC4121 — Made in Germany DE cal. 4.5 F)",
+      "Cylinder Validity": "Valid to 11/33 (Walther Black Cylinder — Usable Until Nov 2033)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Walther LG400-E Electronic Match Trigger with F/T Selector & Spare 3.7V 350mAh Battery",
+      "Chassis Architecture": "Walther Monotec Decoupled Barrel-Suspension Bridge & Carbon Barrel Jacket",
+      "Sighting System": "Walther Match Rear Diopter & Front Tunnel on Silver Twin-Post Elevation Risers",
+      "Factory Grouping": "Verified Single-Hole Factory Schussbild Card (SN KBC4121 — 5 Shots @ 10m, 4.50mm)",
+      "Included Kit": "Cylinder (11/33), Sights & Risers, Schussbild Card, Manual, Spare 3.7V Battery, Cleaning Kit & Hex Tool",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Verified German manufacture proofmarks ('Made in Germany DE cal. 4.5 F') and matching receiver/test-card serial number KBC4121.",
+      "Walther black compressed air cylinder stamped 'Verwendbar bis / usable until 11/33' — ISSF valid until November 2033.",
+      "Electronic trigger unit operational and supplied with an extra sealed 3.7V 350mAh replacement trigger battery.",
+      "Includes original factory Walther Schussbild test group target card (KBC4121, 4.50mm), LG400 E manual, sealed Walther cleaning kit, sight risers, and multi-hex key set."
+    ],
+    includedItems: [
+      "2024 Walther LG400-E Monotec Electronic 10m Match Air Rifle (SN KBC4121)",
+      "Walther Black Compressed Air Cylinder (Usable Until 11/33)",
+      "Walther Match Diopter Rear Sight, Front Tunnel & Silver Twin-Post Elevation Risers",
+      "Original Factory Walther Schussbild Test Group Card (SN KBC4121) & LG400 E Manual",
+      "Sealed Spare 3.7V 350mAh Electronic Trigger Battery",
+      "Sealed Walther Barrel Cleaning Kit & Multi-Hex Key Set"
+    ],
+    badge: "2024 Monotec E / 11/33",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "morini-cm-162ei-titanium-june-2026-01",
+    slug: "2026-morini-cm-162ei-titanium-electronic-air-pistol-june-2036",
+    title: "June 2026 Morini CM 162 EI Titanium Edition Electronic 10m Match Air Pistol (Dual Cylinders — SN 2019395)",
+    brand: "Morini",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Mint / June 2026 Model (Valid to 06/2036)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/morini-cm-162ei-titanium-june-2026-1.webp"
+    ],
+    shortDescription: "Verified June 2026 Morini CM 162 EI Titanium Edition electronic 10m match air pistol (SN 2019395, Made in Switzerland). Features Titanium anodized frame, dual Titanium cylinders (June 2026 valid to June 2036), gold electronic trigger, Morini walnut grip & hard case.",
+    fullDescription: "An essentially brand-new current-cycle Swiss competition pistol: June 2026 Morini CM 162 EI Titanium Edition electronic 10m match air pistol (Serial No. 2019395, engraved 'Cal. 4,5/.177 F — MADE IN SWITZERLAND'). Finished in Morini's signature matte Titanium anodized receiver housing and paired with a ported 'CM MORINI' black barrel compensator, gold anodized electronic match trigger blade, and sculpted Cesare Morini anatomical walnut match grip with stippled palm zone. Supplied inside the original black molded Morini hard protective flight case complete with TWO matching Titanium Morini compressed air cylinders (June 2026 — ISSF competition valid until June 2036), brass charging/filling adapter, spare valve fitting, tool box, and 3V lithium replacement trigger battery pack. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Morini CM 162 EI Titanium Edition (Electronic)",
+      "Manufacture Period / SN": "June 2026 (Serial No. 2019395 — Made in Switzerland)",
+      "Finish": "Titanium Anodized Receiver Frame & Ported Black Compensator",
+      "Cylinder Validity": "Dual Titanium Morini 200 bar Match Cylinders (June 2026 — Valid to June 2036)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Friction-Free Electronic Match Trigger with Gold Trigger Blade",
+      "Grip": "Cesare Morini Anatomical Walnut Match Grip with Stippled Palm Zone",
+      "Included Kit": "Dual Titanium Cylinders, Brass Charging Adapter, Tool Box, Spare 3V Battery & Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Verified Swiss manufacture ('MADE IN SWITZERLAND — Cal. 4,5/.177 F') with engraved serial number 2019395.",
+      "June 2026 model with two matching Titanium Morini compressed air cylinders valid until June 2036 under ISSF 10-year rules.",
+      "Electronic trigger unit, gold trigger blade, ported compensator, and Morini walnut match grip clean with factory cylinder decal preserved.",
+      "Includes original black Morini flight case, brass filling adapter, tool kit box, spare fitting, and 3V lithium cell pack."
+    ],
+    includedItems: [
+      "June 2026 Morini CM 162 EI Titanium Edition Electronic Air Pistol (SN 2019395)",
+      "2x Factory Titanium Morini Compressed Air Cylinders (Valid to June 2036)",
+      "Brass Cylinder Charging Adapter & Spare Fitting",
+      "Morini Tool Box & 3V Lithium Trigger Battery Pack",
+      "Original Black Molded Morini Protective Hard Flight Case"
+    ],
+    badge: "June 2026 / Dual Titanium",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "pardini-k12-absorber-2025-01",
     slug: "2025-pardini-k12-absorber-mechanical-air-pistol-violet-cylinder",
     title: "2025 Pardini K12 Absorber Mechanical 10m Match Air Pistol (Violet 2035 & Black Dual Cylinders — 69th NSCC Verified)",

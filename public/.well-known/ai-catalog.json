@@ -34,7 +34,7 @@
       "type": "marketplace",
       "disciplines": ["10m Air Rifle", "10m Air Pistol"],
       "condition": "Pre-Owned / Verified",
-      "totalListings": 36,
+      "totalListings": 38,
       "brands": ["Walther", "Feinwerkbau", "Morini", "Steyr", "Pardini"]
     },
     {
@@ -43,9 +43,10 @@
       "type": "marketplace",
       "discipline": "10m Air Rifle",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 19,
+      "totalListings": 20,
       "brands": ["Walther", "Feinwerkbau", "Steyr"],
       "featuredModels": [
+        "Walther LG400-E Monotec Electronic (2024 - Cylinder to 11/33, SN KBC4121)",
         "Feinwerkbau 900 Alu (2026 - 1/26 Cylinder to 01/36, SN 16906231)",
         "Steyr Challenge Purple Edition (2024 - Mechanical, MEC Contact III)",
         "Walther LG400 Anatomic (2025 - SN KBC4604)",
@@ -73,9 +74,10 @@
       "type": "marketplace",
       "discipline": "10m Air Pistol",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 17,
+      "totalListings": 18,
       "brands": ["Morini", "Walther", "Steyr", "Pardini"],
       "featuredModels": [
+        "Morini CM 162 EI Titanium Edition Electronic (June 2026 - Dual Cylinders to 06/36, SN 2019395)",
         "Pardini K12 Absorber Mechanical (2025 - Violet 2035 & Black Cylinders, 69th NSCC Verified)",
         "Pardini K12 Absorber Mechanical (2023 - Dual Cylinders, 69th NSCC Bhopal Verified)",
         "Steyr evo 10 Mechanical (2025 - Silver Frame, Dual Cylinders, SN 916543)",
