@@ -177,52 +177,6 @@ const aboutSchema = {
             <span class="co-founder-meta">Digital Strategy &amp; Full-Stack Build</span>
           </div>
         </div>
-
-        <!-- Technology Partner Card -->
-        <div class="tech-partner-card">
-          <div>
-            <div class="tech-partner-eyebrow">
-              <span class="tech-partner-dot" aria-hidden="true"></span>
-              <span>TECHNOLOGY PARTNER</span>
-            </div>
-            <h3 class="tech-partner-title">
-              <a href={CONTACT_INFO.techPartnerUrl} target="_blank" rel="noopener noreferrer" class="tech-partner-title-link">
-                <span>{CONTACT_INFO.techPartner}</span>
-                <span class="tech-partner-title-arrow" aria-hidden="true">↗</span>
-              </a>
-            </h3>
-            <p class="tech-partner-desc">
-              Powers the technical foundation, responsive storefront performance, structured equipment metadata, and WhatsApp concierge workflows behind ArmsXchange.
-            </p>
-
-            <ul class="tech-partner-pillars">
-              <li>
-                <span class="pillar-index">01</span>
-                <span>Static edge delivery engineered for instant browsing on mobile range networks</span>
-              </li>
-              <li>
-                <span class="pillar-index">02</span>
-                <span>Standardized inventory schemas for rifles, pistols, footwear &amp; match gear</span>
-              </li>
-              <li>
-                <span class="pillar-index">03</span>
-                <span>Pre-filled direct athlete enquiry workflows with zero friction</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="tech-partner-footer">
-            <a
-              href={CONTACT_INFO.techPartnerUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="tech-partner-cta"
-            >
-              <span>Visit zamify.online</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -555,7 +509,9 @@ const aboutSchema = {
 
   .leadership-grid {
     display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-columns: 1fr;
+    max-width: 820px;
+    margin: 0 auto;
     gap: 24px;
     align-items: stretch;
   }
@@ -685,136 +641,6 @@ const aboutSchema = {
     font-size: 0.76rem;
     color: var(--color-text-muted);
     font-weight: 500;
-  }
-
-  .tech-partner-card {
-    background: #0B0F17;
-    color: #FFFFFF;
-    border: 1px solid rgba(148, 163, 184, 0.22);
-    border-radius: var(--radius-card);
-    padding: 32px;
-    box-shadow: var(--shadow-card);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 24px;
-  }
-
-  .tech-partner-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    font-family: var(--font-sans);
-    font-size: 0.70rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #CBD5E1;
-    margin-bottom: 10px;
-  }
-
-  .tech-partner-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #10B981;
-    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
-  }
-
-  .tech-partner-title {
-    font-size: 1.65rem;
-    font-weight: 800;
-    color: #FFFFFF;
-    letter-spacing: -0.02em;
-    margin: 0 0 10px 0;
-  }
-
-  .tech-partner-title-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    color: #FFFFFF;
-    text-decoration: none;
-    transition: opacity var(--transition-fast);
-  }
-
-  .tech-partner-title-link:hover {
-    opacity: 0.88;
-  }
-
-  .tech-partner-title-arrow {
-    font-size: 1.05rem;
-    color: #94A3B8;
-    transition: transform var(--transition-fast), color var(--transition-fast);
-  }
-
-  .tech-partner-title-link:hover .tech-partner-title-arrow {
-    transform: translate(2px, -2px);
-    color: #FFFFFF;
-  }
-
-  .tech-partner-desc {
-    font-size: 0.9rem;
-    line-height: 1.65;
-    color: #CBD5E1;
-    margin: 0 0 20px 0;
-  }
-
-  .tech-partner-pillars {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .tech-partner-pillars li {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    font-size: 0.84rem;
-    line-height: 1.5;
-    color: #E2E8F0;
-  }
-
-  .pillar-index {
-    font-family: var(--font-sans);
-    font-size: 0.68rem;
-    font-weight: 700;
-    color: #94A3B8;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 5px;
-    padding: 2px 6px;
-    flex-shrink: 0;
-    margin-top: 1px;
-  }
-
-  .tech-partner-footer {
-    padding-top: 18px;
-    border-top: 1px solid rgba(148, 163, 184, 0.18);
-  }
-
-  .tech-partner-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 9px 16px;
-    border-radius: var(--radius-sm);
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    color: #FFFFFF;
-    font-family: var(--font-sans);
-    font-size: 0.84rem;
-    font-weight: 600;
-    text-decoration: none;
-    transition: background var(--transition-fast), border-color var(--transition-fast);
-  }
-
-  .tech-partner-cta:hover {
-    background: rgba(255, 255, 255, 0.14);
-    border-color: rgba(255, 255, 255, 0.3);
   }
 
   .mobile-swipe-hint {
@@ -947,8 +773,7 @@ const aboutSchema = {
       gap: 16px;
     }
 
-    .co-founder-card,
-    .tech-partner-card {
+    .co-founder-card {
       padding: 20px 18px;
       border-radius: 12px;
       gap: 18px;
