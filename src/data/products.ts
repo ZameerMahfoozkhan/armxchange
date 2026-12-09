@@ -29,6 +29,56 @@ export interface Product {
 // Ordered newest-added first for pre-owned inventory so latest uploads appear at the top.
 export const PRODUCTS: Product[] = [
   {
+    id: "pardini-k12-absorber-2025-02",
+    slug: "2025-pardini-k12-absorber-mechanical-air-pistol-dual-black-cylinders",
+    title: "2025 Pardini K12 Absorber Mechanical 10m Match Air Pistol (Dual Black 2034 Cylinders — Clean Original Kit)",
+    brand: "Pardini",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2025 Model (Dual Cylinders to 2034)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/pardini-k12-black-2025-1.webp",
+      "/images/products/pistols/pardini-k12-black-2025-2.webp",
+      "/images/products/pistols/pardini-k12-black-2025-3.webp"
+    ],
+    shortDescription: "Verified pre-owned 2025 Pardini K12 Absorber mechanical 10m match air pistol (Made in Italy). All-black finish supplied with TWO matching 2025 black 250-bar cylinders valid until 2034 (val. 2025-34), RH walnut grip, Pardini tool pouch, charging adapters & original hard case.",
+    fullDescription: "An impeccably preserved current-cycle Italian Olympic air pistol: authentic 2025 Pardini K12 Absorber 10m match air pistol manufactured in Italy ('PARDINI — MADE IN ITALY — cal. 4.5 F') in sleek all-black anodized finish. Equipped with Pardini's integrated Absorber recoil-damping system, crisp two-stage mechanical match trigger with integrated 'P / F' dry-fire practice selector, and lightweight ventilated black barrel shroud. Supplied with a matching pair of TWO factory black Pardini 250-bar compressed air cylinders — both clearly stamped 'PARDINI AIR / MAX 250 BAR / val. 2025-34' (ISSF competition valid until 2034). Features a clean, unstickered right-hand sculpted anatomical walnut match grip with stippled palm surface and adjustable walnut palm shelf. Complete inside the original black molded Pardini protective flight case with original Pardini tool pouch, brass cylinder charging/filling adapter, and secondary valve fitting. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Pardini K12 Absorber (Mechanical)",
+      "Manufacture Year": "2025 (Made in Italy — Engraved cal. 4.5 F)",
+      "Finish": "Matte Black Anodized Receiver & Barrel Shroud",
+      "Cylinder Validity": "Dual Black Pardini 250 bar Cylinders (Both Stamped val. 2025-34 — Valid to 2034)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Mechanical Match Two-Stage Trigger with Dry-Fire Selector (P/F)",
+      "Recoil System": "Integrated Pardini Absorber Recoil-Free System",
+      "Grip": "Right-Hand Sculpted Anatomical Walnut Match Grip with Adjustable Palm Shelf",
+      "Included Kit": "Dual 2025–2034 Black Cylinders, Tool Pouch, Charging Adapter, Bleed Fitting & Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Authentic Italian Pardini manufacture ('PARDINI K12 Absorber — MADE IN ITALY cal. 4.5 F').",
+      "Includes TWO matching factory black Pardini 250-bar air cylinders, both clearly stamped 'val. 2025-34' (ISSF valid until 2034).",
+      "Mechanical match trigger, Absorber recoil damper, and matte black shroud/receiver in clean, well-preserved condition.",
+      "Supplied with clean unstickered RH anatomical walnut grip, Pardini factory tool pouch, cylinder charging adapter, bleed fitting, and original hard flight case."
+    ],
+    includedItems: [
+      "2025 Pardini K12 Absorber 10m Match Air Pistol (All-Black)",
+      "2x Factory Black Pardini 250-Bar Compressed Air Cylinders (Valid 2025–2034)",
+      "Original Pardini Tool & Spare Seal Pouch",
+      "Original Pardini Cylinder Charging / Filling Adapter & Bleed Fitting",
+      "Original Black Molded Pardini Protective Hard Flight Case"
+    ],
+    badge: "2025 Black / Dual 2034 Cyls",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "walther-lg400-e-monotec-2024-01",
     slug: "2024-walther-lg400-e-monotec-electronic-air-rifle-kbc4121",
     title: "2024 Walther LG400-E Monotec Electronic 10m Match Air Rifle (Cylinder to 11/33 — SN KBC4121)",
