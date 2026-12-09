@@ -29,6 +29,54 @@ export interface Product {
 // Ordered newest-added first for pre-owned inventory so latest uploads appear at the top.
 export const PRODUCTS: Product[] = [
   {
+    id: "walther-lp500-meister-manufaktur-2024-02",
+    slug: "2024-walther-lp500-meister-manufaktur-electronic-air-pistol-size-m-kha9119",
+    title: "2024 Walther LP500 Meister Manufaktur Electronic 10m Match Air Pistol (Size M Grip / Dual Cylinders — SN KHA9119)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2024 Model (Size M Grip — SN KHA9119)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/walther-lp500-meister-manufaktur-2024-m-1.webp",
+      "/images/products/pistols/walther-lp500-meister-manufaktur-2024-m-2.webp",
+      "/images/products/pistols/walther-lp500-meister-manufaktur-2024-m-3.webp"
+    ],
+    shortDescription: "Verified pre-owned 2024 Walther LP500 Meister Manufaktur electronic 10m match air pistol (SN KHA9119, Art.-No. 2824621_0004). Features Size M right-hand 3D Memory grip, red E-trigger blade, dual black Walther 200-bar cylinders (SN 095686, 2034 valid), Walther hex toolkit & blue-foam hard case.",
+    fullDescription: "An elite current-cycle German competition pistol: authentic 2024 Walther LP500 Meister Manufaktur electronic 10m match air pistol manufactured by Carl Walther Ulm, Germany (Serial No. KHA9119, Art.-No. 2824621_0004 — matching receiver engraving and original case label). Built with Walther's frictionless electronic match trigger (E-trigger) and signature red trigger blade for a crisp 500g release, red 'LP 500' engraved barrel shroud, and clean Size M right-hand two-tone black and silver 3D anatomical match grip with adjustable palm shelf. Supplied with TWO matching black factory Walther 200-bar compressed air cylinders (labelled SN 095686 — 2024 cycle valid through 2034 under ISSF 10-year rules), original Walther blue folding hex toolkit, and original molded blue Walther flight case with blue velvet foam insert. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Walther LP500 Meister Manufaktur Electronic (E-Trigger)",
+      "Manufacture Year / SN": "2024 (SN KHA9119 — Art.-No. 2824621_0004, Carl Walther Ulm)",
+      "Cylinder Validity": "Dual Black Factory Walther 200-Bar Cylinders (SN 095686 — Valid to 2034)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Electronic Match Trigger (E-Trigger) with Signature Red Trigger Blade",
+      "Grip": "Size M Right-Hand Two-Tone 3D Anatomical Match Grip with Adjustable Palm Shelf",
+      "Sighting System": "Match Rear Sight & Rotatable Front Blade",
+      "Included Kit": "Dual Black Cylinders, Walther Folding Hex Tool Set & Original Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Matching factory receiver engraving and original Walther case label (Serial-No. KHA9119 / Art.-No. 2824621_0004).",
+      "Supplied with TWO black factory Walther compressed air cylinders (labelled SN 095686 — 2024 issue valid to 2034).",
+      "Clean Size M two-tone black and silver 3D anatomical match grip with zero competition control sticker residue.",
+      "Red electronic trigger unit, engraved 'LP 500' shroud, blue Walther hex toolkit, and original blue-foam protective flight case intact."
+    ],
+    includedItems: [
+      "2024 Walther LP500 Meister Manufaktur Electronic Air Pistol (SN KHA9119)",
+      "2x Factory Black Walther 200-Bar Compressed Air Cylinders (SN 095686 — Valid to 2034)",
+      "Original Walther Blue Folding Hex Key Tool Set (1.5–5 mm)",
+      "Original Blue Molded Walther Flight Case with Blue Velvet Foam Insert"
+    ],
+    badge: "2024 E-Trigger / Size M",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "pardini-k12-absorber-2025-02",
     slug: "2025-pardini-k12-absorber-mechanical-air-pistol-dual-black-cylinders",
     title: "2025 Pardini K12 Absorber Mechanical 10m Match Air Pistol (Dual Black 2034 Cylinders — Clean Original Kit)",
