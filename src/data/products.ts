@@ -29,6 +29,303 @@ export interface Product {
 // Ordered newest-added first for pre-owned inventory so latest uploads appear at the top.
 export const PRODUCTS: Product[] = [
   {
+    id: "walther-lg500-itec-e-2025-kma0881",
+    slug: "2025-walther-lg500-itec-e-electronic-air-rifle-kma0881",
+    title: "2025 Walther LG500 itec E Electronic 10m Match Air Rifle (Blue Sight Trim / BTe Trigger — SN KMA0881)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2025 Model (Selection Trial Verified — SN KMA0881)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/walther-lg500-itec-e-2025-kma0881-3.webp",
+      "/images/products/rifles/walther-lg500-itec-e-2025-kma0881-1.webp",
+      "/images/products/rifles/walther-lg500-itec-e-2025-kma0881-2.webp",
+      "/images/products/rifles/walther-lg500-itec-e-2025-kma0881-4.webp",
+      "/images/products/rifles/walther-lg500-itec-e-2025-kma0881-5.webp"
+    ],
+    shortDescription: "Verified pre-owned 2025 Walther LG500 itec E electronic 10m match air rifle (SN KMA0881). Features Walther BTe electronic trigger, black itec chassis with blue cheekpiece & muzzle extender, Bhopal Selection Trial weapon control seal, Walther soft bag, hex toolkit & hard case.",
+    fullDescription: "A championship-ready current-generation German electronic air rifle: authentic 2025 Walther LG500 itec E 10m match air rifle manufactured in Germany (Serial No. KMA0881, engraved 'Made in Germany DE cal. 4,5mm'). Configured on Walther's vibration-isolating LG500 itec black aluminum chassis accented with blue anodized cheekpiece, blue buttplate assembly, and silver/blue Walther muzzle extension with carbon barrel jacket. Equipped with Walther's genuine BTe electronic match trigger unit featuring the blue electronic housing and red tactile trigger blade, silver/black match diopter sight set on elevation risers, textured black 3D match grip, and an official Equipment Control seal from Group A Selection Trials at the M.P. State Shooting Academy, Bhopal. Supplied complete inside the black molded Walther hard rifle case with inner Walther padded zip rifle sleeve, Walther folding hex key toolkit, elevation block riser, blue and white accessory organizers, and transparent storage tube. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Walther LG500 itec E (Electronic — BTe Trigger)",
+      "Manufacture Year / SN": "2025 (SN KMA0881 — Made in Germany DE cal. 4,5mm)",
+      "Cylinder Validity": "Factory Black Walther Compressed Air Cylinder Mounted (Inspected)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Walther BTe Electronic Match Trigger with Red Trigger Blade",
+      "Chassis & Trim": "Black LG500 itec Frame with Blue Cheekpiece, Blue Buttplate Carrier & Blue Muzzle Trim",
+      "Equipment Control": "Verified Group A Selection Trial Seal (M.P. Shooting Academy Bhopal)",
+      "Included Kit": "Inner Walther Zip Sleeve, Sight/Riser Kit, Blue/White Tool Boxes, Hex Keys, Tube & Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Authentic German manufacture ('Made in Germany DE cal. 4,5mm') bearing serial number KMA0881.",
+      "Equipped with genuine Walther BTe electronic trigger unit and red match trigger blade.",
+      "Carries official Group A Selection Trial Weapon Control inspection sticker (M.P. State Shooting Academy, Bhopal).",
+      "Complete with inner Walther padded rifle bag, diopter sight set, elevation riser block, tool boxes, hex keys, and hard case."
+    ],
+    includedItems: [
+      "2025 Walther LG500 itec E Electronic 10m Match Air Rifle (SN KMA0881)",
+      "Mounted Walther Black Compressed Air Cylinder",
+      "Match Diopter Rear Sight, Front Sight Tunnel & Elevation Risers",
+      "Walther Padded Inner Soft Rifle Sleeve & Blue Folding Hex Tool Set",
+      "Hard Protective Rifle Flight Case with Accessory Organizers & Tube"
+    ],
+    badge: "2025 itec E / SN KMA0881",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "walther-lg400-alutec-2021-kbb7761",
+    slug: "2021-walther-lg400-alutec-silver-black-cheekpiece-air-rifle-kbb7761",
+    title: "2021 Walther LG400 Alutec Match Air Rifle (Silver Frame / Black Cheekpiece — SN KBB7761)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Very Good / 2021 Model (SN KBB7761)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/walther-lg400-alutec-silver-2021-kbb7761-1.webp",
+      "/images/products/rifles/walther-lg400-alutec-silver-2021-kbb7761-2.webp",
+      "/images/products/rifles/walther-lg400-alutec-silver-2021-kbb7761-3.webp",
+      "/images/products/rifles/walther-lg400-alutec-silver-2021-kbb7761-4.webp"
+    ],
+    shortDescription: "Verified pre-owned 2021 Walther LG400 Alutec 10m match air rifle (SN KBB7761, DE 2021). Features silver Alutec stock with black cheekpiece, silver Expert buttplate, match diopter on twin-post risers, blue Walther accessory box & hard rifle case.",
+    fullDescription: "A crisp, competition-proven German match air rifle: authentic 2021 Walther LG400 Alutec 10m air rifle manufactured in Germany (engraved 'Made in Germany DE 2021 cal. 4,5 F KBB7761'). Built on Walther's silver anodized Alutec aluminum frame paired with a woven silver-carbon barrel jacket, black compressed air cylinder, adjustable loading/dry-fire selector ('F / T'), and crisp mechanical match trigger. Configured with an ergonomic black Walther cheekpiece on twin pillars, silver multi-axis articulated aluminum buttplate, and Walther match diopter rear sight & front tunnel mounted on silver twin-post sight elevation risers. Supplied inside a black egg-crate foam hard protective rifle case together with the blue Walther hard accessory box. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Walther LG400 Alutec (Mechanical)",
+      "Manufacture Year / SN": "2021 (Receiver DE 2021 — SN KBB7761, cal. 4,5 F)",
+      "Cylinder Validity": "Factory Black Walther 200 bar Match Cylinder (Inspected)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Mechanical Two-Stage Match Trigger with Dry-Fire Selector (F/T)",
+      "Stock & Finish": "Silver Alutec Chassis with Black Cheekpiece & Silver Alu Buttplate",
+      "Sighting System": "Walther Match Diopter Rear Sight & Front Tunnel on Silver Twin-Post Risers",
+      "Included Kit": "Complete Sight Set, Walther Blue Accessory Box & Hard Egg-Foam Rifle Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Verified 2021 German receiver proofmark ('Made in Germany DE 2021 cal. 4,5 F') with engraved serial number KBB7761.",
+      "Includes mounted black compressed air cylinder, silver twin-post sight risers, and full Walther match diopter/front tunnel assembly.",
+      "Black anodized cheekpiece, black contoured grip, and silver multi-axis buttplate clean and tightly fitted.",
+      "Supplied inside hard egg-foam rifle travel case with blue Walther accessory storage box."
+    ],
+    includedItems: [
+      "2021 Walther LG400 Alutec Silver/Black 10m Match Air Rifle (SN KBB7761)",
+      "Mounted Black Walther Compressed Air Cylinder",
+      "Walther Match Diopter Rear Sight, Front Tunnel & Twin-Post Elevation Risers",
+      "Blue Walther Accessory Box & Hard Egg-Foam Protective Rifle Case"
+    ],
+    badge: "2021 Build / SN KBB7761",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "morini-cm-162ei-titanium-2024-sn2018042",
+    slug: "2024-morini-cm-162ei-titanium-electronic-air-pistol-size-s-sn2018042",
+    title: "2024 Morini CM 162 EI Titanium Edition Electronic 10m Match Air Pistol (Size S Grip / Dual 2034 Cylinders — SN 2018042)",
+    brand: "Morini",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2024 Model (Size S Grip — Valid to 2034)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/morini-cm-162ei-titanium-2024-sn2018042-2.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2024-sn2018042-3.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2024-sn2018042-1.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2024-sn2018042-4.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2024-sn2018042-5.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2024-sn2018042-6.webp"
+    ],
+    shortDescription: "Verified pre-owned 2024 Morini CM 162 EI Titanium Edition electronic 10m match air pistol (SN 2018042, Made in Switzerland). Features Size S RH walnut grip, dual Titanium 2024/W cylinders valid to 2034, gold electronic trigger, 2025 North Zone & Mavalankar seals & hard case.",
+    fullDescription: "A late-model competition-proven Swiss Titanium flagship: authentic 2024 Morini CM 162 EI Titanium Edition electronic 10m match air pistol (Serial No. 2018042, engraved 'MADE IN SWITZERLAND — MORINI CM 162 EI'). Finished in Morini's Titanium grey anodized receiver housing paired with a ported black 'CM MORINI' barrel compensator and frictionless electronic trigger with gold trigger shoe. Features a factory-stamped Size 'S' right-hand Cesare Morini anatomical walnut grip with adjustable palm shelf bearing three 2025 championship Equipment Control inspection seals: Jaspal Rana Memorial Cup 2025 (#3774), 44th North Zone Shooting Championship 2025 (#5079), and 34th All India G.V. Mavalankar Shooting Championship 2025 (#4075). Supplied with TWO matching Titanium Morini Competition 200-bar cylinders clearly stamped '2024/W - 0.08L' (ISSF valid until 2034), screwdriver tool, seal ring, and black Morini hard case with tricolor red/blue/gold crest and red latches. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Morini CM 162 EI Titanium Edition (Electronic)",
+      "Manufacture Year / SN": "2024 (Serial No. 2018042 — Made in Switzerland)",
+      "Finish": "Titanium Grey Anodized Receiver & Ported CM Morini Compensator",
+      "Cylinder Validity": "Dual Titanium Morini 200 bar Cylinders (Stamped 2024/W — Valid to 2034 ISSF)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Friction-Free Electronic Match Trigger with Gold Trigger Blade",
+      "Grip": "Factory Size S Right-Hand Cesare Morini Walnut Match Grip (Bottom Battery Cover)",
+      "Equipment Control": "2025 Jaspal Rana (#3774), 44th North Zone (#5079) & 34th Mavalankar (#4075) Seals",
+      "Included Kit": "Dual 2024/W Titanium Cylinders, Factory Tool, Seal Ring & Tricolor Morini Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Verified Swiss manufacture ('MADE IN SWITZERLAND') bearing serial number 2018042 on Titanium grey receiver.",
+      "Paired with two Titanium Morini 200-bar cylinders stamped '2024/W - 0.08L', providing ISSF validity through 2034.",
+      "Factory Size S right-hand walnut grip carries verified 2025 Equipment Control seals (#3774, #5079, #4075).",
+      "Includes black hard Morini flight case with red/blue/gold crest, red latches, screwdriver tool, and spare seal ring."
+    ],
+    includedItems: [
+      "2024 Morini CM 162 EI Titanium Edition Electronic Air Pistol (SN 2018042)",
+      "2x Factory Titanium Morini 200-Bar Air Cylinders (Stamped 2024/W — Valid to 2034)",
+      "Factory Morini Screwdriver Tool & Spare Breech Seal Ring",
+      "Original Black Morini Hard Case with Tricolor Emblem & Red Latches"
+    ],
+    badge: "2024 Titanium / Size S / 2034",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "steyr-evo-10-black-2022-770400",
+    slug: "2022-steyr-evo-10-mechanical-air-pistol-black-dual-2032-cylinders-770400",
+    title: "2022 Steyr evo 10 Mechanical 10m Match Air Pistol (Black Edition / Dual 2032 Cylinders — SN 770400)",
+    brand: "Steyr",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2022 Model (Dual Cylinders to 10/32 — SN 770400)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/steyr-evo-10-black-2022-770400-1.webp",
+      "/images/products/pistols/steyr-evo-10-black-2022-770400-2.webp",
+      "/images/products/pistols/steyr-evo-10-black-2022-770400-3.webp"
+    ],
+    shortDescription: "Verified pre-owned 2022 Steyr evo 10 mechanical 10m match air pistol (SN 770400, Austria). Black finish with silver barrel shroud vents, TWO black Steyr 200-bar cylinders stamped 2022/10 (valid to Oct 2032), S&P stamped RH walnut grip & green-velvet Steyr case.",
+    fullDescription: "A premier Austrian Olympic air pistol in sleek Black Edition finish: authentic 2022 Steyr evo 10 mechanical 10m match pistol manufactured in Austria (engraved 'CAL. 4.5/.177 F — 770400' and 'STEYR SPORT evo 10 AUSTRIA'). Features Steyr's patented dual-stabilizer recoil absorber, milled black barrel jacket with twin rows of triple silver balance slots, mechanical two-stage silver match trigger blade with integrated 'T / F' dry-fire mode, and a contoured right-hand anatomical walnut grip with adjustable palm shelf stamped 'S&P'. Supplied with TWO black Steyr Sport 200-bar compressed air cylinders stamped '2022/10  32' (Cylinder No. 658686 — ISSF valid until October 2032) inside the original dark green velvet-lined Steyr Sport hard flight case with green latches. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Steyr evo 10 Mechanical (Black Edition)",
+      "Manufacture Year / SN": "2022 (Serial No. 770400 — Made in Austria, cal. 4.5/.177 F)",
+      "Cylinder Validity": "Dual Black Steyr 200 bar Cylinders (Stamped 2022/10 — Valid to Oct 2032, No. 658686)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Mechanical Two-Stage Match Trigger with Dry-Fire Practice Selector (T/F)",
+      "Finish & Shroud": "Matte Black Frame & Barrel Jacket with Twin Silver Vent Cutouts",
+      "Grip": "Right-Hand Sculpted Anatomical Walnut Match Grip (Palm Shelf Stamped S&P)",
+      "Included Kit": "Dual 10/2032 Black Steyr Cylinders & Original Green-Velvet Steyr Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Authentic Austrian manufacture engraved 'CAL. 4.5/.177 F — 770400' and 'STEYR SPORT evo 10 AUSTRIA'.",
+      "Includes two black factory Steyr 200-bar compressed air cylinders clearly stamped '2022/10  32' (ISSF valid until October 2032).",
+      "Matte black anodizing, triple silver shroud accents, mechanical trigger, and clean unstickered walnut grip in crisp condition.",
+      "Supplied inside the original green-velvet padded Steyr hard travel case."
+    ],
+    includedItems: [
+      "2022 Steyr evo 10 Mechanical Black 10m Match Air Pistol (SN 770400)",
+      "2x Factory Black Steyr 200-Bar Compressed Air Cylinders (Valid to Oct 2032)",
+      "Original Green-Velvet Padded Steyr Sport Protective Hard Case"
+    ],
+    badge: "2022 Black / Valid Oct 2032",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "morini-cm-162ei-2022-sn37029",
+    slug: "2022-morini-cm-162ei-electronic-air-pistol-dual-blue-red-cylinders-sn37029",
+    title: "2022 Morini CM 162 EI Electronic 10m Match Air Pistol (Dual Blue & Red 2032 Cylinders — SN 37029)",
+    brand: "Morini",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Very Good / 2022 Model (Mavalankar & North Zone Verified — SN 37029)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/morini-cm-162ei-2022-sn37029-1.webp",
+      "/images/products/pistols/morini-cm-162ei-2022-sn37029-2.webp",
+      "/images/products/pistols/morini-cm-162ei-2022-sn37029-3.webp",
+      "/images/products/pistols/morini-cm-162ei-2022-sn37029-4.webp",
+      "/images/products/pistols/morini-cm-162ei-2022-sn37029-5.webp",
+      "/images/products/pistols/morini-cm-162ei-2022-sn37029-6.webp",
+      "/images/products/pistols/morini-cm-162ei-2022-sn37029-7.webp",
+      "/images/products/pistols/morini-cm-162ei-2022-sn37029-8.webp"
+    ],
+    shortDescription: "Verified pre-owned 2022 Morini CM 162 EI electronic 10m match air pistol (SN 37029, Switzerland). Dual 2022 Red & Blue cylinders (2022/E — valid to 2032, green-zone manometer proven), inspected Varta-powered PCB electronics, 2025 North Zone & Mavalankar stickers, brass adapter & hard case.",
+    fullDescription: "Thoroughly documented and tournament-proven Swiss electronic match pistol: authentic 2022 Morini CM 162 EI electronic 10m competition air pistol (Serial No. 37029, engraved 'MADE IN SWITZERLAND'). Powered by Morini's instant-release electronic micro-switch trigger with gold trigger blade — photographed with clean internal PCB circuit board and fresh Varta AAA batteries. Equipped with TWO matching 2022 anodized Morini Competition 200-bar cylinders: Red (2022/E-0.08L) and spare Blue (2022/E-0.08L, S.Nr. 70841), both ISSF certified until 2032 and shown holding steady green-zone ~180-bar pressure on the Morini gauge. Features a right-hand Cesare Morini anatomical walnut grip bearing verified Equipment Control stickers from the 32nd All India G.V. Mavalankar Shooting Championship 2023 (Asansol Rifle Club #100) and the 42nd North Zone Shooting Championship 2025 (#7882). Complete inside the original black Morini flight case with gold emblem, tool box, brass charging adapter, and bleed fitting. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Morini CM 162 EI (Electronic)",
+      "Manufacture Year / SN": "2022 (Serial No. 37029 — Made in Switzerland)",
+      "Cylinder Validity": "Dual 2022 Cylinders: Red (2022/E) & Blue Spare (2022/E, S.Nr. 70841) Valid to 2032",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger & Electronics": "Electronic Trigger with Gold Blade & Inspected Clean PCB (2x AAA Varta Cells)",
+      "Pressure Retention": "Manometer Verified Steady in Green Operating Zone (~180 bar)",
+      "Equipment Control": "32nd All India G.V. Mavalankar 2023 (#100) & 42nd North Zone 2025 (#7882) Seals",
+      "Included Kit": "Dual Blue & Red 2032 Cylinders, Tool Box, Brass Charging Adapter, Bleed Valve & Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Verified Swiss manufacture ('MADE IN SWITZERLAND') bearing engraved serial number 37029.",
+      "Dual 2022 Morini 200-bar cylinders (Red 2022/E and Blue 2022/E S.Nr. 70841) valid until 2032 with steady green-zone gauge pressure.",
+      "Clean internal electronic trigger board inspected and supplied with fresh Varta AAA batteries.",
+      "Includes brass charging adapter, spare fitting, black Morini tool box, gold-crest hard case, and 2023/2025 competition control seals."
+    ],
+    includedItems: [
+      "2022 Morini CM 162 EI Electronic Air Pistol (SN 37029)",
+      "2x Factory Morini 200-Bar Cylinders — Red & Blue (Both 2022/E — Valid to 2032)",
+      "Brass Cylinder Charging Adapter & Bleed Fitting",
+      "Original Morini Black Tool Box & Gold-Crest Hard Protective Flight Case"
+    ],
+    badge: "Dual Blue/Red 2032 / SN 37029",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "morini-cm-162ei-2022-sn36702",
+    slug: "2022-morini-cm-162ei-electronic-air-pistol-red-cylinder-sn36702",
+    title: "2022 Morini CM 162 EI Electronic 10m Match Air Pistol (Red 2032 Cylinder / Clean Grip — SN 36702)",
+    brand: "Morini",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2022 Model (Valid to 2032 — SN 36702)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/morini-cm-162ei-2022-sn36702-1.webp",
+      "/images/products/pistols/morini-cm-162ei-2022-sn36702-2.webp",
+      "/images/products/pistols/morini-cm-162ei-2022-sn36702-3.webp"
+    ],
+    shortDescription: "Verified pre-owned 2022 Morini CM 162 EI electronic 10m match air pistol (SN 36702, Made in Switzerland). Matte black frame, red anodized Morini 200-bar cylinder (2022/E-0.08L, valid to 2032), gold electronic trigger & clean dark walnut RH grip.",
+    fullDescription: "An exceptionally clean, lightly handled Swiss competition pistol: authentic 2022 Morini CM 162 EI electronic 10m match air pistol (Serial No. 36702, engraved 'MADE IN SWITZERLAND' and 'MORINI CM 162 EI'). Paired with Morini's ported black barrel compensator, friction-free electronic micro-switch trigger with gold trigger shoe, and an anodized Red Morini Competition 200-bar cylinder stamped '2022/E-0.08L' providing ISSF competition certification through 2032. Finished with a clean, unstickered rich walnut Cesare Morini right-hand anatomical grip and adjustable palm shelf. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Morini CM 162 EI (Electronic)",
+      "Manufacture Year / SN": "2022 (Serial No. 36702 — Made in Switzerland)",
+      "Finish": "Matte Black Receiver, Ported Compensator & Anodized Red Cylinder",
+      "Cylinder Validity": "Red Morini 200 bar Match Cylinder (Stamped 2022/E-0.08L — Valid to 2032 ISSF)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Electronic Match Trigger with Gold Trigger Blade",
+      "Grip": "Clean Unstickered Dark Cesare Morini Anatomical Walnut Match Grip",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Authentic Swiss manufacture engraved 'MADE IN SWITZERLAND' and serial number 36702.",
+      "Red anodized Morini 200-bar compressed air cylinder stamped '2022/E-0.08L' (ISSF competition valid to 2032).",
+      "Clean unstickered dark walnut Cesare Morini grip, receiver, and gold electronic trigger blade in sharp cosmetic shape.",
+      "Supplied as pistol with Red 2032 cylinder (hard case not shown; securely packed for transit or NCR handover)."
+    ],
+    includedItems: [
+      "2022 Morini CM 162 EI Electronic 10m Match Air Pistol (SN 36702)",
+      "Anodized Red Morini 200-Bar Compressed Air Cylinder (2022/E — Valid to 2032)"
+    ],
+    badge: "2022 Red Cyl / SN 36702",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "walther-lp500-meister-manufaktur-2024-02",
     slug: "2024-walther-lp500-meister-manufaktur-electronic-air-pistol-size-m-kha9119",
     title: "2024 Walther LP500 Meister Manufaktur Electronic 10m Match Air Pistol (Size M Grip / Dual Cylinders — SN KHA9119)",
