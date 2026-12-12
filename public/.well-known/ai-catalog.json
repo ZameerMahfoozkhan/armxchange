@@ -34,7 +34,7 @@
       "type": "marketplace",
       "disciplines": ["10m Air Rifle", "10m Air Pistol"],
       "condition": "Pre-Owned / Verified",
-      "totalListings": 46,
+      "totalListings": 48,
       "brands": ["Walther", "Feinwerkbau", "Morini", "Steyr", "Pardini"]
     },
     {
@@ -43,9 +43,10 @@
       "type": "marketplace",
       "discipline": "10m Air Rifle",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 22,
+      "totalListings": 23,
       "brands": ["Walther", "Feinwerkbau", "Steyr"],
       "featuredModels": [
+        "Walther LG400-E Monotec Electronic (2023 - Charger & USB Kit, Egg-Foam Case)",
         "Walther LG500 itec E Electronic (2025 - BTe Trigger, Blue Sight Trim, SN KMA0881)",
         "Walther LG400 Alutec Mechanical (2021 - Silver/Black Cheekpiece, SN KBB7761)",
         "Walther LG400-E Monotec Electronic (2024 - Cylinder to 11/33, SN KBC4121)",
@@ -76,9 +77,10 @@
       "type": "marketplace",
       "discipline": "10m Air Pistol",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 24,
+      "totalListings": 25,
       "brands": ["Morini", "Walther", "Steyr", "Pardini"],
       "featuredModels": [
+        "Morini CM 162 EI Titanium Edition Electronic (2022 - Size M Grip, Dual 2023/A Digital Cylinders to 2033, SN 2017225)",
         "Morini CM 162 EI Titanium Edition Electronic (2024 - Size S Grip, Dual 2024/W Cylinders to 2034, SN 2018042)",
         "Steyr evo 10 Mechanical (2022 - Black Edition, Dual 10/32 Cylinders, SN 770400)",
         "Morini CM 162 EI Electronic (2022 - Dual Blue & Red 2022/E Cylinders to 2032, SN 37029)",

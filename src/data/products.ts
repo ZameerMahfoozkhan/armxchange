@@ -29,6 +29,107 @@ export interface Product {
 // Ordered newest-added first for pre-owned inventory so latest uploads appear at the top.
 export const PRODUCTS: Product[] = [
   {
+    id: "morini-cm-162ei-titanium-2022-sn2017225",
+    slug: "2022-morini-cm-162ei-titanium-electronic-air-pistol-size-m-sn2017225",
+    title: "2022 Morini CM 162 EI Titanium Edition Electronic 10m Match Air Pistol (Size M Grip / Dual 2033 Digital Cylinders — SN 2017225)",
+    brand: "Morini",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-pistols",
+    subcategoryLabel: "Pre-Owned 10m Air Pistols",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2022 Model (Size M Grip — 2033 Digital Cyls)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/pistols/morini-cm-162ei-titanium-2022-m-sn2017225-1.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2022-m-sn2017225-2.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2022-m-sn2017225-3.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2022-m-sn2017225-4.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2022-m-sn2017225-5.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2022-m-sn2017225-6.webp",
+      "/images/products/pistols/morini-cm-162ei-titanium-2022-m-sn2017225-7.webp"
+    ],
+    shortDescription: "Verified pre-owned 2022 Morini CM 162 EI Titanium Edition electronic 10m match air pistol (SN 2017225, Size M RH grip). Dual Titanium Digital LCD 200-bar cylinders (2023/A valid to 2033), XXIV KSS Memorial 2026 New Delhi (#3987), AHG trigger seal, tool box & hard case.",
+    fullDescription: "A premier Swiss digital-gauge Titanium competition pistol: authentic 2022 Morini CM 162 EI Titanium Edition electronic 10m match air pistol manufactured in Switzerland (Serial No. 2017225, engraved 'MORINI® CM 162 EI — MADE IN SWITZERLAND'). Finished in Morini's Titanium grey anodized receiver housing paired with a ported Titanium 'CM MORINI' barrel compensator and friction-free electronic match trigger with gold trigger blade. Equipped with TWO matching Titanium Morini Competition Digital LCD 200-bar compressed air cylinders both clearly stamped '2023/A - 0.08L' (ISSF competition valid through 2033, featuring push-button digital pressure readouts). Fitted with a Medium (Size M) right-hand Cesare Morini sculpted anatomical walnut grip with stippled palm zone carrying the official Equipment Control seal (#3987) from the XXIV Kumar Surendra Singh Memorial Shooting Championship (DKSSR New Delhi, April–May 2026). Complete inside the original black molded Morini protective flight case with gold emblem, padded velvet dust sleeve, and black Morini tool box. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Morini CM 162 EI Titanium Edition (Electronic)",
+      "Manufacture Year / SN": "2022 (Serial No. 2017225 — Made in Switzerland)",
+      "Finish": "Titanium Grey Anodized Receiver & Ported CM Morini Compensator",
+      "Cylinder Validity": "Dual Titanium Digital LCD 200 bar Cylinders (Stamped 2023/A — Valid to 2033 ISSF)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger & Gauge": "Electronic Trigger (Gold Blade) with Dual Digital LCD Manometer Displays",
+      "Grip": "Medium (Size M) Right-Hand Cesare Morini Walnut Match Grip",
+      "Equipment Control": "XXIV Kumar Surendra Singh Memorial May 2026 (DKSSR New Delhi, #3987)",
+      "Included Kit": "Dual 2023/A Digital Cylinders, Morini Tool Box, Padded Dust Sleeve & Gold-Crest Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Verified Swiss manufacture ('MADE IN SWITZERLAND') bearing engraved serial number 2017225 on Titanium frame.",
+      "Supplied with TWO Titanium Morini Digital LCD 200-bar cylinders stamped '2023/A - 0.08L' (ISSF competition valid until 2033).",
+      "Medium (Size M) right-hand walnut match grip in sharp condition with verified May 2026 KSS Memorial New Delhi (#3987) inspection seal.",
+      "Includes original black Morini flight case with gold emblem, inner dust sleeve, and Morini tool box."
+    ],
+    includedItems: [
+      "2022 Morini CM 162 EI Titanium Edition Electronic Air Pistol (SN 2017225)",
+      "2x Factory Titanium Morini Digital LCD 200-Bar Air Cylinders (2023/A — Valid to 2033)",
+      "Original Morini Black Tool Box & Velvet Dust Cover Sleeve",
+      "Original Black Molded Morini Protective Hard Flight Case"
+    ],
+    badge: "2022 Titanium / Size M / Dual 2033",
+    inStock: true,
+    featured: true
+  },
+  {
+    id: "walther-lg400-e-monotec-2023-01",
+    slug: "2023-walther-lg400-e-monotec-electronic-air-rifle",
+    title: "2023 Walther LG400-E Monotec Electronic 10m Match Air Rifle (USB Charger Kit & Case)",
+    brand: "Walther",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Mint / 2023 Model (Monotec E-Trigger)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/walther-lg400-e-monotec-2023-1.webp",
+      "/images/products/rifles/walther-lg400-e-monotec-2023-2.webp"
+    ],
+    shortDescription: "Verified pre-owned 2023 Walther LG400-E Monotec electronic 10m match air rifle (Made in Germany). Features decoupled silver Monotec suspension bridge, electronic trigger with charger & USB cable, Walther diopter sights on risers, brass fill adapter & hard case.",
+    fullDescription: "A precision-engineered German electronic competition rifle: authentic 2023 Walther LG400-E Monotec 10m match air rifle built on Walther's stress-free decoupled 'monotec' barrel-suspension bridge and silver woven carbon barrel jacket with aluminum Walther LG400 muzzle sleeve. Equipped with Walther's electronic match trigger (E-trigger), silver match rear diopter sight and front sight tunnel mounted on twin-post elevation risers, multi-axis articulated aluminum buttplate, adjustable cheekpiece, and ergonomic contoured match grip. Delivered complete inside a black egg-crate foam hard protective rifle case with Walther electronic battery charger, USB charging cable, brass cylinder filling adapter, folding Walther hex key set, transparent sight accessory box, and mounted black compressed air cylinder. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Walther LG400-E Monotec (Electronic)",
+      "Manufacture Year": "2023 (Made in Germany — Carl Walther Ulm)",
+      "Cylinder Validity": "Mounted Black Walther 200 bar Compressed Air Cylinder (Inspected)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger System": "Walther Electronic Match Trigger (E-Trigger) with USB Charger & Cable",
+      "Chassis Architecture": "Decoupled Silver Monotec Barrel-Suspension Bridge & Carbon Barrel Jacket",
+      "Sighting System": "Walther Match Diopter Rear Sight & Front Tunnel on Twin-Post Silver Risers",
+      "Included Kit": "Charger, USB Cable, Brass Fill Adapter, Walther Hex Toolkit, Sight Box & Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Authentic German Walther LG400 Monotec electronic competition rifle featuring decoupled silver barrel bridge.",
+      "Includes Walther electronic trigger battery charger, USB charging cable, and mounted black compressed air cylinder.",
+      "Equipped with Walther match diopter rear sight, front tunnel, twin-post risers, adjustable cheekpiece, and multi-axis buttplate.",
+      "Supplied inside egg-crate foam hard rifle travel case with brass charging adapter, folding hex tool kit, and accessory box."
+    ],
+    includedItems: [
+      "2023 Walther LG400-E Monotec Electronic 10m Match Air Rifle",
+      "Mounted Black Walther Compressed Air Cylinder",
+      "Walther Match Diopter Rear Sight, Front Sight Tunnel & Silver Elevation Risers",
+      "Walther Electronic Trigger Power Charger, USB Cable & Brass Fill Adapter",
+      "Walther Folding Hex Toolkit, Accessory Box & Egg-Foam Hard Rifle Case"
+    ],
+    badge: "2023 Monotec E / Charger Kit",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "walther-lg500-itec-e-2025-kma0881",
     slug: "2025-walther-lg500-itec-e-electronic-air-rifle-kma0881",
     title: "2025 Walther LG500 itec E Electronic 10m Match Air Rifle (Blue Sight Trim / BTe Trigger — SN KMA0881)",
