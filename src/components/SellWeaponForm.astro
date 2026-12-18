@@ -1,0 +1,641 @@
+---
+import WhatsAppIcon from './WhatsAppIcon.astro';
+import { CONTACT_INFO } from '../data/products';
+
+interface Props {
+  defaultCategory?: '10m Air Rifle' | '10m Air Pistol' | 'Shooting Accessories';
+  heading?: string;
+  subheading?: string;
+  formId?: string;
+}
+
+const {
+  defaultCategory = '10m Air Rifle',
+  heading = 'Get Your Free Valuation',
+  subheading = 'Share your weapon specifications below to open a pre-formatted valuation dossier directly with Coach Pranatpal Singh on WhatsApp.',
+  formId = 'sellWeaponForm'
+} = Astro.props;
+---
+
+<!-- Double-Bezel Light Machined Valuation Sheet -->
+<div class="sell-dossier-bezel">
+  <div class="sell-dossier-shell">
+    <!-- Sleek Light Architectural Header -->
+    <div class="sell-dossier-head">
+      <div class="sell-dossier-meta">
+        <span>DIRECT SELLER DESK</span>
+        <span class="sell-meta-sep" aria-hidden="true">/</span>
+        <span>₹0 UPFRONT FEE</span>
+      </div>
+      <h2 class="sell-dossier-title">{heading}</h2>
+      <p class="sell-dossier-sub">{subheading}</p>
+    </div>
+
+    <form id={formId} class="sell-form" data-sell-form data-whatsapp-phone={CONTACT_INFO.whatsappPhoneRaw}>
+      <!-- Interactive Segmented Discipline Selector -->
+      <div class="sell-field">
+        <span class="sell-label">Equipment Type *</span>
+        <div class="sell-seg-group" role="group" aria-label="Weapon Category">
+          <button
+            type="button"
+            class={`sell-seg-btn ${defaultCategory === '10m Air Rifle' ? 'is-active' : ''}`}
+            data-seg-val="10m Air Rifle"
+            aria-pressed={defaultCategory === '10m Air Rifle' ? 'true' : 'false'}
+          >
+            10m Air Rifle
+          </button>
+          <button
+            type="button"
+            class={`sell-seg-btn ${defaultCategory === '10m Air Pistol' ? 'is-active' : ''}`}
+            data-seg-val="10m Air Pistol"
+            aria-pressed={defaultCategory === '10m Air Pistol' ? 'true' : 'false'}
+          >
+            10m Air Pistol
+          </button>
+          <button
+            type="button"
+            class={`sell-seg-btn ${defaultCategory === 'Shooting Accessories' ? 'is-active' : ''}`}
+            data-seg-val="Shooting Accessories"
+            aria-pressed={defaultCategory === 'Shooting Accessories' ? 'true' : 'false'}
+          >
+            Match Gear
+          </button>
+        </div>
+        <select id={`${formId}-category`} name="category" class="sell-sr-select" aria-label="Weapon Category">
+          <option value="10m Air Rifle" selected={defaultCategory === '10m Air Rifle'}>10m Air Rifle</option>
+          <option value="10m Air Pistol" selected={defaultCategory === '10m Air Pistol'}>10m Air Pistol</option>
+          <option value="Shooting Accessories" selected={defaultCategory === 'Shooting Accessories'}>Shooting Accessories</option>
+        </select>
+      </div>
+
+      <div class="sell-form-row">
+        <div class="sell-field">
+          <label for={`${formId}-name`} class="sell-label">Your Full Name *</label>
+          <input
+            type="text"
+            id={`${formId}-name`}
+            name="sellerName"
+            required
+            placeholder="e.g. Vikram Rathore"
+            class="sell-input"
+          />
+        </div>
+        <div class="sell-field">
+          <label for={`${formId}-city`} class="sell-label">City &amp; State *</label>
+          <input
+            type="text"
+            id={`${formId}-city`}
+            name="city"
+            required
+            placeholder="e.g. Pune, Maharashtra"
+            class="sell-input"
+          />
+        </div>
+      </div>
+
+      <div class="sell-form-row">
+        <div class="sell-field">
+          <label for={`${formId}-brand`} class="sell-label">Brand *</label>
+          <select id={`${formId}-brand`} name="brand" class="sell-select">
+            <option value="Walther" selected={defaultCategory === '10m Air Rifle'}>Walther (LG400 / LG500 / LP500)</option>
+            <option value="Feinwerkbau">Feinwerkbau (700 / 800 / 900 / P8X)</option>
+            <option value="Morini" selected={defaultCategory === '10m Air Pistol'}>Morini (CM 162 EI / MI / CM 200 EI)</option>
+            <option value="Steyr">Steyr (Challenge / EVO 10 / LP10 / LP2)</option>
+            <option value="Pardini">Pardini (K12 Absorber / GPR1)</option>
+            <option value="Anschütz">Anschütz (9015 / 8002)</option>
+            <option value="Precihole">Precihole (Match PCP .177)</option>
+            <option value="MEC / Centra / Sauer / AHG" selected={defaultCategory === 'Shooting Accessories'}>MEC / Centra / Sauer / AHG / Other</option>
+          </select>
+        </div>
+        <div class="sell-field">
+          <label for={`${formId}-model`} class="sell-label">Exact Model &amp; Trigger *</label>
+          <input
+            type="text"
+            id={`${formId}-model`}
+            name="model"
+            required
+            placeholder={defaultCategory === '10m Air Pistol' ? 'e.g. Morini CM 162 EI Titanium' : 'e.g. Walther LG400 Anatomic Mech'}
+            class="sell-input"
+          />
+        </div>
+      </div>
+
+      <div class="sell-form-row">
+        <div class="sell-field">
+          <label for={`${formId}-year`} class="sell-label">Year &amp; Cylinder Expiry *</label>
+          <input
+            type="text"
+            id={`${formId}-year`}
+            name="yearCylinder"
+            required
+            placeholder="e.g. 2022 model / valid to 2032"
+            class="sell-input"
+          />
+        </div>
+        <div class="sell-field">
+          <label for={`${formId}-grip`} class="sell-label">Grip Hand &amp; Size</label>
+          <select id={`${formId}-grip`} name="gripSize" class="sell-select">
+            <option value="Right-Hand — Medium (M)">Right-Hand — Medium (M)</option>
+            <option value="Right-Hand — Small (S)">Right-Hand — Small (S)</option>
+            <option value="Right-Hand — Large (L)">Right-Hand — Large (L)</option>
+            <option value="Left-Hand — Small / Medium / Large">Left-Hand — S / M / L</option>
+            <option value="Ambidextrous / N/A">Ambidextrous / N/A</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Tactile Kit Chips -->
+      <div class="sell-field">
+        <span class="sell-label">Included Kit &amp; Paperwork</span>
+        <div class="sell-kit-grid">
+          <label class="sell-kit-chip">
+            <input type="checkbox" name="kit" value="Original Hard Flight Case" checked />
+            <span>Hard Flight Case</span>
+          </label>
+          <label class="sell-kit-chip">
+            <input type="checkbox" name="kit" value="Second Spare Cylinder" />
+            <span>2nd Spare Cylinder</span>
+          </label>
+          <label class="sell-kit-chip">
+            <input type="checkbox" name="kit" value="Match Diopter & Front Sight" />
+            <span>Diopter / Sights</span>
+          </label>
+          <label class="sell-kit-chip">
+            <input type="checkbox" name="kit" value="Electronic Trigger Charger / Battery" />
+            <span>E-Trigger Charger</span>
+          </label>
+          <label class="sell-kit-chip">
+            <input type="checkbox" name="kit" value="Original Invoice / Schussbild Test Card" />
+            <span>Bill / Test Card</span>
+          </label>
+          <label class="sell-kit-chip">
+            <input type="checkbox" name="kit" value="Fill Adapter & Factory Tools" checked />
+            <span>Fill Adapter &amp; Tools</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="sell-form-row">
+        <div class="sell-field">
+          <label for={`${formId}-route`} class="sell-label">Preferred Selling Route</label>
+          <select id={`${formId}-route`} name="sellRoute" class="sell-select">
+            <option value="Verified Consignment Listing">Verified Consignment Listing</option>
+            <option value="Direct Valuation / Quick Sale">Direct Valuation / Quick Sale</option>
+            <option value="Upgrade Trade-In (Swap to Newer Model)">Upgrade Trade-In (Swap Model)</option>
+          </select>
+        </div>
+        <div class="sell-field">
+          <label for={`${formId}-price`} class="sell-label">Expected Price in ₹ (Optional)</label>
+          <input
+            type="text"
+            id={`${formId}-price`}
+            name="expectedPrice"
+            placeholder="e.g. ₹1,85,000 or Open"
+            class="sell-input"
+          />
+        </div>
+      </div>
+
+      <div class="sell-field">
+        <label for={`${formId}-notes`} class="sell-label">Condition &amp; Control Seal Notes (Optional)</label>
+        <input
+          type="text"
+          id={`${formId}-notes`}
+          name="notes"
+          placeholder="e.g. Mint finish, uncarved grip, passed 69th NSCC equipment control"
+          class="sell-input"
+        />
+      </div>
+
+      <!-- Legal Eligibility Confirmation -->
+      <label class="sell-compliance-check">
+        <input type="checkbox" name="complianceConfirm" required />
+        <span>
+          I confirm this is a <strong>0.177 cal (4.5 mm) air weapon under 20 Joules</strong> (Schedule I, Category III(f), Indian Arms Rules 2016) or eligible shooting accessory — not a .22 cal gun or firearm.
+        </span>
+      </label>
+
+      <!-- Button-in-Button WhatsApp CTA -->
+      <button type="submit" class="sell-submit-btn">
+        <span class="sell-submit-left">
+          <WhatsAppIcon size={18} />
+          <span>Send Valuation Dossier on WhatsApp</span>
+        </span>
+        <span class="sell-submit-orb" aria-hidden="true">→</span>
+      </button>
+
+      <div class="sell-photo-strip">
+        <span class="sell-photo-badge">NEXT IN CHAT</span>
+        <span>Keep 4 clear photos ready: full side profile, serial number, cylinder expiry stamp &amp; included kit.</span>
+      </div>
+    </form>
+  </div>
+</div>
+
+<style>
+  .sell-dossier-bezel {
+    background: #F4F6F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 22px;
+    padding: 6px;
+  }
+
+  .sell-dossier-shell {
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: 0 20px 44px -26px rgba(15, 23, 42, 0.12);
+  }
+
+  .sell-dossier-head {
+    padding: 26px 28px 22px;
+    border-bottom: 1px solid #EDF1F6;
+    background: #FAFBFD;
+  }
+
+  .sell-dossier-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.67rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: #0F766E;
+    margin-bottom: 10px;
+  }
+
+  .sell-meta-sep {
+    color: #CBD5E1;
+  }
+
+  .sell-dossier-title {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #0B0F17;
+    letter-spacing: -0.025em;
+    margin: 0 0 6px;
+    line-height: 1.2;
+  }
+
+  .sell-dossier-sub {
+    font-size: 0.86rem;
+    color: #64748B;
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  .sell-form {
+    padding: 24px 28px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .sell-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+  }
+
+  .sell-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .sell-label {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #475569;
+  }
+
+  /* Segmented Control */
+  .sell-seg-group {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    padding: 4px;
+    background: #F1F5F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+  }
+
+  .sell-seg-btn {
+    border: none;
+    background: transparent;
+    color: #475569;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 9px 6px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background-color 0.2s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease, box-shadow 0.2s ease;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .sell-seg-btn:hover {
+    color: #0B0F17;
+  }
+
+  .sell-seg-btn.is-active {
+    background: #0B0F17;
+    color: #FFFFFF;
+    box-shadow: 0 4px 12px -4px rgba(11, 15, 23, 0.28);
+  }
+
+  .sell-sr-select {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .sell-input,
+  .sell-select {
+    width: 100%;
+    padding: 10px 13px;
+    border: 1px solid #DCE3EC;
+    border-radius: 10px;
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    color: #0B0F17;
+    background: #FAFBFD;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+  }
+
+  .sell-input::placeholder {
+    color: #94A3B8;
+  }
+
+  .sell-input:focus,
+  .sell-select:focus {
+    outline: none;
+    background: #FFFFFF;
+    border-color: #0B0F17;
+    box-shadow: 0 0 0 3px rgba(11, 15, 23, 0.06);
+  }
+
+  .sell-kit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .sell-kit-chip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 11px;
+    background: #FAFBFD;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    font-size: 0.81rem;
+    font-weight: 500;
+    color: #334155;
+    cursor: pointer;
+    transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+  }
+
+  .sell-kit-chip:hover {
+    border-color: #CBD5E1;
+    background: #FFFFFF;
+  }
+
+  .sell-kit-chip:has(input:checked) {
+    background: #F0FDF9;
+    border-color: #99F6E4;
+    color: #115E59;
+    font-weight: 600;
+  }
+
+  .sell-kit-chip input {
+    accent-color: #0F766E;
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+  }
+
+  .sell-compliance-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 14px;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    font-size: 0.78rem;
+    line-height: 1.52;
+    color: #475569;
+    cursor: pointer;
+  }
+
+  .sell-compliance-check strong {
+    color: #0B0F17;
+  }
+
+  .sell-compliance-check input {
+    margin-top: 2px;
+    accent-color: #0B0F17;
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+  }
+
+  /* Button-in-Button CTA */
+  .sell-submit-btn {
+    width: 100%;
+    padding: 8px 8px 8px 20px;
+    border: none;
+    border-radius: 999px;
+    background: #0F766E;
+    color: #FFFFFF;
+    font-family: var(--font-display);
+    font-size: 0.94rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    transition: background-color 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.18s ease;
+  }
+
+  .sell-submit-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .sell-submit-orb {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+  }
+
+  .sell-submit-btn:hover {
+    background: #115E59;
+  }
+
+  .sell-submit-btn:hover .sell-submit-orb {
+    transform: translateX(2px);
+    background: rgba(255, 255, 255, 0.24);
+  }
+
+  .sell-submit-btn:active {
+    transform: scale(0.99);
+  }
+
+  .sell-photo-strip {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #FAFBFD;
+    border: 1px solid #EDF1F6;
+    border-radius: 10px;
+    font-size: 0.76rem;
+    color: #64748B;
+    line-height: 1.5;
+  }
+
+  .sell-photo-badge {
+    font-family: var(--font-mono);
+    font-size: 0.63rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: #0B0F17;
+    background: #E2E8F0;
+    padding: 2px 7px;
+    border-radius: 5px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  @media (max-width: 640px) {
+    .sell-dossier-bezel {
+      border-radius: 18px;
+      padding: 5px;
+    }
+    .sell-dossier-shell {
+      border-radius: 14px;
+    }
+    .sell-dossier-head {
+      padding: 20px 18px 18px;
+    }
+    .sell-form {
+      padding: 18px;
+    }
+    .sell-form-row,
+    .sell-kit-grid {
+      grid-template-columns: 1fr;
+    }
+    .sell-seg-btn {
+      font-size: 0.75rem;
+      padding: 8px 4px;
+    }
+    .sell-submit-btn {
+      font-size: 0.88rem;
+      padding: 7px 7px 7px 16px;
+    }
+  }
+</style>
+
+<script>
+  function initSellForms() {
+    document.querySelectorAll<HTMLFormElement>('[data-sell-form]').forEach((form) => {
+      if (form.dataset.bound === 'true') return;
+      form.dataset.bound = 'true';
+
+      const segButtons = Array.from(form.querySelectorAll<HTMLButtonElement>('.sell-seg-btn'));
+      const catSelect = form.querySelector<HTMLSelectElement>('select[name="category"]');
+      const brandSelect = form.querySelector<HTMLSelectElement>('select[name="brand"]');
+      const modelInput = form.querySelector<HTMLInputElement>('input[name="model"]');
+
+      segButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = btn.dataset.segVal || '10m Air Rifle';
+          segButtons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          if (catSelect) catSelect.value = val;
+
+          if (val === '10m Air Pistol') {
+            if (brandSelect) brandSelect.value = 'Morini';
+            if (modelInput) modelInput.placeholder = 'e.g. Morini CM 162 EI Titanium';
+          } else if (val === 'Shooting Accessories') {
+            if (brandSelect) brandSelect.value = 'MEC / Centra / Sauer / AHG';
+            if (modelInput) modelInput.placeholder = 'e.g. MEC Spy Diopter / Sauer Boots';
+          } else {
+            if (brandSelect) brandSelect.value = 'Walther';
+            if (modelInput) modelInput.placeholder = 'e.g. Walther LG400 Anatomic Mech';
+          }
+        });
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const fd = new FormData(form);
+        const category = String(fd.get('category') || '').trim();
+        const sellerName = String(fd.get('sellerName') || '').trim();
+        const city = String(fd.get('city') || '').trim();
+        const brand = String(fd.get('brand') || '').trim();
+        const model = String(fd.get('model') || '').trim();
+        const yearCylinder = String(fd.get('yearCylinder') || '').trim();
+        const gripSize = String(fd.get('gripSize') || '').trim();
+        const sellRoute = String(fd.get('sellRoute') || '').trim();
+        const expectedPrice = String(fd.get('expectedPrice') || 'Open to Valuation').trim() || 'Open to Valuation';
+        const notes = String(fd.get('notes') || '').trim();
+        const kits = fd.getAll('kit').map((v) => String(v));
+
+        const lines = [
+          'Hi Pranatpal, I want to sell my 10m competition equipment via ArmsXchange:',
+          '',
+          `• Category: ${category}`,
+          `• Brand & Model: ${brand} — ${model}`,
+          `• Manufacture Year & Cylinder Validity: ${yearCylinder}`,
+          `• Grip Hand & Size: ${gripSize}`,
+          `• Included Kit: ${kits.length ? kits.join(', ') : 'Bare Weapon Only'}`,
+          `• Preferred Route: ${sellRoute}`,
+          `• Expected Price: ${expectedPrice}`,
+          `• Seller Name & Location: ${sellerName} (${city})`,
+          ...(notes ? [`• Condition / Notes: ${notes}`] : []),
+          '',
+          'I confirm this is a .177 cal (< 20J) competition air weapon / match gear under Indian Arms Rules 2016. Sharing weapon photos next.'
+        ];
+
+        const phone = form.dataset.whatsappPhone || '918922012598';
+        const url = `https://wa.me/${phone}?text=${encodeURIComponent(lines.join('\n'))}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+    });
+  }
+
+  initSellForms();
+  document.addEventListener('astro:after-swap', initSellForms);
+</script>

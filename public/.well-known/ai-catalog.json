@@ -34,7 +34,7 @@
       "type": "marketplace",
       "disciplines": ["10m Air Rifle", "10m Air Pistol"],
       "condition": "Pre-Owned / Verified",
-      "totalListings": 48,
+      "totalListings": 49,
       "brands": ["Walther", "Feinwerkbau", "Morini", "Steyr", "Pardini"]
     },
     {
@@ -43,9 +43,10 @@
       "type": "marketplace",
       "discipline": "10m Air Rifle",
       "condition": "Pre-Owned / Verified",
-      "totalListings": 23,
+      "totalListings": 24,
       "brands": ["Walther", "Feinwerkbau", "Steyr"],
       "featuredModels": [
+        "Feinwerkbau 900 Alu (June 2026 - Ice-Blue/Silver, Complete Boxed Kit)",
         "Walther LG400-E Monotec Electronic (2023 - Charger & USB Kit, Egg-Foam Case)",
         "Walther LG500 itec E Electronic (2025 - BTe Trigger, Blue Sight Trim, SN KMA0881)",
         "Walther LG400 Alutec Mechanical (2021 - Silver/Black Cheekpiece, SN KBB7761)",
@@ -152,10 +153,31 @@
       "topics": ["10-year cylinder validity", "Regulator consistency", "Indian Arms Rules 2016"]
     },
     {
+      "name": "Sell Your Weapon / Air Gun (Seller Hub)",
+      "url": "https://armsxchange.in/sell-your-weapon/",
+      "type": "service",
+      "disciplines": ["10m Air Rifle", "10m Air Pistol"],
+      "topics": ["Sell air gun India", "Sell used 0.177 air weapon", "Free valuation & verified consignment", "Arms Rules 2016 compliant transfer"]
+    },
+    {
+      "name": "Sell 10m Competition Air Rifle",
+      "url": "https://armsxchange.in/sell-air-rifle/",
+      "type": "service",
+      "discipline": "10m Air Rifle",
+      "brands": ["Walther", "Feinwerkbau", "Steyr", "Anschütz", "Precihole"]
+    },
+    {
+      "name": "Sell 10m Match Air Pistol",
+      "url": "https://armsxchange.in/sell-air-pistol/",
+      "type": "service",
+      "discipline": "10m Air Pistol",
+      "brands": ["Morini", "Steyr", "Walther", "Pardini"]
+    },
+    {
       "name": "Technical Journal & Equipment Comparisons",
       "url": "https://armsxchange.in/blog/",
       "type": "articles",
-      "topics": ["Walther LG400 vs FWB 800 comparison", "Second hand air rifle prices in India", "ISSF equipment control"]
+      "topics": ["Walther LG400 vs FWB 800 comparison", "Second hand air rifle prices in India", "How to sell used air gun in India legally", "ISSF equipment control"]
     }
   ]
 }

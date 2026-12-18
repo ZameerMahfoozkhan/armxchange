@@ -1,0 +1,254 @@
+---
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  items: FaqItem[];
+  eyebrow?: string;
+  heading?: string;
+  subtitle?: string;
+  defaultOpenFirst?: boolean;
+}
+
+const {
+  items,
+  eyebrow,
+  heading = 'Frequently Asked Questions',
+  subtitle = 'Clear answers on Indian Arms Rules 2016 compliance, cylinder validity, valuations, and safe pan-India handover.',
+  defaultOpenFirst = true
+} = Astro.props;
+---
+
+<div class="armx-faq-wrap">
+  <div class="armx-faq-header">
+    {eyebrow && <div class="armx-faq-kicker">{eyebrow}</div>}
+    <h2 class="armx-faq-heading">{heading}</h2>
+    {subtitle && <p class="armx-faq-subtitle">{subtitle}</p>}
+  </div>
+
+  <!-- Double-Bezel Architectural Accordion Sheet -->
+  <div class="armx-faq-bezel">
+    <div class="armx-faq-list" data-faq-accordion>
+      {items.map((item, idx) => (
+        <details class="armx-faq-item" open={defaultOpenFirst && idx === 0}>
+          <summary class="armx-faq-trigger">
+            <span class="armx-faq-num">{String(idx + 1).padStart(2, '0')}</span>
+            <span class="armx-faq-q">{item.question}</span>
+            <span class="armx-faq-chevron" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </span>
+          </summary>
+          <div class="armx-faq-panel">
+            <div class="armx-faq-panel-inner">
+              <p class="armx-faq-a">{item.answer}</p>
+            </div>
+          </div>
+        </details>
+      ))}
+    </div>
+  </div>
+</div>
+
+<style>
+  .armx-faq-wrap {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .armx-faq-header {
+    margin-bottom: 28px;
+  }
+
+  .armx-faq-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-bottom: 10px;
+  }
+
+  .armx-faq-heading {
+    font-family: var(--font-display);
+    font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+    font-weight: 700;
+    color: var(--color-ink);
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    margin: 0 0 10px;
+  }
+
+  .armx-faq-subtitle {
+    font-size: 0.96rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+    margin: 0;
+    max-width: 62ch;
+  }
+
+  /* Double-Bezel Enclosure */
+  .armx-faq-bezel {
+    background: #F4F6F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    padding: 6px;
+  }
+
+  .armx-faq-list {
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px -20px rgba(15, 23, 42, 0.08);
+  }
+
+  .armx-faq-item {
+    border-bottom: 1px solid #EDF1F6;
+    transition: background-color 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .armx-faq-item:last-child {
+    border-bottom: none;
+  }
+
+  .armx-faq-item[open] {
+    background: #FAFBFD;
+  }
+
+  .armx-faq-trigger {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 26px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .armx-faq-trigger::-webkit-details-marker {
+    display: none;
+  }
+
+  .armx-faq-trigger:hover {
+    background: #F8FAFC;
+  }
+
+  .armx-faq-trigger:focus-visible {
+    outline: 2px solid #0B0F17;
+    outline-offset: -2px;
+  }
+
+  .armx-faq-num {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #94A3B8;
+    letter-spacing: 0.04em;
+    flex-shrink: 0;
+    min-width: 22px;
+    transition: color 0.2s ease;
+  }
+
+  .armx-faq-item[open] .armx-faq-num {
+    color: #0B0F17;
+  }
+
+  .armx-faq-q {
+    flex: 1;
+    font-family: var(--font-display);
+    font-size: 1.04rem;
+    font-weight: 600;
+    color: var(--color-ink);
+    line-height: 1.4;
+    letter-spacing: -0.015em;
+  }
+
+  .armx-faq-chevron {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    border: 1px solid #E2E8F0;
+    background: #FFFFFF;
+    color: #334155;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .armx-faq-trigger:hover .armx-faq-chevron {
+    border-color: #CBD5E1;
+    color: #0B0F17;
+  }
+
+  .armx-faq-item[open] .armx-faq-chevron {
+    transform: rotate(180deg);
+    background: #0B0F17;
+    color: #FFFFFF;
+    border-color: #0B0F17;
+  }
+
+  .armx-faq-panel-inner {
+    padding: 0 26px 24px 66px;
+  }
+
+  .armx-faq-a {
+    font-size: 0.93rem;
+    line-height: 1.72;
+    color: #475569;
+    margin: 0;
+    max-width: 68ch;
+  }
+
+  @media (max-width: 640px) {
+    .armx-faq-bezel {
+      border-radius: 16px;
+      padding: 5px;
+    }
+    .armx-faq-list {
+      border-radius: 12px;
+    }
+    .armx-faq-trigger {
+      padding: 18px 16px;
+      gap: 12px;
+    }
+    .armx-faq-q {
+      font-size: 0.96rem;
+    }
+    .armx-faq-panel-inner {
+      padding: 0 16px 20px 16px;
+    }
+    .armx-faq-chevron {
+      width: 30px;
+      height: 30px;
+    }
+  }
+</style>
+
+<script>
+  function initFaqAccordions() {
+    document.querySelectorAll<HTMLElement>('[data-faq-accordion]').forEach((group) => {
+      if (group.dataset.bound === 'true') return;
+      group.dataset.bound = 'true';
+      const items = Array.from(group.querySelectorAll<HTMLDetailsElement>('details.armx-faq-item'));
+      items.forEach((detail) => {
+        detail.addEventListener('toggle', () => {
+          if (detail.open) {
+            items.forEach((other) => {
+              if (other !== detail && other.open) other.open = false;
+            });
+          }
+        });
+      });
+    });
+  }
+  initFaqAccordions();
+  document.addEventListener('astro:after-swap', initFaqAccordions);
+</script>

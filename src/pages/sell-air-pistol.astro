@@ -1,0 +1,922 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SellWeaponForm from '../components/SellWeaponForm.astro';
+import SellFaqAccordion from '../components/SellFaqAccordion.astro';
+import { PRODUCTS } from '../data/products';
+
+const preOwnedPistols = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-pistols').length;
+const preOwnedRifles = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-rifles').length;
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Sell Used 10m Air Pistol in India — ArmsXchange Valuation & Consignment",
+  "serviceType": "Pre-Owned 10m Competition Air Pistol Valuation & Verified Resale",
+  "description": "Sell your second-hand 10m match air pistol (Morini CM 162 EI / 200 EI, Steyr EVO 10 / LP10, Walther LP500, Pardini K12 Absorber) in India to verified shooters and academies.",
+  "provider": {
+    "@type": "Organization",
+    "name": "ArmsXchange",
+    "url": "https://armsxchange.in"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "India"
+  },
+  "url": "https://armsxchange.in/sell-air-pistol/"
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://armsxchange.in/" },
+    { "@type": "ListItem", "position": 2, "name": "Sell Your Weapon", "item": "https://armsxchange.in/sell-your-weapon/" },
+    { "@type": "ListItem", "position": 3, "name": "Sell 10m Air Pistol", "item": "https://armsxchange.in/sell-air-pistol/" }
+  ]
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which 10m match air pistols are in highest demand on ArmsXchange?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Morini CM 162 EI (Standard & Titanium Edition) and CM 200 EI, Steyr EVO 10 / EVO 10 E / LP10, Walther LP500 Meister Manufaktur & Expert, and Pardini K12 Absorber pistols consistently attract active state and national pistol shooters across India."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do dual air cylinders and grip size affect my air pistol's resale value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Match pistols supplied with two active factory cylinders (valid under ISSF 10-year rules) command meaningfully higher quotes than single-cylinder units. Standard uncarved Right-Hand Medium (M) and Small (S) walnut grips sell fastest, while custom putty-modified or Left-Hand grips are transparently matched with athletes who fit that exact geometry."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What electronic checks are done before selling a Morini EI, Steyr E, or LP500 E?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We verify battery contacts and internal circuit board cleanliness, check crisp electronic trigger release and 500g ISSF trigger weight compliance, confirm dry-fire practice mode operation, and inspect manometer pressure retention on both cylinders."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an arms licence to sell my .177 match air pistol in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No firearm licence is needed for 0.177 calibre (4.5 mm) competition air pistols generating under 20 Joules (10m air pistols operate near 5–7 Joules) under Schedule I, Category III(f) of the Indian Arms Rules 2016. Government ID / shooter verification is completed privately prior to handover."
+      }
+    }
+  ]
+};
+
+const faqItems = faqSchema.mainEntity.map((item) => ({
+  question: item.name,
+  answer: item.acceptedAnswer.text
+}));
+---
+
+<Layout
+  title="Sell Used Air Pistol Online in India (10m) | ArmsXchange"
+  description="Sell your used 10m air pistol in India (Morini 162 EI, Steyr EVO 10, Walther LP500, Pardini K12). Free valuation, cylinder & grip checks & verified buyers."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
+  <!-- Sleek Sunlit Editorial Split Hero -->
+  <section class="spoke-light-hero">
+    <div class="spoke-grid-bg" aria-hidden="true"></div>
+    <div class="container spoke-hero-inner">
+      <nav aria-label="Breadcrumb" class="spoke-crumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/sell-your-weapon/">Sell Your Weapon</a>
+        <span aria-hidden="true">/</span>
+        <span>Sell 10m Air Pistol</span>
+      </nav>
+
+      <div class="spoke-hero-grid">
+        <div class="spoke-hero-copy">
+          <div class="spoke-eyebrow eyebrow-pistol">10M AIR PISTOL DESK &middot; {preOwnedPistols} ACTIVE LISTINGS</div>
+
+          <h1 class="spoke-h1">
+            Sell Your Used 10m Match Air Pistol in India
+          </h1>
+
+          <p class="spoke-lead">
+            Ready to sell your <strong>Morini CM 162 EI / 200 EI</strong>, <strong>Steyr EVO 10 / LP10</strong>, <strong>Walther LP500</strong>, or <strong>Pardini K12 Absorber</strong>? Pair your pistol directly with serious state and national shooters who value dual cylinders, clean electronics, and honest grip disclosures.
+          </p>
+
+          <!-- Highlighted Pistol & Rifle Button-in-Button CTAs -->
+          <div class="spoke-cta-row">
+            <a href="#submit-pistol" class="spoke-btn-solid btn-pistol-solid">
+              <span>Sell Your 10m Air Pistol</span>
+              <span class="btn-orb" aria-hidden="true">↓</span>
+            </a>
+            <a href="/sell-air-rifle/" class="spoke-btn-outline btn-rifle-outline">
+              <span>Sell Your 10m Air Rifle</span>
+              <span class="btn-orb-outline orb-rifle" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="spoke-sub-links">
+            <a href="/sell-your-weapon/">← All Seller Options</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="/second-hand-air-pistols/">Browse Pre-Owned Pistols ({preOwnedPistols})</a>
+          </div>
+        </div>
+
+        <!-- Double-Bezel Seamless White Gallery Stage -->
+        <div class="spoke-stage-bezel">
+          <div class="spoke-stage-card">
+            <div class="spoke-stage-top">
+              <span class="spoke-stage-tag tag-pistol">10M MATCH PISTOL</span>
+              <span class="spoke-stage-cal">.177 / 4.5MM MATCH</span>
+            </div>
+            <div class="spoke-stage-img">
+              <img
+                src="/images/products/pistols/morini-cm-162ei-electronic-10m-air-pistol.webp"
+                alt="10m Match Air Pistol reference chassis"
+                width="540"
+                height="260"
+                loading="eager"
+              />
+            </div>
+            <div class="spoke-stage-specs">
+              <div class="spoke-spec">
+                <strong>₹0</strong>
+                <span>Valuation Fee</span>
+              </div>
+              <div class="spoke-spec">
+                <strong>500g</strong>
+                <span>ISSF Trigger Check</span>
+              </div>
+              <div class="spoke-spec">
+                <strong>Dual</strong>
+                <span>Cylinder Audit</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Workspace: Valuation Drivers + 5-Photo Checklist + Sticky Dossier Form -->
+  <section class="spoke-workspace-band">
+    <div class="container">
+      <div class="spoke-workspace-grid">
+        <div class="spoke-editorial-col">
+          <!-- Pistol Valuation Levers -->
+          <div class="val-bezel">
+            <div class="val-card">
+              <div class="val-card-head">
+                <h2>What Drives 10m Air Pistol Resale Value</h2>
+                <p>Key inspection parameters evaluated when valuing your Morini, Steyr, Walther, or Pardini match pistol.</p>
+              </div>
+
+              <div class="val-rows">
+                <div class="val-row">
+                  <span class="val-tier">01</span>
+                  <div class="val-copy">
+                    <strong>Dual Active Cylinders (ISSF 10-Year Rule)</strong>
+                    <span>Two valid factory cylinders (e.g., Morini Titanium/Digital, Steyr 2022–2026, Pardini 250-bar) significantly raise buyer confidence and resale value.</span>
+                  </div>
+                </div>
+                <div class="val-row">
+                  <span class="val-tier">02</span>
+                  <div class="val-copy">
+                    <strong>Grip Orientation, Size &amp; Condition</strong>
+                    <span>Uncarved Right-Hand Size M &amp; S walnut grips turn fastest; clearly disclose any putty shaping, palm-shelf sanding, or Left-Hand configuration.</span>
+                  </div>
+                </div>
+                <div class="val-row">
+                  <span class="val-tier">03</span>
+                  <div class="val-copy">
+                    <strong>Electronic Trigger &amp; 500g Compliance</strong>
+                    <span>Clean PCB contacts, working USB/lithium chargers (LP500 E / EVO 10 E / Morini EI), and reliable 500g ISSF trigger weight compliance protect full value.</span>
+                  </div>
+                </div>
+                <div class="val-row">
+                  <span class="val-tier">04</span>
+                  <div class="val-copy">
+                    <strong>Provenance &amp; Championship Control Seals</strong>
+                    <span>NSCC, North Zone, KSS Memorial, or Mavalankar Equipment Control seals alongside original flight cases, tool boxes, and fill adapters boost buyer trust.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5-Photo Pistol Checklist -->
+          <div class="val-bezel">
+            <div class="checklist-card">
+              <div class="checklist-head">
+                <h3>5 Photos to Keep Ready for Fast Pistol Valuation</h3>
+              </div>
+              <ol class="checklist-ol">
+                <li>
+                  <span class="chk-num">01</span>
+                  <span>Open hard case showing pistol, both cylinders, tool box, and charging adapter.</span>
+                </li>
+                <li>
+                  <span class="chk-num">02</span>
+                  <span>Clear left and right side profiles showing frame finish, trigger blade, and walnut grip.</span>
+                </li>
+                <li>
+                  <span class="chk-num">03</span>
+                  <span>Close-up of engraved receiver serial number &amp; manufacturer markings.</span>
+                </li>
+                <li>
+                  <span class="chk-num">04</span>
+                  <span>Close-up of stamped cylinder manufacture / validity years and manometer pressure gauges.</span>
+                </li>
+                <li>
+                  <span class="chk-num">05</span>
+                  <span>Bottom of grip showing factory size stamp (<code>S</code>, <code>M</code>, or <code>L</code>) and battery compartment cover.</span>
+                </li>
+              </ol>
+              <div class="checklist-links">
+                <a href="/second-hand-air-pistols/" class="chk-link-primary">See Current Pre-Owned Pistols ({preOwnedPistols}) →</a>
+                <a href="/blog/how-to-sell-used-air-gun-india-legal-guide/" class="chk-link-muted">Indian Legal &amp; Packing Guide</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sticky Pre-Selected Pistol Dossier Form -->
+        <div id="submit-pistol" class="spoke-sticky-col">
+          <SellWeaponForm
+            defaultCategory="10m Air Pistol"
+            heading="Sell Your 10m Air Pistol"
+            subheading="Pre-configured for 10m Match Air Pistols. Enter your brand, dual/single cylinder validity, and grip size for a direct valuation on WhatsApp."
+            formId="sellPistolForm"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Dropdown FAQ Section -->
+  <section class="spoke-faq-band">
+    <div class="container">
+      <SellFaqAccordion
+        items={faqItems}
+        heading="Selling a Second-Hand 10m Air Pistol — Key Questions"
+        subtitle="Everything pistol shooters ask about dual-cylinder valuation, walnut grip fit, electronic PCB checks, and legal handover across India."
+      />
+    </div>
+  </section>
+
+  <!-- Clean Light Cross-Nav Closing Bar -->
+  <section class="spoke-closing-band">
+    <div class="container">
+      <div class="spoke-closing-bezel">
+        <div class="spoke-closing-card">
+          <div class="spoke-closing-copy">
+            <h2>Also Selling a 10m Competition Air Rifle?</h2>
+            <p>
+              Upgrading a Walther LG400/LG500, Feinwerkbau 800/900, Steyr Challenge, or Precihole Match PCP? Submit directly through our rifle desk ({preOwnedRifles} active listings).
+            </p>
+          </div>
+          <div class="spoke-closing-actions">
+            <a href="/sell-air-rifle/" class="spoke-btn-solid btn-rifle-solid">
+              <span>Sell Your 10m Air Rifle</span>
+              <span class="btn-orb" aria-hidden="true">→</span>
+            </a>
+            <a href="/sell-your-weapon/" class="spoke-btn-ghost">← Seller Hub</a>
+            <a href="/blog/how-to-sell-used-air-gun-india-legal-guide/" class="spoke-btn-ghost">Legal Guide →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  /* ─── Sleek Sunlit Editorial Split Hero ─────────────────────────────────── */
+  .spoke-light-hero {
+    position: relative;
+    background: linear-gradient(180deg, #F5F7FA 0%, #FFFFFF 75%);
+    padding: 28px 0 56px;
+    border-bottom: 1px solid #E8EDF4;
+    overflow-x: clip;
+  }
+
+  .spoke-grid-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 85% 68% at 50% 18%, #000 10%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse 85% 68% at 50% 18%, #000 10%, transparent 80%);
+  }
+
+  .spoke-hero-inner {
+    position: relative;
+    z-index: 2;
+  }
+
+  .spoke-crumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 0.8rem;
+    color: #64748B;
+    margin-bottom: 22px;
+  }
+
+  .spoke-crumb a {
+    color: #0B0F17;
+    font-weight: 500;
+  }
+
+  .spoke-hero-grid {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .spoke-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .eyebrow-pistol {
+    color: #0F766E;
+  }
+
+  .spoke-h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 3.6vw, 3.05rem);
+    font-weight: 800;
+    color: #0B0F17;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+    margin: 0 0 14px;
+  }
+
+  .spoke-lead {
+    font-size: 0.98rem;
+    line-height: 1.66;
+    color: #475569;
+    margin: 0 0 26px;
+    max-width: 58ch;
+  }
+
+  .spoke-lead strong {
+    color: #0B0F17;
+    font-weight: 600;
+  }
+
+  /* ─── Highlighted Button-in-Button CTAs ─────────────────────────────────── */
+  .spoke-cta-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+
+  .spoke-btn-solid {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 7px 7px 7px 22px;
+    border-radius: 999px;
+    font-family: var(--font-display);
+    font-size: 0.93rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.18s ease;
+  }
+
+  .btn-pistol-solid {
+    background: #0F766E;
+  }
+
+  .btn-pistol-solid:hover {
+    background: #115E59;
+  }
+
+  .btn-rifle-solid {
+    background: #C81E35;
+  }
+
+  .btn-rifle-solid:hover {
+    background: #AD182C;
+  }
+
+  .btn-orb {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+  }
+
+  .spoke-btn-solid:hover .btn-orb {
+    transform: translateX(2px);
+    background: rgba(255, 255, 255, 0.26);
+  }
+
+  .spoke-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 6px 6px 6px 20px;
+    border-radius: 999px;
+    background: #FFFFFF;
+    font-family: var(--font-display);
+    font-size: 0.91rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.18s ease;
+  }
+
+  .btn-rifle-outline {
+    border: 1.5px solid #C81E35;
+    color: #C81E35;
+  }
+
+  .btn-rifle-outline:hover {
+    background: #FEF2F2;
+  }
+
+  .btn-orb-outline {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.92rem;
+    flex-shrink: 0;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .orb-rifle {
+    background: #C81E35;
+    color: #FFFFFF;
+  }
+
+  .spoke-btn-outline:hover .btn-orb-outline {
+    transform: translateX(2px);
+  }
+
+  .spoke-sub-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 0.82rem;
+    color: #94A3B8;
+  }
+
+  .spoke-sub-links a {
+    color: #475569;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: #CBD5E1;
+  }
+
+  .spoke-sub-links a:hover {
+    color: #0B0F17;
+  }
+
+  /* ─── Double-Bezel Hardware Stage ───────────────────────────────────────── */
+  .spoke-stage-bezel {
+    background: #F1F4F8;
+    border: 1px solid #E2E8F0;
+    border-radius: 22px;
+    padding: 6px;
+  }
+
+  .spoke-stage-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 17px;
+    padding: 20px;
+    box-shadow: 0 18px 40px -24px rgba(15, 23, 42, 0.1);
+  }
+
+  .spoke-stage-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .spoke-stage-tag {
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  .tag-pistol {
+    background: #F0FDFA;
+    color: #115E59;
+    border: 1px solid #99F6E4;
+  }
+
+  .spoke-stage-cal {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: #64748B;
+  }
+
+  .spoke-stage-img {
+    height: 196px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 10px;
+    margin-bottom: 14px;
+  }
+
+  .spoke-stage-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .spoke-stage-specs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    padding-top: 14px;
+    border-top: 1px solid #EDF1F6;
+  }
+
+  .spoke-spec {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  .spoke-spec strong {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #0B0F17;
+    line-height: 1.15;
+  }
+
+  .spoke-spec span {
+    font-size: 0.72rem;
+    color: #64748B;
+    line-height: 1.35;
+  }
+
+  /* ─── Workspace Section ─────────────────────────────────────────────────── */
+  .spoke-workspace-band {
+    background: #FFFFFF;
+    padding: 72px 0;
+    border-bottom: 1px solid #E8EDF4;
+  }
+
+  .spoke-workspace-grid {
+    display: grid;
+    grid-template-columns: 1.02fr 0.98fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  .spoke-editorial-col {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .spoke-sticky-col {
+    position: sticky;
+    top: 90px;
+  }
+
+  .val-bezel {
+    background: #F4F6F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    padding: 6px;
+  }
+
+  .val-card,
+  .checklist-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 15px;
+    padding: 26px;
+  }
+
+  .val-card-head {
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #EDF1F6;
+  }
+
+  .val-card-head h2 {
+    font-family: var(--font-display);
+    font-size: 1.32rem;
+    font-weight: 700;
+    color: #0B0F17;
+    letter-spacing: -0.025em;
+    margin: 0 0 6px;
+  }
+
+  .val-card-head p {
+    font-size: 0.87rem;
+    color: #64748B;
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  .val-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .val-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #EDF1F6;
+  }
+
+  .val-row:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .val-tier {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #0B0F17;
+    background: #F1F5F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 4px 8px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .val-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .val-copy strong {
+    font-family: var(--font-display);
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #0B0F17;
+  }
+
+  .val-copy span {
+    font-size: 0.84rem;
+    color: #475569;
+    line-height: 1.58;
+  }
+
+  .checklist-head {
+    margin-bottom: 16px;
+  }
+
+  .checklist-head h3 {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0B0F17;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+
+  .checklist-ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .checklist-ol li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.86rem;
+    color: #334155;
+    line-height: 1.55;
+    padding: 10px 12px;
+    background: #FAFBFD;
+    border: 1px solid #EDF1F6;
+    border-radius: 10px;
+  }
+
+  .chk-num {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: #64748B;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    padding: 2px 7px;
+    flex-shrink: 0;
+  }
+
+  .checklist-ol code {
+    font-family: var(--font-mono);
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 5px;
+    padding: 1px 6px;
+    font-size: 0.76rem;
+    color: #0B0F17;
+  }
+
+  .checklist-links {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #EDF1F6;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 0.84rem;
+  }
+
+  .chk-link-primary {
+    color: #0B0F17;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .chk-link-muted {
+    color: #64748B;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  /* ─── FAQ Band ──────────────────────────────────────────────────────────── */
+  .spoke-faq-band {
+    background: #F8FAFC;
+    padding: 72px 0;
+    border-bottom: 1px solid #E8EDF4;
+  }
+
+  /* ─── Clean Light Closing Band ──────────────────────────────────────────── */
+  .spoke-closing-band {
+    background: #FFFFFF;
+    padding: 56px 0 80px;
+  }
+
+  .spoke-closing-bezel {
+    background: #F4F6F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 22px;
+    padding: 6px;
+  }
+
+  .spoke-closing-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 17px;
+    padding: 32px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .spoke-closing-copy {
+    max-width: 560px;
+  }
+
+  .spoke-closing-copy h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.35rem, 2.4vw, 1.78rem);
+    font-weight: 700;
+    color: #0B0F17;
+    letter-spacing: -0.025em;
+    margin: 0 0 8px;
+  }
+
+  .spoke-closing-copy p {
+    font-size: 0.91rem;
+    line-height: 1.6;
+    color: #64748B;
+    margin: 0;
+  }
+
+  .spoke-closing-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .spoke-btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 18px;
+    border-radius: 999px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: #0B0F17;
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    text-decoration: none;
+    transition: background-color 0.18s ease, border-color 0.18s ease;
+  }
+
+  .spoke-btn-ghost:hover {
+    background: #F8FAFC;
+    border-color: #94A3B8;
+  }
+
+  @media (max-width: 980px) {
+    .spoke-hero-grid,
+    .spoke-workspace-grid {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    .spoke-sticky-col {
+      position: static;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .spoke-light-hero {
+      padding: 20px 0 40px;
+    }
+    .spoke-workspace-band,
+    .spoke-faq-band {
+      padding: 52px 0;
+    }
+    .spoke-cta-row {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .spoke-btn-solid,
+    .spoke-btn-outline {
+      width: 100%;
+    }
+    .spoke-stage-img {
+      height: 148px;
+    }
+    .val-card,
+    .checklist-card {
+      padding: 18px;
+    }
+    .spoke-closing-card {
+      padding: 24px 20px;
+    }
+    .spoke-closing-actions {
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .spoke-btn-ghost {
+      width: 100%;
+    }
+  }
+</style>

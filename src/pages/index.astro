@@ -336,26 +336,110 @@ const totalAccessoriesCount = PRODUCTS.filter(p => p.category === 'accessories')
     </div>
   </section>
 
-  <!-- Equipment Consignment Callout -->
-  <section style="background: var(--color-canvas-subtle);">
+  <!-- Sell Your Weapon Section (Sleek Light Swiss Double-Bezel Showcase) -->
+  <section id="sell-your-weapon" class="sell-home-section">
     <div class="container">
-      <div class="consign-callout reveal-on-scroll" style="background: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: 48px 36px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px; box-shadow: var(--shadow-sm);">
-        <div style="max-width: 640px;">
-          <h2 style="font-size: 1.6rem; margin-bottom: 8px;">Have Match Equipment to Consign?</h2>
-          <p style="color: var(--color-text-body); font-size: 0.95rem; line-height: 1.6;">
-            If you are upgrading your rifle or pistol and want your precision weapon to pass to an aspiring junior shooter with verified condition and honest pricing, consign with ArmsXchange.
-          </p>
+      <div class="sell-home-bezel reveal-on-scroll">
+        <div class="sell-home-card">
+          <!-- Top Header + Full Hub CTA -->
+          <div class="sell-home-top">
+            <div class="sell-home-intro">
+              <div class="sell-home-kicker">SELL WITH ARMSXCHANGE &middot; VERIFIED INDIAN SHOOTER NETWORK</div>
+              <h2 class="sell-home-h2">
+                Sell Your Air Gun, 10m Air Rifle or Match Air Pistol
+              </h2>
+              <p class="sell-home-lead">
+                Upgrading your Walther, Feinwerkbau, Morini, Steyr, Pardini, or Precihole .177 competition weapon? Receive a free valuation from Coach Pranatpal Singh, connect with verified national &amp; academy buyers across India, and transfer cleanly under Indian Arms Rules 2016.
+              </p>
+            </div>
+
+            <div class="sell-home-hub-cta">
+              <a href="/sell-your-weapon/" class="sell-home-hub-btn">
+                <span>Open Full Seller Hub</span>
+                <span class="sell-hub-orb" aria-hidden="true">→</span>
+              </a>
+              <span class="sell-home-fee-note">₹0 upfront listing fee &middot; Direct WhatsApp valuation</span>
+            </div>
+          </div>
+
+          <!-- Highlighted 10m Air Rifle & 10m Air Pistol Portals -->
+          <div class="sell-home-portals">
+            <!-- 10m Air Rifle Portal -->
+            <a href="/sell-air-rifle/" class="sell-home-portal sh-portal-rifle">
+              <div class="sh-portal-top">
+                <span class="sh-tag sh-tag-rifle">10M AIR RIFLE</span>
+                <span class="sh-count">{preOwnedRiflesCount} Active Rifles</span>
+              </div>
+              <div class="sh-portal-thumb" aria-hidden="true">
+                <img
+                  src="/images/products/rifles/walther-lg500-itec-anatomic-e-electronic-trigger.webp"
+                  alt=""
+                  width="360"
+                  height="160"
+                  loading="lazy"
+                />
+              </div>
+              <div class="sh-portal-foot">
+                <h3 class="sh-portal-title">Sell Your 10m Air Rifle</h3>
+                <p class="sh-portal-brands">Walther LG400/LG500 &middot; Feinwerkbau 800/900 &middot; Steyr Challenge &middot; Precihole</p>
+                <span class="sh-portal-btn sh-btn-rifle">
+                  <span>Sell Your 10m Air Rifle</span>
+                  <span class="sh-btn-orb" aria-hidden="true">→</span>
+                </span>
+              </div>
+            </a>
+
+            <!-- 10m Air Pistol Portal -->
+            <a href="/sell-air-pistol/" class="sell-home-portal sh-portal-pistol">
+              <div class="sh-portal-top">
+                <span class="sh-tag sh-tag-pistol">10M AIR PISTOL</span>
+                <span class="sh-count">{preOwnedPistolsCount} Active Pistols</span>
+              </div>
+              <div class="sh-portal-thumb" aria-hidden="true">
+                <img
+                  src="/images/products/pistols/morini-cm-162ei-electronic-10m-air-pistol.webp"
+                  alt=""
+                  width="360"
+                  height="160"
+                  loading="lazy"
+                />
+              </div>
+              <div class="sh-portal-foot">
+                <h3 class="sh-portal-title">Sell Your 10m Air Pistol</h3>
+                <p class="sh-portal-brands">Morini CM 162/200 EI &middot; Steyr EVO 10/LP10 &middot; Walther LP500 &middot; Pardini K12</p>
+                <span class="sh-portal-btn sh-btn-pistol">
+                  <span>Sell Your 10m Air Pistol</span>
+                  <span class="sh-btn-orb" aria-hidden="true">→</span>
+                </span>
+              </div>
+            </a>
+          </div>
+
+          <!-- 3-Step Hairline Ledger -->
+          <div class="sell-home-steps">
+            <div class="sell-home-step">
+              <span class="sell-step-idx">01</span>
+              <div>
+                <strong>2-Min WhatsApp Dossier</strong>
+                <p>Share model, year, cylinder expiry &amp; 4 clear photos — zero upfront listing fee.</p>
+              </div>
+            </div>
+            <div class="sell-home-step">
+              <span class="sell-step-idx">02</span>
+              <div>
+                <strong>Valuation &amp; Cylinder Audit</strong>
+                <p>Fair market quote and ISSF 10-year cylinder verification agreed transparently upfront.</p>
+              </div>
+            </div>
+            <div class="sell-home-step">
+              <span class="sell-step-idx">03</span>
+              <div>
+                <strong>Verified Buyer &amp; Safe Transfer</strong>
+                <p>Direct match with active Indian shooters &amp; academies under .177 (&lt; 20J) compliance.</p>
+              </div>
+            </div>
+          </div>
         </div>
-        <a 
-          href={`https://wa.me/${CONTACT_INFO.phoneRaw}?text=${encodeURIComponent('Hi Pranatpal, I have match equipment that I would like to get inspected and listed on ArmsXchange.')}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-primary"
-          style="padding: 14px 24px; font-size: 0.92rem;"
-        >
-          <span>Consign Equipment with Us</span>
-          <span class="btn-trailing-icon">→</span>
-        </a>
       </div>
     </div>
   </section>
@@ -530,6 +614,369 @@ const totalAccessoriesCount = PRODUCTS.filter(p => p.category === 'accessories')
       justify-content: center;
       padding: 6px 12px !important;
       font-size: 0.78rem !important;
+    }
+  }
+
+  /* Sleek Light Swiss Double-Bezel Sell Your Weapon Homepage Section */
+  .sell-home-section {
+    background: #F8FAFC;
+    padding: 72px 0;
+    border-top: 1px solid #E8EDF4;
+  }
+
+  .sell-home-bezel {
+    background: #EFF2F6;
+    border: 1px solid #E2E8F0;
+    border-radius: 24px;
+    padding: 6px;
+  }
+
+  .sell-home-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 19px;
+    padding: 40px 40px 36px;
+    box-shadow: 0 24px 54px -32px rgba(15, 23, 42, 0.1);
+  }
+
+  .sell-home-top {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 28px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+  }
+
+  .sell-home-intro {
+    max-width: 660px;
+  }
+
+  .sell-home-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    font-weight: 600;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: #0F766E;
+    margin-bottom: 10px;
+  }
+
+  .sell-home-h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.68rem, 2.9vw, 2.3rem);
+    font-weight: 800;
+    color: #0B0F17;
+    letter-spacing: -0.03em;
+    line-height: 1.14;
+    margin: 0 0 12px;
+  }
+
+  .sell-home-lead {
+    color: #475569;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  .sell-home-hub-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    max-width: 100%;
+  }
+
+  .sell-home-hub-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 7px 7px 7px 20px;
+    background: #0B0F17;
+    color: #FFFFFF;
+    border-radius: 999px;
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.18s ease;
+  }
+
+  .sell-home-hub-btn:hover {
+    background: #1E293B;
+  }
+
+  .sell-hub-orb {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .sell-home-hub-btn:hover .sell-hub-orb {
+    transform: translateX(2px);
+  }
+
+  .sell-home-fee-note {
+    font-size: 0.76rem;
+    color: #64748B;
+    line-height: 1.45;
+    white-space: normal;
+  }
+
+  /* Highlighted Rifle & Pistol Gallery Cards */
+  .sell-home-portals {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 26px;
+  }
+
+  .sell-home-portal {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 20px 22px 22px;
+    border-radius: 16px;
+    background: #FAFBFD;
+    border: 1px solid #E2E8F0;
+    text-decoration: none;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.22s ease;
+  }
+
+  .sell-home-portal:hover {
+    transform: translateY(-3px);
+    background: #FFFFFF;
+    box-shadow: 0 18px 38px -22px rgba(15, 23, 42, 0.14);
+  }
+
+  .sh-portal-rifle:hover {
+    border-color: rgba(200, 30, 53, 0.38);
+  }
+
+  .sh-portal-pistol:hover {
+    border-color: rgba(15, 118, 110, 0.38);
+  }
+
+  .sh-portal-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .sh-tag {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  .sh-tag-rifle {
+    background: #FEF2F2;
+    color: #991B1B;
+    border: 1px solid #FECACA;
+  }
+
+  .sh-tag-pistol {
+    background: #F0FDFA;
+    color: #115E59;
+    border: 1px solid #99F6E4;
+  }
+
+  .sh-count {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: #64748B;
+  }
+
+  .sh-portal-thumb {
+    background: #FFFFFF;
+    border: 1px solid #EDF1F6;
+    border-radius: 12px;
+    padding: 12px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .sh-portal-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .sell-home-portal:hover .sh-portal-thumb img {
+    transform: scale(1.04);
+  }
+
+  .sh-portal-foot {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .sh-portal-title {
+    font-family: var(--font-display);
+    font-size: 1.28rem;
+    font-weight: 700;
+    color: #0B0F17;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .sh-portal-brands {
+    font-size: 0.81rem;
+    color: #64748B;
+    line-height: 1.48;
+    margin: 0 0 8px;
+  }
+
+  .sh-portal-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 7px 7px 7px 20px;
+    border-radius: 999px;
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    letter-spacing: -0.01em;
+    transition: background-color 0.22s ease;
+  }
+
+  .sh-btn-rifle {
+    background: #C81E35;
+  }
+
+  .sh-portal-rifle:hover .sh-btn-rifle {
+    background: #AD182C;
+  }
+
+  .sh-btn-pistol {
+    background: #0F766E;
+  }
+
+  .sh-portal-pistol:hover .sh-btn-pistol {
+    background: #115E59;
+  }
+
+  .sh-btn-orb {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.92rem;
+    flex-shrink: 0;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+  }
+
+  .sell-home-portal:hover .sh-btn-orb {
+    transform: translateX(3px);
+    background: rgba(255, 255, 255, 0.26);
+  }
+
+  /* Bottom 3-Step Hairline Ledger */
+  .sell-home-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding-top: 24px;
+    border-top: 1px solid #EDF1F6;
+  }
+
+  .sell-home-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .sell-step-idx {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #0B0F17;
+    background: #F1F5F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 4px 8px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .sell-home-step strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #0B0F17;
+    margin-bottom: 4px;
+  }
+
+  .sell-home-step p {
+    font-size: 0.81rem;
+    color: #64748B;
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  @media (max-width: 1020px) {
+    .sell-home-hub-cta {
+      align-items: flex-start;
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .sell-home-steps {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .sell-home-portals {
+      grid-template-columns: 1fr;
+    }
+    .sell-home-section {
+      padding: 48px 0;
+    }
+    .sell-home-bezel {
+      border-radius: 18px;
+      padding: 5px;
+    }
+    .sell-home-card {
+      border-radius: 14px;
+      padding: 24px 18px;
+    }
+    .sell-home-portal {
+      padding: 16px;
+    }
+    .sh-portal-thumb {
+      height: 128px;
+    }
+    .sell-home-hub-btn {
+      width: 100%;
     }
   }
 </style>

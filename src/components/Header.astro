@@ -182,22 +182,22 @@ const isActive = (path: string) => {
             </div>
           </li>
 
-          <!-- 3. Accessories Dropdown -->
+          <!-- 3. Gear & Pellets Dropdown -->
           <li class="nav-item-dropdown">
             <a 
               href="/accessories/" 
-              class={`site-nav-link ${currentPath.includes('accessories') || currentPath.includes('/shooting-boots') ? 'active' : ''}`}
+              class={`site-nav-link ${currentPath.includes('accessories') || currentPath.includes('/shooting-boots') || isActive('/pellets') ? 'active' : ''}`}
               aria-haspopup="true"
               aria-expanded="false"
             >
-              <span>Accessories</span>
+              <span>Gear &amp; Pellets</span>
               <svg class="nav-chevron" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="m6 9 6 6 6-6"/>
               </svg>
             </a>
 
             <div class="nav-dropdown-menu dropdown-menu-wide" role="menu">
-              <div class="dropdown-header-tag">PRECISION GEAR & APPAREL</div>
+              <div class="dropdown-header-tag">PRECISION GEAR, APPAREL &amp; PELLETS</div>
               <div class="dropdown-links-list">
                 <a href="/shooting-boots/" class="dropdown-item-card" role="menuitem">
                   <div class="dropdown-item-icon">
@@ -210,7 +210,7 @@ const isActive = (path: string) => {
                       <span class="dropdown-item-title">Shooting Boots</span>
                       <span class="dropdown-item-pill">{bootsCount} Items</span>
                     </div>
-                    <p class="dropdown-item-desc">ISSF stability match footwear: Sauer, AHG & Corami</p>
+                    <p class="dropdown-item-desc">ISSF stability match footwear: Sauer, AHG &amp; Corami</p>
                   </div>
                 </a>
 
@@ -227,10 +227,10 @@ const isActive = (path: string) => {
                   </div>
                   <div class="dropdown-item-text">
                     <div class="dropdown-item-title-row">
-                      <span class="dropdown-item-title">Match Sights & Scopes</span>
+                      <span class="dropdown-item-title">Match Sights &amp; Scopes</span>
                       <span class="dropdown-item-pill">{sightsCount} Sights</span>
                     </div>
-                    <p class="dropdown-item-desc">Precision MEC Spy diopters, variable irises & optics</p>
+                    <p class="dropdown-item-desc">Precision MEC Spy diopters, variable irises &amp; optics</p>
                   </div>
                 </a>
 
@@ -244,53 +244,184 @@ const isActive = (path: string) => {
                   </div>
                   <div class="dropdown-item-text">
                     <div class="dropdown-item-title-row">
-                      <span class="dropdown-item-title">Stock Hardware & Buttplates</span>
+                      <span class="dropdown-item-title">Stock Hardware &amp; Buttplates</span>
                       <span class="dropdown-item-pill">{hardwareCount} Parts</span>
                     </div>
-                    <p class="dropdown-item-desc">MEC Contact 4 buttplates, cheekpieces & balance weights</p>
+                    <p class="dropdown-item-desc">MEC Contact 4 buttplates, cheekpieces &amp; balance weights</p>
+                  </div>
+                </a>
+
+                <a href="/pellets/" class="dropdown-item-card" role="menuitem">
+                  <div class="dropdown-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="12" r="4"></circle>
+                      <circle cx="16" cy="9" r="3"></circle>
+                      <circle cx="16" cy="16" r="2.5"></circle>
+                    </svg>
+                  </div>
+                  <div class="dropdown-item-text">
+                    <div class="dropdown-item-title-row">
+                      <span class="dropdown-item-title">Competition Match Pellets</span>
+                      <span class="dropdown-item-pill">{pelletsCount} Packs</span>
+                    </div>
+                    <p class="dropdown-item-desc">RWS R10 Match &amp; precision 4.49 / 4.50mm target pellets</p>
                   </div>
                 </a>
               </div>
 
               <div class="dropdown-footer">
                 <a href="/accessories/" class="dropdown-footer-link">
-                  <span>Explore All Match Accessories ({accTotal})</span>
+                  <span>Explore All Accessories &amp; Gear ({accTotal + pelletsCount})</span>
                   <span class="dropdown-footer-arrow">→</span>
                 </a>
               </div>
             </div>
           </li>
-          <li>
-            <a 
-              href="/pellets/" 
-              class={`site-nav-link ${isActive('/pellets') ? 'active' : ''}`}
+
+          <!-- 4. Sell Weapon Dropdown -->
+          <li class="nav-item-dropdown">
+            <a
+              href="/sell-your-weapon/"
+              class={`site-nav-link nav-link-sell ${currentPath.includes('sell-your-weapon') || currentPath.includes('sell-air-rifle') || currentPath.includes('sell-air-pistol') ? 'active' : ''}`}
+              aria-haspopup="true"
+              aria-expanded="false"
             >
-              Pellets
+              <span>Sell Weapon</span>
+              <svg class="nav-chevron" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
             </a>
+
+            <div class="nav-dropdown-menu" role="menu">
+              <div class="dropdown-header-tag">SELL YOUR .177 MATCH EQUIPMENT</div>
+              <div class="dropdown-links-list">
+                <a href="/sell-your-weapon/" class="dropdown-item-card" role="menuitem">
+                  <div class="dropdown-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                  </div>
+                  <div class="dropdown-item-text">
+                    <div class="dropdown-item-title-row">
+                      <span class="dropdown-item-title">Sell Your Air Gun / Weapon</span>
+                      <span class="dropdown-item-pill">Free Quote</span>
+                    </div>
+                    <p class="dropdown-item-desc">Valuation, consignment &amp; upgrade desk for Indian shooters</p>
+                  </div>
+                </a>
+
+                <a href="/sell-air-rifle/" class="dropdown-item-card" role="menuitem">
+                  <div class="dropdown-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="3" y1="12" x2="21" y2="12"></line>
+                      <line x1="16" y1="8" x2="21" y2="12"></line>
+                      <line x1="16" y1="16" x2="21" y2="12"></line>
+                      <circle cx="9" cy="12" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div class="dropdown-item-text">
+                    <div class="dropdown-item-title-row">
+                      <span class="dropdown-item-title">Sell 10m Air Rifle</span>
+                    </div>
+                    <p class="dropdown-item-desc">Walther LG400/500, FWB 800/900, Steyr &amp; Precihole PCP</p>
+                  </div>
+                </a>
+
+                <a href="/sell-air-pistol/" class="dropdown-item-card" role="menuitem">
+                  <div class="dropdown-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="5" y="8" width="14" height="5" rx="1"></rect>
+                      <path d="M12 13v6a2 2 0 0 1-2 2H8"></path>
+                      <circle cx="16" cy="10" r="1"></circle>
+                    </svg>
+                  </div>
+                  <div class="dropdown-item-text">
+                    <div class="dropdown-item-title-row">
+                      <span class="dropdown-item-title">Sell 10m Air Pistol</span>
+                    </div>
+                    <p class="dropdown-item-desc">Morini 162/200, Steyr EVO 10, LP500 &amp; Pardini K12</p>
+                  </div>
+                </a>
+              </div>
+
+              <div class="dropdown-footer">
+                <a href="/blog/how-to-sell-used-air-gun-india-legal-guide/" class="dropdown-footer-link">
+                  <span>Legal Rules &amp; Packing Guide (India)</span>
+                  <span class="dropdown-footer-arrow">→</span>
+                </a>
+              </div>
+            </div>
           </li>
-          <li>
-            <a 
-              href="/how-it-works/" 
-              class={`site-nav-link ${isActive('/how-it-works') ? 'active' : ''}`}
+
+          <!-- 5. About Dropdown (How It Works, Founder, Contact) -->
+          <li class="nav-item-dropdown">
+            <a
+              href="/about-armsxchange/"
+              class={`site-nav-link ${isActive('/about-armsxchange') || isActive('/how-it-works') || isActive('/contact') || isActive('/blog') ? 'active' : ''}`}
+              aria-haspopup="true"
+              aria-expanded="false"
             >
-              How It Works
+              <span>About</span>
+              <svg class="nav-chevron" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
             </a>
-          </li>
-          <li>
-            <a 
-              href="/about-armsxchange/" 
-              class={`site-nav-link ${isActive('/about-armsxchange') ? 'active' : ''}`}
-            >
-              Founder
-            </a>
-          </li>
-          <li>
-            <a 
-              href="/contact/" 
-              class={`site-nav-link ${isActive('/contact') ? 'active' : ''}`}
-            >
-              Contact
-            </a>
+
+            <div class="nav-dropdown-menu dropdown-menu-right" role="menu">
+              <div class="dropdown-header-tag">TRUST, FOUNDER &amp; SUPPORT</div>
+              <div class="dropdown-links-list">
+                <a href="/how-it-works/" class="dropdown-item-card" role="menuitem">
+                  <div class="dropdown-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 11l3 3L22 4"></path>
+                      <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                    </svg>
+                  </div>
+                  <div class="dropdown-item-text">
+                    <div class="dropdown-item-title-row">
+                      <span class="dropdown-item-title">How It Works</span>
+                    </div>
+                    <p class="dropdown-item-desc">Inspection checks, 10-year cylinder verification &amp; compliant handover</p>
+                  </div>
+                </a>
+
+                <a href="/about-armsxchange/" class="dropdown-item-card" role="menuitem">
+                  <div class="dropdown-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                  </div>
+                  <div class="dropdown-item-text">
+                    <div class="dropdown-item-title-row">
+                      <span class="dropdown-item-title">Founder &amp; Story</span>
+                    </div>
+                    <p class="dropdown-item-desc">Meet national shooter Pranatpal Singh &amp; the ArmsXchange team</p>
+                  </div>
+                </a>
+
+                <a href="/contact/" class="dropdown-item-card" role="menuitem">
+                  <div class="dropdown-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                  </div>
+                  <div class="dropdown-item-text">
+                    <div class="dropdown-item-title-row">
+                      <span class="dropdown-item-title">Contact Desk</span>
+                    </div>
+                    <p class="dropdown-item-desc">Direct consultation hours, phone support &amp; academy enquiries</p>
+                  </div>
+                </a>
+              </div>
+
+              <div class="dropdown-footer">
+                <a href="/blog/" class="dropdown-footer-link">
+                  <span>Shooting Guides &amp; Legal Blog</span>
+                  <span class="dropdown-footer-arrow">→</span>
+                </a>
+              </div>
+            </div>
           </li>
         </ul>
       </nav>
@@ -325,10 +456,7 @@ const isActive = (path: string) => {
             <WhatsAppIcon size={16} />
             <span class="nav-wa-status-dot"></span>
           </span>
-          <span class="nav-cta-text">
-            <span class="nav-cta-text-full">Enquire on WhatsApp</span>
-            <span class="nav-cta-text-short">WhatsApp</span>
-          </span>
+          <span class="nav-cta-text">WhatsApp</span>
         </a>
       </div>
     </div>
@@ -434,8 +562,24 @@ const isActive = (path: string) => {
 
       <!-- Section 2: Verification & Services -->
       <div class="drawer-group">
-        <div class="drawer-group-title">ATHLETE SERVICES & INFO</div>
+        <div class="drawer-group-title">SELL &amp; ATHLETE SERVICES</div>
         <ul class="drawer-links">
+          <li>
+            <a href="/sell-your-weapon/" class="drawer-link drawer-link-sell">
+              <span>Sell Your Weapon (Air Gun)</span>
+              <span class="drawer-arrow" aria-hidden="true">→</span>
+            </a>
+            <div class="drawer-sublinks">
+              <a href="/sell-air-rifle/" class="drawer-sublink">
+                <span class="drawer-sublink-bullet"></span>
+                <span>Sell 10m Air Rifle</span>
+              </a>
+              <a href="/sell-air-pistol/" class="drawer-sublink">
+                <span class="drawer-sublink-bullet"></span>
+                <span>Sell 10m Air Pistol</span>
+              </a>
+            </div>
+          </li>
           <li>
             <a href="/how-it-works/" class="drawer-link">
               <span>How ArmsXchange Works</span>
@@ -576,7 +720,7 @@ const isActive = (path: string) => {
   .site-nav-links {
     display: flex;
     align-items: center;
-    gap: 4px;
+    gap: 8px;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -587,10 +731,10 @@ const isActive = (path: string) => {
     align-items: center;
     gap: 6px;
     font-family: var(--font-sans);
-    font-size: 0.86rem;
+    font-size: 0.87rem;
     font-weight: 500;
     color: #475569;
-    padding: 7px 11px;
+    padding: 7px 12px;
     border-radius: 8px;
     text-decoration: none;
     white-space: nowrap;
@@ -670,6 +814,19 @@ const isActive = (path: string) => {
     color: #0B0F17;
   }
 
+  .site-nav-link.nav-link-sell {
+    color: #0B0F17;
+    font-weight: 600;
+  }
+
+  .drawer-link-sell {
+    color: #0B0F17 !important;
+    font-weight: 700 !important;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+  }
+
   /* Desktop Dropdown Architecture */
   .nav-item-dropdown {
     position: relative;
@@ -727,6 +884,11 @@ const isActive = (path: string) => {
 
   .dropdown-menu-wide {
     width: 340px;
+  }
+
+  .dropdown-menu-right {
+    left: auto;
+    right: 0;
   }
 
   .dropdown-header-tag {
@@ -1543,34 +1705,28 @@ const isActive = (path: string) => {
   }
 
   /* Responsive Calibration */
-  /* Laptop & Mid-screen View (921px - 1180px) */
-  @media (max-width: 1180px) and (min-width: 921px) {
+  /* Compact Laptop View (981px - 1140px) */
+  @media (max-width: 1140px) and (min-width: 981px) {
     .site-nav-links {
-      gap: 2px;
+      gap: 4px;
     }
     .site-nav-link {
-      padding: 6px 8px;
-      font-size: 0.80rem;
+      padding: 6px 9px;
+      font-size: 0.82rem;
       gap: 4px;
     }
     .nav-verified-badge {
-      font-size: 0.58rem;
-      padding: 1px 3px;
-    }
-    .nav-cta-text-full {
-      display: none;
-    }
-    .nav-cta-text-short {
-      display: inline;
+      font-size: 0.6rem;
+      padding: 1px 4px;
     }
     .nav-cta-whatsapp {
-      padding: 7px 11px;
-      font-size: 0.76rem;
+      padding: 8px 14px;
+      font-size: 0.8rem;
     }
   }
 
-  /* Mobile & Tablet View (<= 920px) */
-  @media (max-width: 920px) {
+  /* Mobile & Tablet View (<= 980px) */
+  @media (max-width: 980px) {
     .site-header-inner {
       display: grid;
       grid-template-columns: 38px 1fr 38px;

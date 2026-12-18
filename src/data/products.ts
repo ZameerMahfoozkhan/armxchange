@@ -29,6 +29,54 @@ export interface Product {
 // Ordered newest-added first for pre-owned inventory so latest uploads appear at the top.
 export const PRODUCTS: Product[] = [
   {
+    id: "feinwerkbau-900-alu-june-2026-01",
+    slug: "june-2026-feinwerkbau-900-alu-match-air-rifle-ice-blue-complete-kit",
+    title: "June 2026 Feinwerkbau 900 Alu Match Air Rifle (Ice-Blue / Silver Chassis — Complete Boxed Kit)",
+    brand: "Feinwerkbau",
+    category: "second-hand-weapons",
+    categoryLabel: "Second-Hand Weapons",
+    subcategory: "air-rifles",
+    subcategoryLabel: "Pre-Owned 10m Air Rifles",
+    isPreOwned: true,
+    conditionGrade: "Mint / June 2026 Model (Valid to 06/2036)",
+    priceDisplay: "Enquire on WhatsApp",
+    priceValue: 0,
+    taxNote: "Pre-owned equipment transfer — enquire for pricing & verified documentation",
+    images: [
+      "/images/products/rifles/feinwerkbau-900-alu-june-2026-1.webp",
+      "/images/products/rifles/feinwerkbau-900-alu-june-2026-2.webp"
+    ],
+    shortDescription: "Verified June 2026 Feinwerkbau 900 Alu 10m match air rifle (Made in Germany) in Ice-Blue/Silver anodized finish. Complete boxed kit with skeletonized sight risers, FWB match diopter & front tunnel, FWB hex multi-tool, factory accessory box, weights, sealed spares & hard case.",
+    fullDescription: "A virtually brand-new current-cycle German Olympic flagship: authentic June 2026 Feinwerkbau 900 Alu 10m match air rifle manufactured in Oberndorf, Germany (breech marked 'LG Mod. 900 — Cal. 4.5/.177 F'). Finished in Feinwerkbau's striking Ice-Blue / Slate-Silver anodized aluminium stock paired with a matte silver receiver housing, integrated maintenance-free recoil absorber, precision two-stage mechanical match trigger, and polished stainless-steel match barrel tube. Fitted with matching skeletonized sight elevation risers, twin-post black and silver adjustable forend palm rest, contoured black anatomical grip, multi-axis Feinwerkbau match buttplate, and precision adjustable cheekpiece. Supplied as a complete turnkey package inside the original black molded egg-foam hard rifle case with Feinwerkbau match rear diopter sight, front sight tunnel, Feinwerkbau folding hex multi-tool, factory black accessory case containing stainless balance weights, fill adapter, sealed factory spare-parts packets, and protective barrel foam sleeve. Compliant under Indian Arms Rules 2016 (0.177 / 4.5 mm calibre, < 7.5 Joules match energy — no arms licence required).",
+    specifications: {
+      "Model": "Feinwerkbau 900 Alu (LG Mod. 900 — Mechanical)",
+      "Manufacture Period": "June 2026 (Made in Germany — Cal. 4.5/.177 F)",
+      "Finish": "Ice-Blue / Slate-Silver Anodized Aluminium Chassis & Silver Receiver",
+      "Cylinder Validity": "June 2026 Cycle — ISSF 10-Year Validity to June 2036 (Inspected)",
+      "Calibre": "4.5 mm (.177) — ISSF 10m Competition Standard",
+      "Trigger & Absorber": "FWB 900 Precision Match Trigger & Integrated Maintenance-Free Absorber",
+      "Sighting System": "Feinwerkbau Match Diopter Rear Sight, Front Tunnel & Skeletonized Risers",
+      "Included Kit": "FWB Folding Hex Multi-Tool, Factory Accessory Box, Weights, Sealed Spares & Hard Case",
+      "Velocity / Energy": "Match Spec (< 7.5 Joules, Category III(f) Arms Rules 2016 Compliant)"
+    },
+    conditionDisclosure: [
+      "Verified German Feinwerkbau 900 Alu manufacture ('LG Mod. 900 — Cal. 4.5/.177 F') in mint June 2026 condition.",
+      "Ice-Blue/Slate-Silver anodized frame, polished barrel tube, trigger assembly, and receiver clean with negligible handling wear.",
+      "Includes matching skeletonized sight elevation risers, FWB match rear diopter, front sight tunnel, and original Feinwerkbau folding hex multi-tool.",
+      "Delivered in original black egg-foam hard flight case with black factory accessory box, stainless weights, adapter, and sealed factory spares."
+    ],
+    includedItems: [
+      "June 2026 Feinwerkbau 900 Alu 10m Match Air Rifle (Ice-Blue / Silver)",
+      "Feinwerkbau Match Diopter Rear Sight, Front Sight Tunnel & Skeletonized Elevation Risers",
+      "Original Feinwerkbau Folding Hex Key Multi-Tool",
+      "Factory Black Accessory Box with Balance Weights, Fill Adapter & Sealed Spares",
+      "Original Black Molded Egg-Foam Protective Rifle Hard Case"
+    ],
+    badge: "June 2026 / Complete Kit",
+    inStock: true,
+    featured: true
+  },
+  {
     id: "morini-cm-162ei-titanium-2022-sn2017225",
     slug: "2022-morini-cm-162ei-titanium-electronic-air-pistol-size-m-sn2017225",
     title: "2022 Morini CM 162 EI Titanium Edition Electronic 10m Match Air Pistol (Size M Grip / Dual 2033 Digital Cylinders — SN 2017225)",

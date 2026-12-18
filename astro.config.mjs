@@ -11,7 +11,10 @@ export default defineConfig({
     '/second-hand-pistols/': '/second-hand-air-pistols/',
     '/rifles/': '/10m-air-rifles/',
     '/pistols/': '/10m-air-pistols/',
-    '/boots/': '/shooting-boots/'
+    '/boots/': '/shooting-boots/',
+    '/sell/': '/sell-your-weapon/',
+    '/sell-air-gun/': '/sell-your-weapon/',
+    '/sell-used-air-gun/': '/sell-your-weapon/'
   },
   build: {
     format: 'directory'

@@ -1,0 +1,1243 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SellWeaponForm from '../components/SellWeaponForm.astro';
+import SellFaqAccordion from '../components/SellFaqAccordion.astro';
+import WhatsAppIcon from '../components/WhatsAppIcon.astro';
+import { PRODUCTS, CONTACT_INFO } from '../data/products';
+
+const preOwnedTotal = PRODUCTS.filter(p => p.isPreOwned).length;
+const preOwnedRifles = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-rifles').length;
+const preOwnedPistols = PRODUCTS.filter(p => p.isPreOwned && p.subcategory === 'air-pistols').length;
+
+const faqItems = [
+  {
+    question: "Is it legal to sell a used air gun online in India?",
+    answer: "Yes, selling a pre-owned 0.177 calibre (4.5 mm) air rifle or air pistol generating under 20 Joules of muzzle energy is legal in India under Schedule I, Category III(f) of the Indian Arms Rules 2016 without requiring a firearm licence. ArmsXchange verifies seller and buyer government ID / shooter credentials before every transfer and strictly refuses .22 calibre air guns or cartridge firearms."
+  },
+  {
+    question: "Which air guns and weapons can I sell on ArmsXchange?",
+    answer: "ArmsXchange specializes in competition 10m PCP air rifles, match air pistols, precision sights, buttplates, and ISSF shooting boots — including Walther, Feinwerkbau, Morini, Steyr, Pardini, Anschütz, and competition Precihole PCP (.177) models. We do not list uncertified recreational springer air guns, CO2 replicas, .22 calibre air guns, or licensed firearms."
+  },
+  {
+    question: "Why shouldn't I sell my air gun on OLX or open WhatsApp groups?",
+    answer: "General classified sites like OLX and Facebook Marketplace prohibit weapon-related ads and routinely take down air rifle and air pistol listings, while open WhatsApp groups expose sellers to lowball offers, unverified buyers, and payment disputes. ArmsXchange connects you directly with verified competitive athletes, parents, and coaches who understand the true value of German, Swiss, Austrian, and Italian match hardware."
+  },
+  {
+    question: "Can I still sell my air rifle or air pistol if the air cylinder has expired?",
+    answer: "Yes. Under ISSF 10-year rules, expired cylinders cannot pass national weapon control, so they cannot be sold as valid tournament cylinders — however, well-maintained rifles and pistols with expired cylinders remain in strong demand among academies and upgrading athletes who pair them with a fresh cylinder. We disclose the exact cylinder date transparently and price accordingly."
+  },
+  {
+    question: "How much does it cost to list my weapon on ArmsXchange?",
+    answer: "Initial technical review and fair market valuation are completely free. There are no upfront listing fees — transparent consignment facilitation terms or trade-in valuations are discussed and agreed in writing before your weapon is listed."
+  },
+  {
+    question: "How do I ship my air rifle or air pistol safely if the buyer is in another city?",
+    answer: "We guide you step-by-step on safely depressurizing or unscrewing PCP air cylinders, packing the weapon inside its hard protective flight case with the original invoice or transfer declaration, and dispatching via compliant insured surface transit or coordinating an in-person handover through partner shooting ranges."
+  }
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "ArmsXchange Pre-Owned Air Gun, 10m Air Rifle & Match Air Pistol Selling Service",
+  "serviceType": "Verified Consignment, Valuation & Upgrade Exchange for Competition 0.177 Air Weapons",
+  "description": "Sell your used 0.177 calibre (4.5 mm, under 20 Joules) competition air gun, 10m match air rifle, or air pistol across India through ArmsXchange. Direct valuation by national shooter Pranatpal Singh, verified shooter buyers, and Arms Rules 2016 compliant transfer.",
+  "provider": {
+    "@type": "Organization",
+    "name": "ArmsXchange",
+    "url": "https://armsxchange.in"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "India"
+  },
+  "url": "https://armsxchange.in/sell-your-weapon/"
+};
+
+const howToSchema = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Sell Your Used Air Gun, Air Rifle or Air Pistol Online in India",
+  "description": "Step-by-step compliant process to value, verify, and sell a pre-owned 0.177 calibre (< 20 Joules) competition air weapon in India through ArmsXchange.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Submit Weapon Specs & 4 Clear Photos",
+      "text": "Fill out the ArmsXchange seller form with your brand, model, manufacture year, cylinder expiry date, grip size, and share photos of both sides, serial number, and cylinder date stamp on WhatsApp."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Receive Honest Valuation & Cylinder Check",
+      "text": "Coach Pranatpal Singh evaluates your weapon based on current Indian academy demand, ISSF 10-year cylinder validity, and included optics or accessories, then agrees transparent consignment or upgrade terms upfront."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Verified Listing to Serious Indian Shooters",
+      "text": "Your equipment is published with accurate technical specifications and shared directly across our verified network of national shooters, coaches, and shooting academies across India."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Compliant KYC Handover & Safe Payout",
+      "text": "Once a verified shooter confirms purchase, identity documents are checked under Indian Arms Rules 2016 (.177 < 20J), the weapon is inspected or shipped depressurized in a hard case, and payment is settled cleanly."
+    }
+  ]
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://armsxchange.in/" },
+    { "@type": "ListItem", "position": 2, "name": "Sell Your Weapon", "item": "https://armsxchange.in/sell-your-weapon/" }
+  ]
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqItems.map((item) => ({
+    "@type": "Question",
+    "name": item.question,
+    "acceptedAnswer": { "@type": "Answer", "text": item.answer }
+  }))
+};
+---
+
+<Layout
+  title="Sell Your Weapon: Air Gun, Air Rifle & Pistol | ArmsXchange"
+  description="Sell your used 0.177 air gun, 10m air rifle, or match air pistol in India. Free valuation by Pranatpal Singh, verified shooter buyers & Arms Rules transfer."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(howToSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
+  <!-- Sleek Light Architectural Hero (Swiss Gallery Aesthetic) -->
+  <section class="sell-light-hero">
+    <div class="sell-grid-bg" aria-hidden="true"></div>
+    <div class="container sell-hero-inner">
+      <nav aria-label="Breadcrumb" class="sell-crumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <span>Sell Your Weapon</span>
+      </nav>
+
+      <div class="sell-hero-header">
+        <div class="sell-hero-copy">
+          <div class="sell-eyebrow">VERIFIED SELLER EXCHANGE &middot; INDIA</div>
+          <h1 class="sell-h1">
+            Sell Your Air Gun, 10m Air Rifle &amp; Match Air Pistol
+          </h1>
+          <p class="sell-lead">
+            Skip classified-site ad bans and speculative lowballers. Connect directly with verified Indian competitive shooters, parents, and academies — backed by honest valuation from national shooter <strong>Pranatpal Singh</strong> under <strong>Indian Arms Rules 2016 (.177 &lt; 20J)</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Signature Double-Bezel Discipline Portals (Seamless Hardware Staging) -->
+      <div class="sell-portal-grid">
+        <!-- 1. Highlighted 10m Air Rifle Portal -->
+        <a href="/sell-air-rifle/" class="discipline-bezel portal-rifle">
+          <div class="discipline-card">
+            <div class="discipline-top">
+              <span class="discipline-tag tag-rifle">10M AIR RIFLE</span>
+              <span class="discipline-count">{preOwnedRifles} Active Listings</span>
+            </div>
+
+            <div class="discipline-stage" aria-hidden="true">
+              <img
+                src="/images/products/rifles/walther-lg500-itec-anatomic-e-electronic-trigger.webp"
+                alt=""
+                width="560"
+                height="240"
+                loading="eager"
+              />
+            </div>
+
+            <div class="discipline-foot">
+              <div class="discipline-text">
+                <h2>Sell Your 10m Air Rifle</h2>
+                <p>Walther LG400 &amp; LG500 &middot; Feinwerkbau 800 &amp; 900 &middot; Steyr Challenge &middot; Precihole</p>
+              </div>
+              <span class="discipline-cta cta-rifle">
+                <span>Sell Your 10m Air Rifle</span>
+                <span class="cta-orb" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- 2. Highlighted 10m Air Pistol Portal -->
+        <a href="/sell-air-pistol/" class="discipline-bezel portal-pistol">
+          <div class="discipline-card">
+            <div class="discipline-top">
+              <span class="discipline-tag tag-pistol">10M AIR PISTOL</span>
+              <span class="discipline-count">{preOwnedPistols} Active Listings</span>
+            </div>
+
+            <div class="discipline-stage" aria-hidden="true">
+              <img
+                src="/images/products/pistols/morini-cm-162ei-electronic-10m-air-pistol.webp"
+                alt=""
+                width="560"
+                height="240"
+                loading="eager"
+              />
+            </div>
+
+            <div class="discipline-foot">
+              <div class="discipline-text">
+                <h2>Sell Your 10m Air Pistol</h2>
+                <p>Morini CM 162 &amp; 200 EI &middot; Steyr EVO 10 &amp; LP10 &middot; Walther LP500 &middot; Pardini K12</p>
+              </div>
+              <span class="discipline-cta cta-pistol">
+                <span>Sell Your 10m Air Pistol</span>
+                <span class="cta-orb" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Mobile-Proof Architectural Fact Strip (Zero Overflow on Any Screen) -->
+      <div class="sell-ledger-bezel">
+        <div class="sell-ledger-bar">
+          <div class="sell-ledger-metrics">
+            <div class="sell-ledger-cell">
+              <span class="sell-ledger-val">{preOwnedTotal}</span>
+              <span class="sell-ledger-lbl">Pre-Owned Live</span>
+            </div>
+            <div class="sell-ledger-cell">
+              <span class="sell-ledger-val">₹0</span>
+              <span class="sell-ledger-lbl">Upfront Valuation Fee</span>
+            </div>
+            <div class="sell-ledger-cell">
+              <span class="sell-ledger-val">&lt; 20J</span>
+              <span class="sell-ledger-lbl">Arms Rules 2016 Legal</span>
+            </div>
+            <div class="sell-ledger-cell">
+              <span class="sell-ledger-val">Pan-India</span>
+              <span class="sell-ledger-lbl">Verified Buyers</span>
+            </div>
+          </div>
+          <a href="#submit-weapon" class="sell-ledger-cta">
+            <span>Submit Valuation Form</span>
+            <span class="sell-ledger-orb" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Workspace: 4-Step Workflow & Scope + Sticky Dossier Form -->
+  <section class="sell-workspace-band">
+    <div class="container">
+      <div class="sell-workspace-grid">
+        <!-- Left Editorial Column -->
+        <div class="sell-editorial-col">
+          <div class="sell-section-head">
+            <h2 class="sell-h2">From Valuation to Safe Payout in Four Steps</h2>
+            <p class="sell-sub">
+              Every pre-owned rifle or pistol moves through a transparent technical review so serious athletes pay fair value without negotiation friction.
+            </p>
+          </div>
+
+          <ol class="sell-timeline">
+            <li class="sell-tl-step">
+              <div class="sell-tl-marker">01</div>
+              <div class="sell-tl-body">
+                <h3>Share Weapon Specs &amp; 4 Clear Photos</h3>
+                <p>Use the dossier form to submit your brand, model, manufacture year, cylinder expiry stamp, and grip size — then drop 4 clear photos into WhatsApp.</p>
+              </div>
+            </li>
+            <li class="sell-tl-step">
+              <div class="sell-tl-marker">02</div>
+              <div class="sell-tl-body">
+                <h3>Free Valuation &amp; ISSF Cylinder Audit</h3>
+                <p>Coach Pranatpal Singh evaluates your equipment against live Indian championship demand, remaining 10-year cylinder life, and included optics — agreeing transparent terms upfront.</p>
+              </div>
+            </li>
+            <li class="sell-tl-step">
+              <div class="sell-tl-marker">03</div>
+              <div class="sell-tl-body">
+                <h3>Verified Showcase Across Indian Ranges</h3>
+                <p>Your weapon is listed with clean technical presentation on ArmsXchange and shared directly with active junior, state, and national shooters &amp; coaches.</p>
+              </div>
+            </li>
+            <li class="sell-tl-step">
+              <div class="sell-tl-marker">04</div>
+              <div class="sell-tl-body">
+                <h3>KYC Verification, Handover &amp; Settlement</h3>
+                <p>Buyer government ID and shooter credentials are verified privately, range inspection or depressurized flight-case transit is coordinated, and payout settles cleanly.</p>
+              </div>
+            </li>
+          </ol>
+
+          <!-- Accepted vs Not Accepted Scope Ledger -->
+          <div class="scope-bezel">
+            <div class="scope-ledger">
+              <div class="scope-col scope-yes">
+                <div class="scope-tag scope-tag-yes">ACCEPTED ON ARMSXCHANGE</div>
+                <ul>
+                  <li>Competition 0.177 cal (4.5 mm, &lt; 20J) 10m PCP Air Rifles &amp; Match Air Pistols</li>
+                  <li>Walther, Feinwerkbau, Morini, Steyr, Pardini, Anschütz &amp; Precihole Match PCP</li>
+                  <li>Weapons with expired cylinders (honestly disclosed &amp; fairly priced)</li>
+                  <li>MEC / Centra match diopters, Contact buttplates &amp; Sauer / AHG boots</li>
+                </ul>
+              </div>
+              <div class="scope-col scope-no">
+                <div class="scope-tag scope-tag-no">STRICTLY NOT ACCEPTED</div>
+                <ul>
+                  <li>Uncertified recreational springer break-barrel air guns or CO2 replicas</li>
+                  <li>Any .22 calibre (5.5 mm) air rifle or high-power hunting PCP above 20 Joules</li>
+                  <li>Licensed cartridge firearms, ammunition, or prohibited arms</li>
+                </ul>
+                <div class="scope-links">
+                  <a href="/blog/how-to-sell-used-air-gun-india-legal-guide/">Read Indian Legal &amp; Packing Guide →</a>
+                  <a href="/legal/eligibility/">Arms Rules 2016 Policy</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Sticky Form Column -->
+        <div id="submit-weapon" class="sell-sticky-col">
+          <SellWeaponForm
+            defaultCategory="10m Air Rifle"
+            heading="Submit Your Weapon for Free Valuation"
+            subheading="Choose your discipline below to generate a pre-formatted WhatsApp dossier directly to Coach Pranatpal Singh."
+            formId="sellHubForm"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clean Light Comparison Matrix -->
+  <section class="sell-compare-band">
+    <div class="container">
+      <div class="sell-compare-head">
+        <h2 class="sell-h2">Why Competitive Shooters Sell on ArmsXchange</h2>
+        <p class="sell-sub">
+          General classified platforms ban weapon ads and flood sellers with non-shooters. ArmsXchange is built exclusively for India's 10m shooting community.
+        </p>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-bezel compare-bezel-primary">
+          <div class="compare-card compare-armx">
+            <div class="compare-card-top">
+              <span class="compare-pill compare-pill-good">RECOMMENDED</span>
+              <h3>ArmsXchange Seller Desk</h3>
+            </div>
+            <ul class="compare-list">
+              <li>Zero ad takedowns — purpose-built for compliant .177 (&lt; 20J) 10m match weapons</li>
+              <li>Buyers are verified national/state shooters, parents &amp; shooting academies</li>
+              <li>Technical valuation accounts for cylinder expiry, sights, grip size &amp; triggers</li>
+              <li>Guided depressurized flight-case packing &amp; private KYC handover across India</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="compare-bezel">
+          <div class="compare-card compare-generic">
+            <div class="compare-card-top">
+              <span class="compare-pill compare-pill-muted">TYPICAL RISKS</span>
+              <h3>OLX, Facebook &amp; Open Chat Groups</h3>
+            </div>
+            <ul class="compare-list">
+              <li>Automatic listing removals and account suspensions under blanket weapon filters</li>
+              <li>Time-wasting lowball offers from buyers unaware of European match pricing</li>
+              <li>Zero buyer identity vetting or structured transfer documentation</li>
+              <li>High risk of transit damage or payment disputes with unverified strangers</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Dropdown FAQ Section -->
+  <section class="sell-faq-band">
+    <div class="container">
+      <SellFaqAccordion
+        items={faqItems}
+        heading="Frequently Asked Questions About Selling Air Guns in India"
+        subtitle="Select any question below for clear details on Indian Arms Rules 2016, cylinder validity, valuation fees, and pan-India shipping."
+      />
+    </div>
+  </section>
+
+  <!-- Clean Light Architectural Closing Bar -->
+  <section class="sell-closing-band">
+    <div class="container">
+      <div class="closing-bezel">
+        <div class="closing-inner">
+          <div class="closing-copy">
+            <h2>Prefer Sending Photos Directly on WhatsApp?</h2>
+            <p>
+              Message Coach Pranatpal Singh with 4 clear photos of your rifle, pistol, or match accessories to receive an honest valuation and handover plan.
+            </p>
+          </div>
+          <div class="closing-actions">
+            <a
+              href={`https://wa.me/${CONTACT_INFO.whatsappPhoneRaw}?text=${encodeURIComponent('Hi Pranatpal, I want to sell my used 10m competition air weapon via ArmsXchange. Sharing details and photos shortly.')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="closing-wa-btn"
+            >
+              <span class="closing-wa-left">
+                <WhatsAppIcon size={18} />
+                <span>Chat on WhatsApp</span>
+              </span>
+              <span class="closing-orb" aria-hidden="true">→</span>
+            </a>
+            <a href="/second-hand-weapons/" class="closing-sec-btn">
+              Browse {preOwnedTotal} Live Listings
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  /* ─── Sleek Sunlit Swiss Hero ───────────────────────────────────────────── */
+  .sell-light-hero {
+    position: relative;
+    background: linear-gradient(180deg, #F5F7FA 0%, #FFFFFF 72%);
+    padding: 20px 0 44px;
+    border-bottom: 1px solid #E8EDF4;
+    overflow-x: clip;
+  }
+
+  .sell-grid-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 85% 68% at 50% 18%, #000 10%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse 85% 68% at 50% 18%, #000 10%, transparent 80%);
+  }
+
+  .sell-hero-inner {
+    position: relative;
+    z-index: 2;
+  }
+
+  .sell-crumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    color: #64748B;
+    margin-bottom: 14px;
+  }
+
+  .sell-crumb a {
+    color: #0B0F17;
+    font-weight: 500;
+    transition: opacity 0.18s ease;
+  }
+
+  .sell-crumb a:hover {
+    opacity: 0.7;
+  }
+
+  .sell-hero-header {
+    max-width: 780px;
+    margin-bottom: 22px;
+  }
+
+  .sell-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #0F766E;
+    margin-bottom: 10px;
+  }
+
+  .sell-h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2.05rem, 3.8vw, 3.25rem);
+    font-weight: 800;
+    color: #0B0F17;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+    margin: 0 0 14px;
+  }
+
+  .sell-lead {
+    font-size: 1rem;
+    line-height: 1.66;
+    color: #475569;
+    margin: 0;
+    max-width: 62ch;
+  }
+
+  .sell-lead strong {
+    color: #0B0F17;
+    font-weight: 600;
+  }
+
+  /* ─── Signature Double-Bezel Hardware Portals ───────────────────────────── */
+  .sell-portal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+
+  .discipline-bezel {
+    display: block;
+    background: #F1F4F8;
+    border: 1px solid #E2E8F0;
+    border-radius: 22px;
+    padding: 6px;
+    text-decoration: none;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .discipline-bezel:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 22px 46px -24px rgba(15, 23, 42, 0.16);
+  }
+
+  .portal-rifle:hover {
+    border-color: rgba(200, 30, 53, 0.35);
+  }
+
+  .portal-pistol:hover {
+    border-color: rgba(15, 118, 110, 0.35);
+  }
+
+  .discipline-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 17px;
+    padding: 20px 22px 22px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .discipline-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .discipline-tag {
+    font-family: var(--font-mono);
+    font-size: 0.67rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  .tag-rifle {
+    background: #FEF2F2;
+    color: #991B1B;
+    border: 1px solid #FECACA;
+  }
+
+  .tag-pistol {
+    background: #F0FDFA;
+    color: #115E59;
+    border: 1px solid #99F6E4;
+  }
+
+  .discipline-count {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: #64748B;
+  }
+
+  /* Seamless White Gallery Stage (Zero Pasted Box Look) */
+  .discipline-stage {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    overflow: hidden;
+  }
+
+  .discipline-stage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .discipline-bezel:hover .discipline-stage img {
+    transform: scale(1.045);
+  }
+
+  .discipline-foot {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #F1F5F9;
+  }
+
+  .discipline-text h2 {
+    font-family: var(--font-display);
+    font-size: 1.38rem;
+    font-weight: 700;
+    color: #0B0F17;
+    letter-spacing: -0.025em;
+    margin: 0 0 4px;
+    line-height: 1.2;
+  }
+
+  .discipline-text p {
+    font-size: 0.82rem;
+    color: #64748B;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* Highlighted Button-in-Button Discipline CTAs */
+  .discipline-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 7px 7px 7px 20px;
+    border-radius: 999px;
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    letter-spacing: -0.01em;
+    transition: background-color 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.18s ease;
+  }
+
+  .cta-rifle {
+    background: #C81E35;
+  }
+
+  .portal-rifle:hover .cta-rifle {
+    background: #AD182C;
+  }
+
+  .cta-pistol {
+    background: #0F766E;
+  }
+
+  .portal-pistol:hover .cta-pistol {
+    background: #115E59;
+  }
+
+  .cta-orb {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+  }
+
+  .discipline-bezel:hover .cta-orb {
+    transform: translateX(3px);
+    background: rgba(255, 255, 255, 0.26);
+  }
+
+  .discipline-bezel:active {
+    transform: translateY(-1px) scale(0.995);
+  }
+
+  /* ─── Mobile-Proof Architectural Fact Strip ─────────────────────────────── */
+  .sell-ledger-bezel {
+    background: #F1F4F8;
+    border: 1px solid #E2E8F0;
+    border-radius: 18px;
+    padding: 5px;
+  }
+
+  .sell-ledger-bar {
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 14px;
+    padding: 14px 18px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .sell-ledger-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .sell-ledger-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    padding-right: 12px;
+    border-right: 1px solid #EDF1F6;
+  }
+
+  .sell-ledger-cell:last-child {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .sell-ledger-val {
+    font-family: var(--font-display);
+    font-size: 1.18rem;
+    font-weight: 800;
+    color: #0B0F17;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  .sell-ledger-lbl {
+    font-size: 0.76rem;
+    color: #64748B;
+    line-height: 1.35;
+    white-space: normal;
+  }
+
+  .sell-ledger-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 6px 6px 18px;
+    border-radius: 999px;
+    background: #0B0F17;
+    color: #FFFFFF;
+    font-family: var(--font-display);
+    font-size: 0.86rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, transform 0.18s ease;
+  }
+
+  .sell-ledger-cta:hover {
+    background: #1E293B;
+  }
+
+  .sell-ledger-orb {
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.15);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.88rem;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .sell-ledger-cta:hover .sell-ledger-orb {
+    transform: translateY(2px);
+  }
+
+  /* ─── Workspace Section ─────────────────────────────────────────────────── */
+  .sell-workspace-band {
+    background: #FFFFFF;
+    padding: 76px 0;
+    border-bottom: 1px solid #E8EDF4;
+  }
+
+  .sell-workspace-grid {
+    display: grid;
+    grid-template-columns: 1.02fr 0.98fr;
+    gap: 44px;
+    align-items: start;
+  }
+
+  .sell-editorial-col {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .sell-sticky-col {
+    position: sticky;
+    top: 90px;
+  }
+
+  .sell-h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+    font-weight: 700;
+    color: #0B0F17;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    margin: 0 0 10px;
+  }
+
+  .sell-sub {
+    font-size: 0.96rem;
+    color: #64748B;
+    line-height: 1.65;
+    margin: 0;
+    max-width: 58ch;
+  }
+
+  .sell-timeline {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sell-tl-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 20px 0;
+    border-bottom: 1px solid #EDF1F6;
+  }
+
+  .sell-tl-step:first-child {
+    padding-top: 4px;
+  }
+
+  .sell-tl-step:last-child {
+    border-bottom: none;
+    padding-bottom: 4px;
+  }
+
+  .sell-tl-marker {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #0B0F17;
+    background: #F1F5F9;
+    border: 1px solid #E2E8F0;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .sell-tl-body h3 {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0B0F17;
+    margin: 0 0 5px;
+    letter-spacing: -0.015em;
+  }
+
+  .sell-tl-body p {
+    font-size: 0.88rem;
+    line-height: 1.64;
+    color: #475569;
+    margin: 0;
+  }
+
+  /* Accepted vs Not Accepted Scope Ledger */
+  .scope-bezel {
+    background: #F4F6F9;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    padding: 6px;
+  }
+
+  .scope-ledger {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 15px;
+    overflow: hidden;
+  }
+
+  .scope-col {
+    padding: 22px;
+  }
+
+  .scope-yes {
+    border-right: 1px solid #EDF1F6;
+  }
+
+  .scope-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    padding: 3px 8px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+  }
+
+  .scope-tag-yes {
+    background: #F0FDFA;
+    color: #115E59;
+    border: 1px solid #99F6E4;
+  }
+
+  .scope-tag-no {
+    background: #FEF2F2;
+    color: #991B1B;
+    border: 1px solid #FECACA;
+  }
+
+  .scope-col ul {
+    margin: 0;
+    padding-left: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: #475569;
+    line-height: 1.55;
+  }
+
+  .scope-links {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #EDF1F6;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.8rem;
+  }
+
+  .scope-links a {
+    color: #0B0F17;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: #CBD5E1;
+  }
+
+  /* ─── Light Comparison Band ─────────────────────────────────────────────── */
+  .sell-compare-band {
+    background: #F8FAFC;
+    padding: 76px 0;
+    border-bottom: 1px solid #E8EDF4;
+  }
+
+  .sell-compare-head {
+    max-width: 660px;
+    margin-bottom: 32px;
+  }
+
+  .compare-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .compare-bezel {
+    background: #EEF2F6;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    padding: 6px;
+  }
+
+  .compare-bezel-primary {
+    background: #EBF5F3;
+    border-color: #CCEAE4;
+  }
+
+  .compare-card {
+    background: #FFFFFF;
+    border-radius: 15px;
+    padding: 28px;
+    height: 100%;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+  }
+
+  .compare-card-top {
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #EDF1F6;
+  }
+
+  .compare-pill {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    padding: 4px 9px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+
+  .compare-pill-good {
+    background: #F0FDFA;
+    color: #115E59;
+    border: 1px solid #99F6E4;
+  }
+
+  .compare-pill-muted {
+    background: #F1F5F9;
+    color: #64748B;
+    border: 1px solid #E2E8F0;
+  }
+
+  .compare-card-top h3 {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0B0F17;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+
+  .compare-list {
+    margin: 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    font-size: 0.89rem;
+    line-height: 1.6;
+    color: #334155;
+  }
+
+  .compare-generic .compare-list {
+    color: #64748B;
+  }
+
+  /* ─── FAQ Band ──────────────────────────────────────────────────────────── */
+  .sell-faq-band {
+    background: #FFFFFF;
+    padding: 76px 0;
+    border-bottom: 1px solid #E8EDF4;
+  }
+
+  /* ─── Light Architectural Closing Bar ───────────────────────────────────── */
+  .sell-closing-band {
+    background: #F8FAFC;
+    padding: 60px 0 84px;
+  }
+
+  .closing-bezel {
+    background: #EEF2F6;
+    border: 1px solid #E2E8F0;
+    border-radius: 22px;
+    padding: 6px;
+  }
+
+  .closing-inner {
+    background: #FFFFFF;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 17px;
+    padding: 34px 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+
+  .closing-copy {
+    max-width: 560px;
+  }
+
+  .closing-copy h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.38rem, 2.4vw, 1.8rem);
+    font-weight: 700;
+    color: #0B0F17;
+    letter-spacing: -0.025em;
+    margin: 0 0 8px;
+  }
+
+  .closing-copy p {
+    font-size: 0.92rem;
+    color: #64748B;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  .closing-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .closing-wa-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 7px 7px 7px 20px;
+    border-radius: 999px;
+    background: #0F766E;
+    color: #FFFFFF;
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.18s ease;
+  }
+
+  .closing-wa-btn:hover {
+    background: #115E59;
+  }
+
+  .closing-wa-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .closing-orb {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .closing-wa-btn:hover .closing-orb {
+    transform: translateX(2px);
+  }
+
+  .closing-sec-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border-radius: 999px;
+    border: 1px solid #CBD5E1;
+    background: #FFFFFF;
+    color: #0B0F17;
+    font-family: var(--font-display);
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.18s ease, border-color 0.18s ease;
+  }
+
+  .closing-sec-btn:hover {
+    background: #F8FAFC;
+    border-color: #94A3B8;
+  }
+
+  /* ─── Responsive Breakpoints (Explicit & Overflow-Free) ─────────────────── */
+  @media (max-width: 980px) {
+    .sell-workspace-grid,
+    .compare-grid {
+      grid-template-columns: 1fr;
+    }
+    .sell-sticky-col {
+      position: static;
+    }
+    .sell-ledger-bar {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .sell-ledger-cta {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .sell-ledger-metrics {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px 12px;
+    }
+    .sell-ledger-cell {
+      border-right: none;
+      padding-right: 0;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #F1F5F9;
+    }
+    .sell-ledger-cell:nth-child(3),
+    .sell-ledger-cell:nth-child(4) {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .scope-ledger {
+      grid-template-columns: 1fr;
+    }
+    .scope-yes {
+      border-right: none;
+      border-bottom: 1px solid #EDF1F6;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .sell-portal-grid {
+      grid-template-columns: 1fr;
+    }
+    .sell-light-hero {
+      padding: 20px 0 40px;
+    }
+    .sell-workspace-band,
+    .sell-compare-band,
+    .sell-faq-band {
+      padding: 52px 0;
+    }
+    .discipline-bezel {
+      border-radius: 18px;
+      padding: 5px;
+    }
+    .discipline-card {
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .discipline-stage {
+      height: 138px;
+    }
+    .sell-ledger-bar {
+      padding: 16px;
+    }
+    .sell-ledger-val {
+      font-size: 1.08rem;
+    }
+    .sell-ledger-lbl {
+      font-size: 0.74rem;
+    }
+    .closing-inner {
+      padding: 24px 20px;
+    }
+    .closing-actions {
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .closing-wa-btn,
+    .closing-sec-btn {
+      width: 100%;
+    }
+  }
+</style>

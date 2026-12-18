@@ -359,5 +359,118 @@ export const BLOG_POSTS: BlogPost[] = [
         </div>
       </div>
     `
+  },
+  {
+    slug: "how-to-sell-used-air-gun-india-legal-guide",
+    title: "How to Sell a Used Air Gun, 10m Air Rifle or Air Pistol in India: Legal Rules, Valuation & Safe Shipping Guide",
+    metaTitle: "How to Sell Used Air Gun & Air Rifle in India | ArmsXchange",
+    metaDescription: "Legal guide to selling a used 0.177 air gun, 10m air rifle, or air pistol in India under Arms Rules 2016: KYC checks, cylinder valuation & safe shipping.",
+    excerpt: "Planning to sell your pre-owned 10m competition air rifle or air pistol in India? Here is the exact legal framework under Indian Arms Rules 2016, how to maximize resale value, and how to transfer safely.",
+    category: "Seller & Legal Guide",
+    author: {
+      name: "Pranatpal Singh",
+      role: "Founder, ArmsXchange",
+      qualification: "National-Level 10m Air Rifle Shooter & Shooting Coach",
+      image: "/images/brand/armsxchange-logo.webp"
+    },
+    date: "2026-12-18",
+    dateFormatted: "December 18, 2026",
+    readTime: "7 min read",
+    coverImage: "/images/hero/a_cinematic_ultra_detailed_indoor_shooting_range.webp",
+    tags: ["Sell Air Gun India", "Sell Air Rifle", "Sell Air Pistol", "Arms Rules 2016", "Seller Guide"],
+    featured: true,
+    tableOfContents: [
+      { id: "legal-rules-india", title: "1. Is It Legal to Sell a Used Air Gun in India?" },
+      { id: "why-olx-blocks", title: "2. Why OLX & Facebook Block Air Gun Listings" },
+      { id: "valuation-factors", title: "3. How to Value Your Air Rifle or Air Pistol Accurately" },
+      { id: "kyc-documentation", title: "4. Documents & KYC Verification Before Handover" },
+      { id: "safe-packing-shipping", title: "5. Safe Packing & Depressurizing PCP Cylinders for Transit" },
+      { id: "sell-via-armsxchange", title: "6. Fast-Track Verified Selling on ArmsXchange" }
+    ],
+    content: `
+      <p class="article-lead">
+        Every year, hundreds of Indian junior, university, and senior shooters upgrade from an older <strong>Walther LG400</strong>, <strong>Feinwerkbau 800</strong>, <strong>Morini CM 162 EI</strong>, or <strong>Steyr LP10 / EVO 10</strong> to a newer flagship model — only to get stuck wondering <em>where and how to legally sell their used air gun in India</em> without risking fraud or regulatory trouble.
+      </p>
+
+      <p>
+        This practical seller guide breaks down Indian Arms Rules compliance, realistic pricing levers, buyer KYC documentation, and safe inter-city transport so you can transfer your 0.177 match weapon cleanly.
+      </p>
+
+      <h2 id="legal-rules-india">1. Is It Legal to Sell a Used Air Gun in India?</h2>
+      <p>
+        Yes — provided your air weapon falls strictly within the license-exempt sporting category defined under <strong>Schedule I, Category III(f) of the Indian Arms Rules, 2016</strong> (notified by the Ministry of Home Affairs):
+      </p>
+      <ul>
+        <li><strong>Calibre Limit:</strong> Strictly <strong>0.177 inch (4.5 mm)</strong> or smaller.</li>
+        <li><strong>Muzzle Energy Limit:</strong> Strictly <strong>under 20 Joules (15 ft-lbs)</strong>. Standard Olympic 10m competition air rifles and air pistols generate approximately 5.5 to 7.5 Joules — well below the 20-Joule legal ceiling.</li>
+        <li><strong>What Is Prohibited Without an Arms Licence:</strong> Any .22 calibre (5.5 mm) air rifle, high-power PCP hunting rifle exceeding 20 Joules, or cartridge firearm requires a valid arms licence and cannot be sold privately online.</li>
+      </ul>
+
+      <h2 id="why-olx-blocks">2. Why OLX &amp; Facebook Block Air Gun Listings</h2>
+      <p>
+        Many sellers try posting their second-hand air rifle or air pistol on OLX, Quikr, or Facebook Marketplace first — and quickly discover their ads are auto-deleted or their accounts flagged. General consumer classifieds enforce blanket global weapon bans that do not distinguish between illegal firearms and license-exempt Olympic 10m shooting sports equipment.
+      </p>
+      <p>
+        Worse, unmoderated chat groups expose sellers to lowball offers from non-shooters who confuse a ₹2,20,000 German PCP competition rifle with a ₹6,000 springer air gun, alongside payment scams from unverified strangers. Using a dedicated competition platform like <a href="/sell-your-weapon/">ArmsXchange's verified seller desk</a> puts your weapon directly in front of active shooters, parents, and academy coaches who understand its real market value.
+      </p>
+
+      <h2 id="valuation-factors">3. How to Value Your Air Rifle or Air Pistol Accurately</h2>
+      <p>
+        Serious competitive buyers evaluate five concrete engineering checkpoints before committing to a pre-owned purchase:
+      </p>
+      <div class="comparison-summary-card">
+        <div class="summary-col">
+          <h3>For 10m Air Rifles (<a href="/sell-air-rifle/">Sell Air Rifle</a>)</h3>
+          <ul>
+            <li><strong>10-Year Cylinder Stamp:</strong> Active ISSF validity (2029–2036) adds ₹18,000–₹28,000 over an expired cylinder.</li>
+            <li><strong>Optics &amp; Hardware:</strong> MEC Contact III/IV buttplates, Centra/MEC Spy diopters, and sight risers increase demand.</li>
+            <li><strong>Trigger &amp; Receiver Proofmark:</strong> Clear <code>DE YYYY</code> proofmark, electronic battery/charger kit, and factory <em>Schussbild</em> test card.</li>
+          </ul>
+        </div>
+        <div class="summary-col">
+          <h3>For 10m Air Pistols (<a href="/sell-air-pistol/">Sell Air Pistol</a>)</h3>
+          <ul>
+            <li><strong>Dual vs Single Cylinders:</strong> Two valid factory cylinders (Morini Titanium/Digital, Steyr, Pardini) command the highest quotes.</li>
+            <li><strong>Grip Size &amp; Condition:</strong> Uncarved Right-Hand Size M or S grips sell fastest; disclose putty work honestly.</li>
+            <li><strong>Electronics &amp; 500g Check:</strong> Clean PCB board, working dry-fire mode, and championship Equipment Control seals.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 id="kyc-documentation">4. Documents &amp; KYC Verification Before Handover</h2>
+      <p>
+        Even though a 0.177 (&lt; 20J) sporting air gun does not require an individual arms licence, responsible transfers in India always maintain a clean paper trail:
+      </p>
+      <ul>
+        <li><strong>Government Photo ID (18+):</strong> Verify Aadhaar Card, Passport, or PAN Card of the buyer (or parent/guardian for junior athletes under 18).</li>
+        <li><strong>Shooter Affiliation Proof:</strong> NRAI Shooter ID, State Rifle Association membership, or shooting academy enrollment letter confirms legitimate sporting use.</li>
+        <li><strong>Original Invoice &amp; Signed Transfer Note:</strong> Keep a copy of your original purchase bill / import slip (if available) and sign a simple written transfer receipt recording the weapon model, calibre (0.177 / 4.5 mm), serial number, date, and both parties' names.</li>
+      </ul>
+
+      <h2 id="safe-packing-shipping">5. Safe Packing &amp; Depressurizing PCP Cylinders for Transit</h2>
+      <p>
+        If your buyer is in another Indian state and cannot inspect in person at a partner range, proper packing prevents both damage and courier delays:
+      </p>
+      <ol>
+        <li><strong>Always Unscrew &amp; Safely Depressurize Cylinders:</strong> Domestic air cargo strictly prohibits pressurized gas cylinders. Use your factory bleed/vent adapter to safely bleed PCP air cylinders down to zero bar before courier dispatch, and ship via compliant surface logistics.</li>
+        <li><strong>Lock Inside the Hard Flight Case:</strong> Cushion the diopter sight, barrel muzzle, and grip inside the foam flight case, then wrap the exterior case in corrugated cardboard or heavy bubble wrap.</li>
+        <li><strong>Attach Compliance Declaration:</strong> Include a copy of the purchase invoice / transfer declaration clearly stating <em>"0.177 Calibre (4.5 mm) Sporting Target Air Rifle/Pistol — Under 20 Joules — Exempt under Schedule I Category III(f), Indian Arms Rules 2016 — Unloaded &amp; Cylinder Depressurized."</em></li>
+      </ol>
+
+      <h2 id="sell-via-armsxchange">6. Fast-Track Verified Selling on ArmsXchange</h2>
+      <p>
+        Whether you are upgrading to a Walther LG500 or Feinwerkbau 900, switching grips, or passing your match pistol to a junior shooter, ArmsXchange handles valuation, technical disclosure, and buyer screening with zero upfront listing fees.
+      </p>
+
+      <div class="article-cta-box">
+        <h3>Ready to Sell Your Air Gun, Air Rifle or Air Pistol?</h3>
+        <p>Submit your model details and cylinder date in 2 minutes for a free valuation from Coach Pranatpal Singh.</p>
+        <div class="cta-buttons">
+          <a href="/sell-your-weapon/" class="btn btn-primary">Sell Your Weapon Hub →</a>
+          <a href="/sell-air-rifle/" class="btn btn-secondary">Sell 10m Air Rifle →</a>
+          <a href="/sell-air-pistol/" class="btn btn-secondary">Sell 10m Air Pistol →</a>
+        </div>
+      </div>
+    `
   }
 ];

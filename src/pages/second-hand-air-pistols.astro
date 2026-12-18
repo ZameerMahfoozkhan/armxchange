@@ -178,16 +178,26 @@ const faqSchema = {
           <p style="font-size: 0.94rem; line-height: 1.7; color: var(--color-text-body); margin-bottom: 18px;">
             Transferring your competition air pistol through ArmsXchange ensures fair athlete valuation, verified shooter credentials, and secure insured transport. We conduct cylinder inspections and connect you with active junior and state athletes across India.
           </p>
-          <a 
-            href={`https://wa.me/${CONTACT_INFO.phoneRaw}?text=${encodeURIComponent('Hi Pranatpal, I would like to consign my competition air pistol on ArmsXchange.')}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-whatsapp-solid"
-            style="font-size: 0.88rem; padding: 10px 18px; display: inline-flex; align-items: center; gap: 8px;"
-          >
-            <WhatsAppIcon size={17} />
-            <span>Consign Pistol on WhatsApp</span>
-          </a>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a
+              href="/sell-air-pistol/"
+              class="btn btn-primary"
+              style="font-size: 0.88rem; padding: 10px 18px;"
+            >
+              <span>Sell Your 10m Air Pistol</span>
+              <span class="btn-trailing-icon">→</span>
+            </a>
+            <a 
+              href={`https://wa.me/${CONTACT_INFO.phoneRaw}?text=${encodeURIComponent('Hi Pranatpal, I would like to consign my competition air pistol on ArmsXchange.')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp-solid"
+              style="font-size: 0.88rem; padding: 10px 18px; display: inline-flex; align-items: center; gap: 8px;"
+            >
+              <WhatsAppIcon size={17} />
+              <span>WhatsApp Seller Desk</span>
+            </a>
+          </div>
         </div>
 
         <div style="background: var(--color-canvas-subtle); border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: 28px;">
