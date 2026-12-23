@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://armsxchange.in',
   trailingSlash: 'always',
+  compressHTML: true,
   integrations: [sitemap()],
   redirects: {
     '/about-armxchange': '/about-armsxchange/',
